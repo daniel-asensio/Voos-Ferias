@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2026-12-06",
+  "booking_end": "2026-12-07",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-11-29T15:29:55+00:00",
+  "collected_at": "2026-11-30T19:07:12+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -48,11 +48,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-11-30",
+  "booking_end": "2026-12-02",
   "booking_start": "2026-09-08",
-  "collected_at": "2026-11-28T15:30:19+00:00",
+  "collected_at": "2026-11-30T19:08:44+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 43.86€ dos últimos 87 dias de recolha. Voo mais barato a 2027-01-25.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 43.80€ dos últimos 89 dias de recolha. Voo mais barato a 2027-01-23.",
   "destinations": [
    "Budapeste (BUD)"
   ],
@@ -209,29 +209,6 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-10-15",
-  "booking_start": "2026-10-04",
-  "collected_at": "2026-10-13T14:10:02+00:00",
-  "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 34.99€ dos últimos 43 dias de recolha. Voo mais barato a 2026-12-12.",
-  "destinations": [
-   "Bruxelas Charleroi (CRL)"
-  ],
-  "discount_text": "−31% vs. habitual",
-  "id": "fr-queda-lis-crl-5f943498",
-  "origin_airports": [
-   "LIS"
-  ],
-  "price_from": 23.99,
-  "source": "price_drop",
-  "title": "Lisboa → Bruxelas Charleroi a 23.99€ (−31% vs. habitual)",
-  "travel_end": null,
-  "travel_start": "2026-12-10",
-  "url": "https://www.ryanair.com/pt/pt"
- },
- {
-  "airline": "FR",
-  "airline_name": "Ryanair",
   "booking_end": "2026-11-21",
   "booking_start": "2026-10-22",
   "collected_at": "2026-11-19T15:43:32+00:00",
@@ -278,22 +255,22 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-01",
+  "booking_end": "2026-12-02",
   "booking_start": "2026-11-02",
-  "collected_at": "2026-11-29T15:31:28+00:00",
+  "collected_at": "2026-11-30T19:08:44+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 90 dias de recolha. Voo mais barato a 2027-01-17.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 91 dias de recolha. Voo mais barato a 2027-01-17.",
   "destinations": [
    "Frankfurt Hahn (HHN)"
   ],
-  "discount_text": "−32% vs. habitual",
+  "discount_text": "−40% vs. habitual",
   "id": "fr-queda-opo-hhn-475c561c",
   "origin_airports": [
    "OPO"
   ],
-  "price_from": 16.99,
+  "price_from": 14.99,
   "source": "price_drop",
-  "title": "Porto → Frankfurt Hahn a 16.99€ (−32% vs. habitual)",
+  "title": "Porto → Frankfurt Hahn a 14.99€ (−40% vs. habitual)",
   "travel_end": null,
   "travel_start": "2027-01-22",
   "url": "https://www.ryanair.com/pt/pt"

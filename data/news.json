@@ -2,6 +2,61 @@
  "items": [
   {
    "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-11-30",
+   "source": "Melhores Destinos",
+   "title": "Vai acabar! Black Friday da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros - Melhores Destinos",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjItQlE4YjNKRWMtOWhNZU1Dal9sVEhwNjA0amFTWGxNNDVneVk0b05mclZBMHNpM0JzLWx4UEpFN1BqVzY5OWJGZ01pUWowS3RtdXBzVEYyNzBLemtzZjkzR1VhQXdyX20wc05MNWNPMjBoODZKZnlYZ3gzNGUxVTExYjg3M28tcHZZ?oc=5"
+  },
+  {
+   "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-29",
+   "source": "Jornal Económico",
+   "title": "Trabalhadores do ‘handling’ da SATA admitem mais protestos após greve de quatro dias - Jornal Económico",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREJHaHhFX25BZlFDNzB0MWJlQVlDQjBDaXBnUk1FdDBpM2N5S0k5dEFVOGZlRXZlRFJST1F0alZORlpwN0dzMEY2Qm9lUE5vVDlBazhONzg4Yjg5NWVPWDM2dV80TlFuMENUY0RSZFpQbV92Uzc3Zm1EMlJvazZFSDlxajAtUW5Pa3hVQUlSMWNUOVdfeEFEVDF5RXgzOHNZVk9DcUhaQkh4bGFUMTV0Tk1vVG5MX2IwSy11QjBTVnBPZw?oc=5"
+  },
+  {
+   "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-29",
+   "source": "Viana TV",
+   "title": "Juventude Viana retida no Pico devido à greve dos trabalhadores da SATA Handling - Viana TV",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUVFNDRHcGRXcUx4RHUwc3RJRlR2SncwREFhX0hfRzRfZHZ6ZUtTU0dpNEF1SFFUTmVPMVNsa1UzNi0yOWcyUlFaUW4yQ2EtcE9zTTE5RWVrT1I2TmJ5aGgtTmtOaFpCLVhYVHdKQjZmckVPX3R5QjRpSkRpSXNzcjIzaE5xQUJ5RjY0U0VlZjIwQ3JWb1RGOWFuMHZtWWpROXc?oc=5"
+  },
+  {
+   "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-29",
+   "source": "Lusa",
+   "title": "Trabalhadores do ‘handling’ da SATA admitem mais protestos após greve de quatro dias - Lusa",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXhpbzNidjdJVEdKTHRWVk9yRlNqLVVma1hfR09HYTZGQXpmYW9LaVRwMDNtajJWVWxYYUZ1MWtxWTRuQjREVHNRRVE2QzNlTDBpWTJLMTJLRHNFdUNURXJEUGlLc0k4RE5HanctZzZXUVo2bzV1LVZYSDdiTnVGaTZlQ2ItYXFzVUEzRm5hS3YyQW11RXI0Y0REOUFXT09JNy01YWZ5M1BENmI2Z0d3N01ZNnF4TDBRSGtkam1EU3ZUdmc0MG5nMkRzUGN1d2FZcjVYdjBkdlJRNUM5?oc=5"
+  },
+  {
+   "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-29",
+   "source": "RTP Açores",
+   "title": "SATA Handling: Estão a ser estudados novos períodos de greve - RTP Açores",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlZqdW5Oa3IxYXRrYjRzREVyOENjVUtLamt5NFRBdWk4SEZUUDM2Z0JMR1k3dGViVnVpNmhGdkhucVpPbGUzaWJsNjFXSk9yTnhTanhlTEgyZE8xQW9ILUdKZUE0VHp4cENSSGt3LW1YV2ttVE9FMHBrUWo2OXM4ZGlINTlsOGZZVmdjNTBfd0FXUQ?oc=5"
+  },
+  {
+   "airlines": [
     "S4"
    ],
    "airports": [],
@@ -1260,61 +1315,6 @@
    "source": "Público",
    "title": "Tripulantes de cabine da Azores Airlines vão fazer greve em Dezembro - Público",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenh0U2ViNlB1NzVSNXY5ZDdBN2RIYV90VUNCVVdTNGc2NWctM20zekRzVm1hZWctOURHdmpsU0lYajU0QWNIYjZudzBmRWdCa1BUc2phYmxzc1ZscFkxV1BWTlpEbXRGQjZCbS0tU0hUam51aGk0NEIzRGhodVFNWlpZVk0xaUdMcGpaNWJqWUNjc2RFLVlVeEFmb0ZRX2w2cmxZUVdCTHpFaExJOURDY3B3?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-17",
-   "source": "Jornal de Negócios",
-   "title": "Tripulantes convocam greve de 1 a 3 de dezembro na Azores Airlines - Jornal de Negócios",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWd2b1Z0cjNUNlVSbmFGVzMydzZWZHYtMXNyMnV6cWF5a0hWeXRjcU81MnNTMkcxdkRsajFESkFPOVM4VUw1MHNJdWFDSGNzSDF0TmxYaFRiSlFjV1hvNklYNFR2anpPYUdFOGUxaVE4bVVWNE1oZFNyOWJBcEVJQ3FnaE5WT3ZZZjVwckdNdDJGYmRFRjk2ZFBUTGVxRXVfSUt4UzlLdFM5QWdYYWNxcXVmMmdVVmRjZ0pDZmw4d096VUh3LUVaMHd1NGgzZExL0gHLAUFVX3lxTFBtM2dJMnY1S1UzbFdQR1JOaFJPeVd5eHJCYUVUOFVMeWs0cmt6ZU45Y3M2VDhzcHA3WVpRUzJsNnNDTGotNHZOUV96WnJxUUlZRmlQUUFWSGVYQmNOeTRmX1d4VjJaQUw4YTRFLWZhMlMzTVkyTXhIbHlFWDNSeXpzNG9DNkg2NERvQXRaRmtIM2tYdHl6UEpZdE9iQ1FMUzF0dTZJWl9TbHNBc0hJTTM2MXkyVnJleGxQNEpmN2hFSmlZTEV5UERyMXVj?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-17",
-   "source": "Plataforma Media",
-   "title": "Azores Airlines enfrenta greve de tripulantes durante três dias em dezembro - Plataforma Media",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUREYWptZl83dFllYlQ4UVJhZWsxSHlVMUwybTVGMkRHQkhHRVB4azFFWEtHV3lEY3FvbjE4YmdtUWVvbVN6YTE4aEdmRlBEQnFORGc1ZnV4MnhlZ0JGdFg5NlE3c1BsRjViR1ZrMnA4TERsX25HTV90WlZTVkMzM0JORkgwNmlnemQzTGtlbGNSMm5rY2FlN2J1dEVOYWttNmtnN2pMV2dNSUhOaUtfd2MzakVkcDRLZk5Z?oc=5"
-  },
-  {
-   "airlines": [
-    "HV"
-   ],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-11-17",
-   "source": "Turisver",
-   "title": "Transavia aumenta em 10% a oferta entre Portugal e França no verão - Turisver",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUhUOGVicGkwdm55VDB6TDJ1ejVIRk9aSlhUd0FYbjZrN3NmLUc4ZkhsOGRpeWVROEs0UTh0NlFfclBCcHNlQ0JKSnltR0VodE1wLWxKTUdCcmhydTlNcno5MlA3QWdoRHROTzRfV2ppNktNS0pyRWl4SC1yTzFRWmszdlNEeHhyVE1WQXFhSQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-17",
-   "source": "Observador",
-   "title": "Tripulantes de cabine da Azores Airlines vão fazer greve em dezembro - Observador",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSTNuQnVqVjMyeFdPdUMwTkdINnpwRktOZ01wOGR3RUZMTkVkQXZ1emNFS1pBWUE5aHZyTHV1aTA5YWpKQXdsVC1IN2xqOXV0TXRjUzJsU3p0aHhDYTBiRENYemNDb3kwNk9RajVTaTJwVUlSdjFzUTM4eHZ4eWpnQTBKdTlXMExEcV9BUDhwT051Y0ZaT0xTdEtkSlJacGNYTnpNaA?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS"
-   ],
-   "category": "geral",
-   "published": "2026-11-16",
-   "source": "dnoticias.pt",
-   "title": "Detido no aeroporto de Lisboa homem procurado por tráfico de droga - dnoticias.pt",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUZfR0hETE1hV3N3U19OWHRvaXhYNDlkTzNLTDgwSWduc3kxckV6T1YxeUstRUh1LW1FMHJOc0FtMUNGc2VzT2NaSkZ6TnUyZFBweFlfUmpXYVZxSlJEXzczYlVBMjB2YVVpaE9iVVpVMDVYX3pBak12VWQtelJsQnpoY0s0OEJ4U01rUnY2MXplSUJpRE9UeWxZbl9tci1Fc181clk2MFQ1U2FKUTNv?oc=5"
   }
  ]
 }
