@@ -6,7 +6,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2026-12-11"
+   "travel_date": "2027-01-22"
   },
   {
    "airline": "FR",
@@ -15,6 +15,22 @@
    "price": 14.99,
    "route": "LIS-AGP",
    "travel_date": "2027-01-30"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Milão Malpensa",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "OPO-MXP",
+   "travel_date": "2026-12-22"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Liverpool",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "OPO-LPL",
+   "travel_date": "2027-01-29"
   },
   {
    "airline": "FR",
@@ -28,10 +44,26 @@
    "airline": "FR",
    "destination_name": "Bruxelas Charleroi",
    "previous_min": 20.99,
-   "price": 20.99,
+   "price": 16.99,
    "route": "LIS-CRL",
    "travel_date": "2026-12-15"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Eindhoven",
+   "previous_min": 19.99,
+   "price": 19.99,
+   "route": "OPO-EIN",
+   "travel_date": "2026-12-17"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Budapeste",
+   "previous_min": 29.99,
+   "price": 24.99,
+   "route": "LIS-BUD",
+   "travel_date": "2026-12-09"
   }
  ],
- "date": "2026-12-03"
+ "date": "2026-12-04"
 }

@@ -985,6 +985,17 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYVhReDhraTQyZXJDd3RQUEdEYVBtV3BlVDZHUnZvYVBuRnNVdFVwOGpWOXZlVGc0aUdQYjZHejRXd0FnXzVnbW1icl82dG90UE8wUk4tU2pNZVB6bkZiRmwtTk9IX3pCM2ljZzBGbldhYlVDbVdCUC14T2lXSHctTUUyZjE3T08tWVE2a0h2MFc5V0FkaVRaRjZHbU9TME5KMkZOUEdfR1JNWWFlRERUTnpHMG9YOTlUeVgtTTIwaUhnNWoxN1JEZzhIU2p1UVdLbmc?oc=5"
   },
   {
+   "airlines": [],
+   "airports": [
+    "LIS"
+   ],
+   "category": "novidade",
+   "published": "2026-11-20",
+   "source": "Facebook",
+   "title": "Novas rotas no aeroporto de Lisboa reduzem a trajetória comum feita pelos aviões que partem na direção norte para diminuir a exposição ao ruído dos residentes de Alverca, Forte da Casa e Santa Iria. - Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMUpKT0dDVE5rZ2tlWDAwcG1ERHF2SXVLX0dYVFBRQXI2UVRTU3BPNTJKTWNjSW11dWdsVnY1UWhXNTRxeTdWbFZqTE5yMk5rVUJhVWhUM0lsTWVUMlJVeTcxX2I2dG1RYUQwbm5zT1dYV3hfUElMV1ZCMndwbVV3ZXEzcElxSVQ4Q01ZUl9EeVlKaV9ObHlPbG11Zk5DR0sxUFVYT0E1Mm1oZHBwclpOeGtXWGxsaVROelNWSXVtdmUwUUF5WnYyT1BzMHlpdl83QXVXZzFNel9lV0M1d3drVDJ1RHpQZDdpUFlULQ?oc=5"
+  },
+  {
    "airlines": [
     "TP"
    ],
@@ -1051,6 +1062,19 @@
    "source": "Jornal Açores 9",
    "title": "Greve da função pública pode afetar voos interilhas nos Açores na sexta-feira - Jornal Açores 9",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjloT2ZfOFU2QUpHWkRkR2lSU2hZQWVLM0lYYktrdEdQaE5pb0Y5LVplenliQ1FWOWpTREVnU3FLekNXV1dnS09PWW5Kb2tEZFB6SnIzazBXOGxFZlk2WjIxVTdKZThQM2o1MlJrRXBtazdaRXZtSDNiVkhsNDNTck16YVUyR1E2LVJwUGROc19WUFRTT281YXVVNURUSHYwUGQ5cWp5cTJQNk5QRHQ5MzMyZlA?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [
+    "OPO"
+   ],
+   "category": "novidade",
+   "published": "2026-11-19",
+   "source": "Público",
+   "title": "Porto-Washington: nova rota da TAP estreia-se na Primavera | Voos - Público",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1kxNlV0cGM3WkRXakJpSkdBU2F2ZU5sMTZPbkNRb19iNWZUNHdidmNtSHdaa0J4dzg3NW1vSkFGWjR5OVFtVDlEcTRTaEdZRDdBRFlOcUwwRFUxMUNvcTRoYVY2cGEtUGk4WXZzV0RyYm5UUzhDWnIyNzRaRW5wbDR0eDY2SVdjVS1fSFFHNEY2bUo3T0VmRW1NQWFxWF9wXzhfMjF6TFo?oc=5"
   },
   {
    "airlines": [
@@ -1291,28 +1315,6 @@
    "source": "Portal Impala",
    "title": "URGENTE: Greve dos tripulantes de cabine da easyJet prevista para dezembro desconvocada - Portal Impala",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGdVYXgzUkhvWXRqd2c1dk5EVG9PR0pPbHVMTW01Q2t3ZjRqa0FyS1kwTmZmMk02M3RjaXZGTkZIWl9Wb2RycUdFbHh1UnQwTHJOclMxT2M0YWdUWkVGc0VSWXhBSUtkcG1hREcwTEdrQkZsZ2VyZlhteWNGUm9mbGNHZDJUSlBrc21OYzlsMzE1MlptWjZLOVhFTVJ5RF9qOEJUS1h1NHBpSUhUeHBqcFRCYlhzTk13cHBaQnU2U1phcktyVHc?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "SAPO",
-   "title": "Desconvocada greve dos tripulantes de cabine da easyJet prevista para dezembro - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWTVCc3lyLVh4cllDTjhJS3UxWDA5NE1vUEZRTnZuNVluZnRaMnhLQ3Y2Yk8zUDlHWDZyXzJjbUlIbW9YcXh4anZNdDQwNHNyTjJRVVR1NGQyQkVsYVV3dEE0blduRkl0MjV0YTcwYTRyVk9SUWRMMXJ2RldudDctVWRxR1Y2cGVzZmhGd3VGb2NDOVh4X0VfZGd2SWhrRW5WdWZjU3BRUEJJY1RmQjg4akZuMWMzTUVvcWhTYlFUYUVVaGhP?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "O Vilaverdense",
-   "title": "Desconvocada greve dos tripulantes da easyJet no Natal - O Vilaverdense",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQTE0TFlTMjhoRU9Md0J2Xy1oNWpZd0ZEVm44a0p5TmI5dWlQaGlVVGE2RG52TE8xZjBOdmVqZWFvbjNwLTBvU01GaVFnN05IVG41YmVXQ2V6SHg5MFpieV9UTXczMmpJRzRSZDdCMmEwZXc1MWJ2QjBYVUtIVVpoRTlGeGVWeHM?oc=5"
   }
  ]
 }
