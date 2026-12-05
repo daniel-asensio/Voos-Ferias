@@ -2,14 +2,6 @@
  "alerts": [
   {
    "airline": "FR",
-   "destination_name": "Sevilha",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-SVQ",
-   "travel_date": "2027-01-22"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Málaga",
    "previous_min": 14.99,
    "price": 14.99,
@@ -43,7 +35,7 @@
   {
    "airline": "FR",
    "destination_name": "Bruxelas Charleroi",
-   "previous_min": 20.99,
+   "previous_min": 16.99,
    "price": 16.99,
    "route": "LIS-CRL",
    "travel_date": "2026-12-15"
@@ -52,18 +44,10 @@
    "airline": "FR",
    "destination_name": "Eindhoven",
    "previous_min": 19.99,
-   "price": 19.99,
+   "price": 17.99,
    "route": "OPO-EIN",
    "travel_date": "2026-12-17"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Budapeste",
-   "previous_min": 29.99,
-   "price": 24.99,
-   "route": "LIS-BUD",
-   "travel_date": "2026-12-09"
   }
  ],
- "date": "2026-12-04"
+ "date": "2026-12-05"
 }
