@@ -3,6 +3,17 @@
   {
    "airlines": [],
    "airports": [
+    "OPO"
+   ],
+   "category": "novidade",
+   "published": "2026-12-04",
+   "source": "NewsAvia",
+   "title": "Delta anuncia que a nova rota direta entre Nova Iorque-JFK e o Porto funcionará 10 meses por ano - NewsAvia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDB1RmQybllTOWIwRDdpRVFZb0JaVnA3M2hPZG5OLVVia21XNHJfNEU2VUtIUFhnM3RXbGZOSVFBY05tWjJiblJiQTRkMGlMQWNXdnljQkw2b3dUWGs5djQ3YXpfNVd4MEhFRkZCTktMQUxjTWEwUllVel9SMzdkTmxTV1E4Yk9yMHJQUklHaG94ZXBfYzVoN2J2NTVnU011WXgxaGRHUzhLSUFrUVZLNG1yREgwSDMydlE?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
     "LIS"
    ],
    "category": "problema",
@@ -296,6 +307,17 @@
    "source": "Rádio Itatiaia",
    "title": "TAP anuncia promoção de Black Friday com passagens para destinos europeus - Rádio Itatiaia",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1R2RldmT2hzS0tPb1BLaDdKbFd2VGVfcDRlRUkyd245dEg4aVlxejgycmlTWHdRRnFmLXg0UFZKbENPXzBncWdpRnJFLWNnTzJwMlFZaldIbUFNVjlzRE9uQU01SHlRLWkzZUFUS3JDWS1tMU5LV29kcWpQODY5dzc5eWRUbE1yMVkwOVhHeVRVNzc2VjBfM2k2dnBpZ1V2bXQtSGVLdm04MFY4T05R?oc=5"
+  },
+  {
+   "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-26",
+   "source": "Correio da Manhã Canadá",
+   "title": "Greve no ‘handling’ da SATA com adesão superior a 90% – sindicato - Correio da Manhã Canadá",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR09Eb0Q0b0dOVE1TSHpwXzdjTmNDZE9MREJWSmhYX2RxQ3pzekhDVWpadmFqOVJObjh2OWZWQ0lyMERJNVhMUGViNU1oVWVtdkx1dDZyTGFHMkZLalhrb1U1VjVZTEwwOTNuTlZYMFhWd1ZGZlk0QWdHUWphVklIa0lVU3JYd0RrZ2hmVkdnMmxqRUs1SjRKc0YyeEdLQ0E?oc=5"
   },
   {
    "airlines": [
@@ -1293,28 +1315,6 @@
    "source": "SIC Notícias",
    "title": "Greve da easyJet prevista para dezembro foi cancelada - SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXNPMVVDYTRQT1oxajhKR093VUhMN0llai1DWTk1Q0pqa1hGZUJYSEdFRm1YV2FfcFZZSWNQNGtva1RkNTlrVGFaM0hhbWllcHRRRkZBRkdEYU5NdEZNMDNhUTlocURnRGxxcUhObkU5MlFpODlweUIyMjZ4RnVUQXU4bThNemI0dWxwTVZVMldLLUFXcXJiRExWWUZ2cnNaWGw2TU56Nl8?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Presstur",
-   "title": "SATA pede “bom senso” aos trabalhadores com greve marcada para Dezembro - Presstur",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUkQ5RVFuVnp3TFFIYi12V3dMR0dqUnNvdGZsb1Y4OUNnbmg1X1oyb09aaUsxTlRjbThmdVdNLWR3TnFfSWtLQmNpbjVWakh6RjhMaWpKNUJGaGJ3SEdKazVRYTNHZmZLc2hxZ2ZtVzdLQlVtd0hfZGQxWW5RcFU5dkFjUEdmeDRtaEtSVnBNNFVUaWpJQ0E?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Portal Impala",
-   "title": "URGENTE: Greve dos tripulantes de cabine da easyJet prevista para dezembro desconvocada - Portal Impala",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGdVYXgzUkhvWXRqd2c1dk5EVG9PR0pPbHVMTW01Q2t3ZjRqa0FyS1kwTmZmMk02M3RjaXZGTkZIWl9Wb2RycUdFbHh1UnQwTHJOclMxT2M0YWdUWkVGc0VSWXhBSUtkcG1hREcwTEdrQkZsZ2VyZlhteWNGUm9mbGNHZDJUSlBrc21OYzlsMzE1MlptWjZLOVhFTVJ5RF9qOEJUS1h1NHBpSUhUeHBqcFRCYlhzTk13cHBaQnU2U1phcktyVHc?oc=5"
   }
  ]
 }
