@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "promocao",
+   "published": "2026-12-08",
+   "source": "VEJA RIO",
+   "title": "TAP amplia oferta e chega a 17 voos do Rio para Portugal - VEJA RIO",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYU9CUDUtQ2JFSFNSeGpxMXJLZnU4TVpPQ2F0NGhUcDA1RHNDMUFaaVNNelhKUTR6ZUxwajhNbTZzMDM5WE5RS095MllZVzVrRDdQQkdtRmNOVWVKd25lSlpxVWd6ejNzcXYwSEtGekh4LWh2UEktQVZDMENSZnJ4dGVR?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-07",
+   "source": "RTP",
+   "title": "TAP. Greve dos tripulantes irá cancelar 1.316 voos com impacto de 48 ME, diz companhia - RTP",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTN2cy1pUFZiZW9SaWI1Q1VxR0JHZGh0N2NBRmJoOFM0NDYtaDdoMVROQUgzWWpwTGE2dFM2dzAwT3NDOFA1T3RHcW5vdFRSb0pYNEQtWlVic0l2blkwaEhCYmNZeGhjT0ZObUlPYnpKa0Z1eVJaaXhUMjl5Ykt5bzczOHZOYVJJSXllcXBGZHZOclkxbnRYdnZtZWJoSThrZjQ3MGVqbkRnZ2ZjQzV5QzEtZEdFZHU2T2J0ZFVXNllHQUUwQ0xxWGtB?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-07",
+   "source": "A Próxima Viagem",
+   "title": "Greve na TAAG ameaça voos entre Portugal e Angola no Natal - A Próxima Viagem",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN25xMm9SdmRLM2ZjMU1mZ0dlVEVjQXBIMFpzbWFuUFNOc1lfdEU4dGpiMHpybWdlWEJNZkMxRU9obkUwZ1hESkRhR0NZcDRXLUJBb3g2dlVrWGZEa3NOS0ZmOVRXWGkxNkl3dGRLNi1RN2VheVBXTjZKRWdzYlRPS25YR1lIT1l6?oc=5"
+  },
+  {
    "airlines": [],
    "airports": [
     "OPO"
@@ -12,6 +43,17 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlZ3Q3RuNDBDMEJ1NzR1c08zQUJfd3BYSTJyeVFWcHdfOFh0SVl1ZThLMVRFb3JWRXN1ZlI4V3l6akNrYjJXQXJXbFU4SURyQ1lKYkQ2QXNTUHpUbHpZSnJEZjhuY0ticzB5WlNSMHBHVzN3TFdjb2hsWHZ0SjVqUmJVek1RLWVLOE1wblpPOUw5YnpXWTc2alpIdDJHcV9TcG9RYVUwMDZJeFBfWDdZeXhNSWJEajBreHdN0gHAAUFVX3lxTE05b09kOTJBRUlOb3ZlNDEzeWVVUXg0Z3EwYlR3eS0wNndWNnNDLXYyN2psSUtKN0oyQkxaN1c3OUF5OWlqbzJqTUlMLUM2M0loYkszT0Rsc0JpQ3F5NGpDSkVmUXZSdzQwU1Z4cDFHR21pcHZzbjdVNEdxaDRXZzlUU2NBUW44eG4tR1J4NWVLNGt3U294SEY3Vk9mRHhkOVBBSFFCY2xjeWg1Y280dlB1RE9sQ2hLbFlQektrQ0hKWA?oc=5"
   },
   {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-05",
+   "source": "RTP",
+   "title": "Mais de 20.000 reservas de voos na TAP alteradas ou canceladas devido à greve - RTP",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQll0UHdweVJrN01ERXhfcjhITXNNZjVNU2ZwWFBpRUZHcFdNSjl3VVd4SE1vbmtPMnNtbFhHaTlJa0VyWFhtcHJnM1cyazlqLVlFc0FfNmtoQW5WWTJQYnNrZ3Q5TXMzbGhzbGlZbXhQYTBESk1EYlY1cjZYSnNJbFU2eDJMOWM0Y1ljTkxRZjhTNF9zUU1oSGNyM1ZBWkJod3RYM1U3eWlNWmpBLWtPQlBub0FqYjRHektmTkNKUQ?oc=5"
+  },
+  {
    "airlines": [],
    "airports": [
     "OPO"
@@ -21,6 +63,17 @@
    "source": "NewsAvia",
    "title": "Delta anuncia que a nova rota direta entre Nova Iorque-JFK e o Porto funcionará 10 meses por ano - NewsAvia",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDB1RmQybllTOWIwRDdpRVFZb0JaVnA3M2hPZG5OLVVia21XNHJfNEU2VUtIUFhnM3RXbGZOSVFBY05tWjJiblJiQTRkMGlMQWNXdnljQkw2b3dUWGs5djQ3YXpfNVd4MEhFRkZCTktMQUxjTWEwUllVel9SMzdkTmxTV1E4Yk9yMHJQUklHaG94ZXBfYzVoN2J2NTVnU011WXgxaGRHUzhLSUFrUVZLNG1yREgwSDMydlE?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "OPO"
+   ],
+   "category": "greve",
+   "published": "2026-12-03",
+   "source": "RTP",
+   "title": "Greve na Universidade Técnica do Porto contra perda de direitos na transição para Politécnico - RTP",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUs5NENDOTVpR29ucXI1WFhhVnBiVXhKNU9ReEg4Z2dRLW9DYWNncFVJQmtVR2xBV0dKc0tCWUhUaFBsT2VxY1JIZmdERWNWRElaT05TRm9oUS1GYnJaajFRenV6R3NPZURITHVBMGVBZndOWmVqRlZRNWcxckVsTHZ5RHlLdG1NWVl6SG1NdVJraGdCUVBSSHZkZlhUNUZURi0tS2pIN3FxeXZZU3BIMUZyMFlWZkVPbnM5RnZ2QWJsbVRmb0JpdTJqUFZwYUkx?oc=5"
   },
   {
    "airlines": [],
@@ -79,6 +132,17 @@
   },
   {
    "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-11-30",
+   "source": "Melhores Destinos",
+   "title": "2x1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros - Melhores Destinos",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnBSb19DeVV5X3hrbDJkMGpyZ2t0LWQ4WmdkX0xwMmtSV215Mm9ZejJ4SkFWUEhTcmVQMi1TRFJma0ZlenFLOU5ib0M0VE12emNpeW1hNE5WZHYzbUxsUmpvYUduMDRZQkxLeHpub2lPOVFwWldNeXFYZTBpS2JTT3I3cHkyQzI5?oc=5"
+  },
+  {
+   "airlines": [
     "S4"
    ],
    "airports": [],
@@ -131,6 +195,17 @@
    "source": "Observador",
    "title": "Trabalhadores do 'handling' da SATA admitem mais protestos após greve de quatro dias - Observador",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMG9YRUQ5Uk9ULTk1b0Q2MFRaWVRLaFJiN2c4WVJ1Z1ZfU3hBclZhQWx0QVpuS3d6SVExM3ZfeTVTRklRbzZhNkhtUVVYelk3azFJRjNsTVFCRGlfejZPZXFBUWtna01PZEFVVm1YMUttQmItNmlEbWh2dklmWVBaMHBTaXljVmtaWUpiU0ZBN3ZsUmJzajlINXFSZ2FfaG9pbVZSS2pqQm1oZktuZ2Y3TFZDdGhqSzQ?oc=5"
+  },
+  {
+   "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-29",
+   "source": "NewsAvia",
+   "title": "Trabalhadores do ‘handling’ da SATA admitem mais protestos após greve de quatro dias - NewsAvia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNuVC14N3FhbndJYmsxaHlSV2VONjJsNV9JRlduWnR4YURseG5VNUVKd2ZmXzBEaTRBeUtueC16NGpEdnZlT3F3Z1hjR2Y4R3A1U0IyZDN3eEZnTEdCWmFNV2JCSk9DeDBJRHkzeWozRlkzVDlGY2tqR3ZrRUhlWW4zLTdzN3hrOXVpbnVSbWVZN0Z2d2RvOTF6RDNvTG5DM3VubFMyZw?oc=5"
   },
   {
    "airlines": [
@@ -696,6 +771,17 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVDNjYkdCSk1seWVoVmVFeWdJMU43UXI4Q1JhQmV6QllEcXgyWlNRMm0yQzhISHhsQS04ajVkYjJoUFRmaVNQanluNWtvdDBtcDc0QkhUVVZqVUxFbTZsVE1yZWFPMk5lZjlXbGJPaU9Od2szaXcwaDZKelNBWDVxZDNxTERzYkNDNVdKMWM5ejIwNXlBVW45SjhMM0Y4T1hYVWw3Y0ZUeUI1U2haU1pJbVZxSnJuWVVYbVVaSHln?oc=5"
   },
   {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-11-23",
+   "source": "The Portugal News",
+   "title": "Greve da easyJet anunciada em Portugal para dezembro - The Portugal News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbUM2TDJnTnpINWtqcHNsNnF5ZjQ5SkdpWUVfNEpCUnh5YVd6YTlnaEt5TEZSb3BpU0s0Zk5JVU41b0w5YTE2Y0lCVjY1bnEweGlZZks0WjYwb2ZJTkZCNGRHNkNSWXNFaUoxQU5jOUFXM1VLYlFzQ0NKc2c1cHUyWmljaXhXX2pvSFVhcXFkckhZc0ZZeFN0eW1kTC1Dd1Mtd0g1aGROWHdyZVB0bHFGaFNaQkUyUQ?oc=5"
+  },
+  {
    "airlines": [],
    "airports": [],
    "category": "novidade",
@@ -1229,94 +1315,6 @@
    "source": "Turisver",
    "title": "SATA estima em 14 milhões o impacto da greve dos tripulantes e do handling - Turisver",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmlVM2JOc3BxT1BMZGNpbUVhRl9UWlpvLW8zUEFiQm1sd1I1cmk5NTVxWXBlZjhIS3ZkLWtkbEJleUVWZjBFZ3N4bU5tUjZ2Z0lJQlBhNkRXTWMxMlkxWGpSM3lnSWRWako0TF9tMmRBNnhOOVNUYnpwR2xsVU9lNjZRNUVLSFNxS3M3UUdrdk41U19yT0t1WmxvQQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Observador",
-   "title": "SATA estima que greves dos tripulantes e handling vão custar 14 milhões de euros - Observador",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblVFS29pVVU3OUNud1YzYkxiQ3E0blE5RmZVNTNpd1piejE0WlkwMThfdVdKbXVwSjZ6LWdWa2xpc0FDTVAzd0hOWmJnbEZaek83YXl2RGlzOU5SdHlGczFqQlZDYXppbXMtaU1LNGNDcURiWWhUXzdXU1o2enYyNDdVR1laVGRLczVJbHJZSlpKT3Z2RlZNaVBDd0tiTW1UYTIwZThNVmluV2REYWRSZVQzVTg?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "tnews.pt",
-   "title": "Tripulantes de cabine da Azores Airlines convocam greve de três dias. SATA estima impacto de 14 milhões de euros - tnews.pt",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTFjbE9wUF9VWHdOQ2lCRXdhc3R1aHNYcm5mZy01UE9ZVXd5X083RGQtaHpQR1RmbEV3RjdqM283VU9VN21HdFhNOFRlMElOeDlCTXhiY0dfWTB1cHdhOFhFVDZIYm55TVpjTDFiMUdzSVYwUUoyRUFPX0MtdVJ2MzNfdDR6UnlmU1ZzQ0FDNDZNVUtBYnB4YWwzb3k1U3BlbHRCRkpQZ3o5TGZMcDZ4dzA5djdPM2NuY1BNZVc2ZWtOZGczX1I3bQ?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Presstur",
-   "title": "Tripulantes da easyJet desconvocam greve prevista para Dezembro - Presstur",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVNmamNzOVFhMWpEVzJTY0pOZFppSDNoWi1EcjBVYkxld090NFFuREUzRU5GcEI4ZHJ6YjZ3aTNucFp1b0pjWnkzU1hNYWtWd2EyZU1HOTJuN2Z3cjZ3N3dKeW1zT1dDblp0ejNaQ0diWWEtVkhzS2dNMlowQ1NrenhIdXAwYk9XZENCRFd3?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "RTP",
-   "title": "Prejuízos na SATA. Nova paralisação agrava contas em 14 milhões de euros - RTP",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9hM25aZ0VVTmd4M1ZXVzNlbTA4Z3JCNkFMZ3R1cGxsMmdhRk5zN3JGVXBXcW1LM1EtV3dpYU1oUFhUQ3pOTG5FOEdROXVCb1JVSWo4TlE5MnhDY1p2ZWFtUko0V1oxUi1MVEx4ZGJ4YVFBVENBU3JZY3k2VGlyVUdaSGc1YWRidFpQTWQyanR4TmItN0RaUHdnamhQUGZ2RHltaFZyczdKbk9NWk1OMEI0clUtM0My?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "SAPO",
-   "title": "Tripulantes da Azores Airlines convocam greve para início de dezembro e companhia aérea lamenta - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTER1Tm9scWxLV0xBTGF4azZLdzhOTFFkdXZ2X1pwRU5fX250dHB0ZjF6WG9XUWtwc1dDaVRDeGJmN0ZEWjR2cEhFVmZXLUNnbEdic0RFR0pQeXRqenZRc1dRN3o2dnU2TVNMMkRjTUdmMVdXaEN0NHJ4ZzdXZURlSHRvNzBoTVJRZElkZVp6U3YxTlJCcUxGUUhNdkdVOEFGRnVSYVRTX3VjbnJKYUw1Zmpoc3pXN2xLYTRoaWhqWWphQVBfdm1FamlWTTdpZXItQmVyYlJWa3E3Y3M?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "pressnet.pt",
-   "title": "Greve dos tripulantes de cabine da easyJet marcada para dezembro foi desconvocada - pressnet.pt",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnZTLVRvZTN4WXdjT2FxZ0E0bEVRZkJoRUNEalhoWUJVclFHNk92emVWVVpkXy1OckZfT1FXZ2pjUlBra3J4NE5CeHRLc0ZkYWRvU1R6T3VJeUMxSnQ2enQ2SVl1N0RtNHZXb0lFMHRtckcwbG9fRmduMUkxaW41U0NKQnhQblNVdHZ1ZEJxM21oZURyUlN0ZnQ5TWxRVjJobGJZbGlBSGRBaWxIenZETHRoYw?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Jornal de Negócios",
-   "title": "Tripulantes desconvocam greve da easyJet marcada para o Natal - Jornal de Negócios",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQnJpUmtJV1UyQ1FDN3hCRmY1VTBSdlNEMEJOZ2FsMzJRa3VWcjZyN2RhUWRDQk1Od3pvcXlORmgwT3JmRTZiRHg2dkVieXI0U2NJUGphTHYtNW5fdk1NdU5nLWxNbVlzcXR4OFNDNkQ2VEpqTWR1Nk5WYUZnN2FSN3UzOXNmUVBzVl85VVRRZHZDS3d1X2M4VTJ0YlZwT05SOXkyUzdzdU1aSkdaeVItT0hOMnZqNWw4aEJWUkpfX2tSWlBPTjlMaDZR0gHEAUFVX3lxTE84V0xQaEM1VlFFUVBKR3lKWU42UzdVS3l6LXN3bDdlRWJDdWY3WFZaSU1EWWpObUktN2FBOVZDZ19yTUt4bkx4U1lJNzk0ZkQ2dVlWcUNRbG1Xamd4NEpCS0xsem9CXzlVMlppQ0d3Qko1ZWx2akRkTWVwSXZoRmI2clFrZU1vNmR2WDE0Z1BkdG1ZdmFCekd5UzFNMUd3OFVPQlNSUlNwM2c5XzU4THZwaTc0R1Y4cnFwU3lvU0pldEFVYUI?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Funchal Notícias",
-   "title": "Azores Airlines lamenta pré-aviso de greve do Pessoal de Voo da Aviação Civil - Funchal Notícias",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUNHY3hDSFl5bERSS3RYS0tndS11R3Z4dTRjd1pJXzdjRk5tVmYxYlh0SEtsWXV3OEFHUGN4S1hHNVExcVppWWxFRktoREFwOXFOVE5PZ0VHd3NaMlE1bFlvQ3VNNXBFVGc1QWllZnJ6bFQ4REhkLUNIbUs4b0pwYzZjOEh6YWs5dHRJS0NsSFNwLUdzUWZ5a3M2cFRwdmxXR21QVG9mV3RTdDZUYmRrWlh1RHNyNl92?oc=5"
   }
  ]
 }

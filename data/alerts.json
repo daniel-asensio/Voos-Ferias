@@ -2,11 +2,35 @@
  "alerts": [
   {
    "airline": "FR",
+   "destination_name": "Sevilha",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "LIS-SVQ",
+   "travel_date": "2027-01-14"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Valência",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "LIS-VLC",
+   "travel_date": "2027-01-15"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Málaga",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-30"
+   "travel_date": "2027-01-01"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Madrid",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "OPO-MAD",
+   "travel_date": "2027-02-01"
   },
   {
    "airline": "FR",
@@ -14,32 +38,16 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-LPL",
-   "travel_date": "2027-01-29"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Bristol",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-BRS",
    "travel_date": "2027-01-22"
   },
   {
    "airline": "FR",
-   "destination_name": "Bruxelas Charleroi",
-   "previous_min": 16.99,
-   "price": 16.99,
-   "route": "LIS-CRL",
-   "travel_date": "2026-12-15"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Eindhoven",
-   "previous_min": 17.99,
-   "price": 17.99,
-   "route": "OPO-EIN",
-   "travel_date": "2026-12-17"
+   "destination_name": "Londres Stansted",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "FAO-STN",
+   "travel_date": "2027-02-23"
   }
  ],
- "date": "2026-12-06"
+ "date": "2026-12-08"
 }
