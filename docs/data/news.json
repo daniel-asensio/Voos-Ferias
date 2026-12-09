@@ -33,6 +33,15 @@
   },
   {
    "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-07",
+   "source": "A Próxima Viagem",
+   "title": "Greve na TAAG ameaça viagens entre Portugal e Angola durante o Natal e a Passagem de Ano - A Próxima Viagem",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN25xMm9SdmRLM2ZjMU1mZ0dlVEVjQXBIMFpzbWFuUFNOc1lfdEU4dGpiMHpybWdlWEJNZkMxRU9obkUwZ1hESkRhR0NZcDRXLUJBb3g2dlVrWGZEa3NOS0ZmOVRXWGkxNkl3dGRLNi1RN2VheVBXTjZKRWdzYlRPS25YR1lIT1l6?oc=5"
+  },
+  {
+   "airlines": [],
    "airports": [
     "OPO"
    ],
@@ -1304,17 +1313,6 @@
    "source": "Correio da Manhã",
    "title": "Greve dos tripulantes de cabine da easyJet prevista para dezembro desconvocada - Correio da Manhã",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXJlUVRkMlFfT1p4ZXg0UWZQV1JXdzJ3MnBrcjNSeUs1T1VqTnRHRWwzaU53bmpHVmE3UmFBSm1sM290NDA3VFZrYUVyRWxiMTdUYVhEaFFtN0lieE9OYXFqdlR6MlBUS1liVmZMNzBPU1IxNHRzdHNfY0s5SkhpMkZCMWJ0M1BMRnNqdXNZMWpLcVJUS1ZLaExMeE1qalV1S2g3SDVWalYtZzFrVG9WaDNjRnBQS1ZXTDk2RNIBtwFBVV95cUxOMVpZdDdwTkdud0NsVDVIZ2pLSHZ5R0NhSi1KSFBuaHpBd1IzSEdpQXR6M19fRFBhckh5eUlzTngwamkxX28yTVQ4cmQ2aU9LR19ZaGpTcGxkdzNyeTR0bzJVS1NMcWhxWmdNSzJQMjJ3THkzVmJ6aV95cWljUDBaRmVlTHJvQlNZOTNoQURXeFhIelh5ZVlnMEtZQ1pqeWs5RVpQUW5wVjdGWjZaVVBDMEFrZGMybjA?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-18",
-   "source": "Turisver",
-   "title": "SATA estima em 14 milhões o impacto da greve dos tripulantes e do handling - Turisver",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmlVM2JOc3BxT1BMZGNpbUVhRl9UWlpvLW8zUEFiQm1sd1I1cmk5NTVxWXBlZjhIS3ZkLWtkbEJleUVWZjBFZ3N4bU5tUjZ2Z0lJQlBhNkRXTWMxMlkxWGpSM3lnSWRWako0TF9tMmRBNnhOOVNUYnpwR2xsVU9lNjZRNUVLSFNxS3M3UUdrdk41U19yT0t1WmxvQQ?oc=5"
   }
  ]
 }
