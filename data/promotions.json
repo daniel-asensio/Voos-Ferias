@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2026-12-16",
+  "booking_end": "2026-12-17",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-09T20:52:20+00:00",
+  "collected_at": "2026-12-10T22:35:39+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -48,11 +48,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-11",
+  "booking_end": "2026-12-12",
   "booking_start": "2026-09-08",
-  "collected_at": "2026-12-09T20:53:41+00:00",
+  "collected_at": "2026-12-10T22:37:20+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 42.83€ dos últimos 96 dias de recolha. Voo mais barato a 2027-01-10.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 42.80€ dos últimos 97 dias de recolha. Voo mais barato a 2027-01-06.",
   "destinations": [
    "Budapeste (BUD)"
   ],
