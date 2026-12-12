@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2026-12-18",
+  "booking_end": "2026-12-19",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-11T23:24:20+00:00",
+  "collected_at": "2026-12-12T22:06:00+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -158,29 +158,6 @@
   "title": "Porto → Berlim a 28.99€ (−34% vs. habitual)",
   "travel_end": null,
   "travel_start": "2026-12-13",
-  "url": "https://www.ryanair.com/pt/pt"
- },
- {
-  "airline": "FR",
-  "airline_name": "Ryanair",
-  "booking_end": "2026-10-27",
-  "booking_start": "2026-10-01",
-  "collected_at": "2026-10-25T11:25:05+00:00",
-  "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 28.99€ dos últimos 55 dias de recolha. Voo mais barato a 2026-12-05.",
-  "destinations": [
-   "Dublin (DUB)"
-  ],
-  "discount_text": "−34% vs. habitual",
-  "id": "fr-queda-opo-dub-b7ef1750",
-  "origin_airports": [
-   "OPO"
-  ],
-  "price_from": 18.99,
-  "source": "price_drop",
-  "title": "Porto → Dublin a 18.99€ (−34% vs. habitual)",
-  "travel_end": null,
-  "travel_start": "2026-12-05",
   "url": "https://www.ryanair.com/pt/pt"
  },
  {
