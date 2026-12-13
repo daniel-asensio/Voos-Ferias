@@ -6,6 +6,29 @@
    ],
    "airports": [],
    "category": "greve",
+   "published": "2026-12-13",
+   "source": "Euronews",
+   "title": "Portugal: tripulantes de cabine da Easyjet e Ryanair anunciam greves para a quadra natalícia - Euronews",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjJYOGN0NkRPQkVuVTc3RFFhcFZWdjJnTnFHcU9CWHc4MXpQWUNUN1d5RWdWOTRKNXc4d25lU0c5SFotRmxYcTFza1BwMzhIOVdqampEOXVycmNvaFJYNGtxeC10RlNZSF9DaTBZYkI2Ry1OX3U3Ykd5MjJQbUdWWFNWbzlGREI0bWFFaFU5ekNYc1N4dm5uU3V4T2U5YS1MUVhxRDc5RmhUdlBmb3l3NUxibDN4djEwbUdadVdHWDZTTGs?oc=5"
+  },
+  {
+   "airlines": [
+    "FR",
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-13",
+   "source": "RTP Madeira",
+   "title": "Albuquerque espera que greve da easyJet e Ryanair não afete voos para a Madeira (áudio) - RTP Madeira",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQU1sTjU5bW5iWG9VcHdyZHZRUWt4VXFtU0RuZkxlUHlMM0dVLVQ5UHFHRktraUpqUGlnZU9WQ3d3aVBvR0pRQV9pYXJXZWhNRG5rRnpQXzBDdWZZWHlick9GcW41ZWRqUGtTTGN4TEhxRmt2UkxuUnBtdE8zOVdzeElram9QaU5IY2hOWXk3T29wYUJHM0hBOWVQeVNuejJBU0xfdExzTVdVdnNoc0NVQUJ2RzZ2bk82eUE?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
    "published": "2026-12-12",
    "source": "CNN Portugal",
    "title": "EasyJet e Ryanair convocam greves em Portugal que podem afetar o tráfego aéreo no Natal - CNN Portugal",
@@ -319,6 +342,28 @@
    "source": "RTP Madeira",
    "title": "Greves na easyJet e Ryanair ameaçam voos para a Madeira no Natal e Ano Novo (vídeo) - RTP Madeira",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkozZUNLQk5xMDlHMDBVdWtxeWlDQkFiSzdkRnA4aS1NZFpDbzVkQVhqVmJLVmFkYjVIRi1aRHZmcnMtV2pGT1RwazhVVVFsWGljMjRSa3NLWmRiX09USElESHNlU3o2X2o1ZHg4eDlqYXdySDFfNHJVNTlTbDZ4OHNtWS00SGpwUTh5VW9oR0JlX0VDTUZ0OFNlQl9QTEdzd2JVNDU0Ujd3TnRWUUE?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "Observador",
+   "title": "Trabalhadores do handling da Ryanair em greve nos dias 27 e 28 de dezembro - Observador",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFg2b1dka095NGF4Z3lrMy03aHZxSkEzWlZvS2ExTUJGT21PSGd1RVlJTFljU2tNU0lpbXVPUlZZeUFMaXNrSEpFMmxac1A1S0FHaTdzMHNVRFJJUTd1MHZMNWYwb2FiNjBFbHdPb3QwMU9BSHF0elM4eUFkRHA0aFpVWXNmYTU1TktYRHpKd3l4cUUzaHBSSXdBNWpjWjJDb3FSclpORlNTUmhh?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "SIC Notícias",
+   "title": "Tripulantes da easyJet convocam greve de cinco dias abrangendo a passagem de ano - SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRE9jYXJvWjBxOTc0LUxJZGhCTUhlaUJIekdTbGRwSGlyVFFrdkJRVU1rZ2Q4SlpBdWNJeHBwdXJzbW1JS1d2ZmhYaUZKaUlEUE5mZ0g0aUVLc25tcGZrRUFnYXBZdWM1VnZNQlFmMldGTy1LZjFnUy1MVXJJeTlpRkxmSTdBVHhtYTZIazRPYkpnb0oxVHA5T1JOdTZMZTVMclQ0NlVWdGY2QTdaaTBiUnVESkFiQk9KbWtZVUVBVVV4MjhUYXpF?oc=5"
   },
   {
    "airlines": [
@@ -857,6 +902,17 @@
   },
   {
    "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "novidade",
+   "published": "2026-11-25",
+   "source": "Brasilturis",
+   "title": "TAP Air Portugal lança Colour Friday com passagens para a Europa a partir de R$ 1.720 - Brasilturis",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFVTenRRTXk4UENUQkpjV2ZCZ0lYYVVXZmVrQnhCaVJDS0xVZ0RZREtld1ZOSG1qWTZGWm1nYzJFUmJ4YWgzUDBkV2tOdFJ3S0ZrRUZqQUdhNGJfeDFFU2h2dm9fUWcxSkpSeDF5UlM3VlhSbDBZSzgyRmVZME5YbFAtUUNRbVBIZ0J1WlJMTHZqVVlaYkE?oc=5"
+  },
+  {
+   "airlines": [
     "S4"
    ],
    "airports": [],
@@ -1257,61 +1313,6 @@
    "source": "BOM DIA - Portugal no Mundo",
    "title": "Greve na Bélgica vai paralisar tráfego aéreo - BOM DIA - Portugal no Mundo",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tWjBkU3h5dEQ2M09PQXp0RklKd2ZsbmY3Ni1IZ3p5Z0ZWbFdOMjNIOXlfQXk5MUhaLUZDU0k2c04yMFNPRHN0N1pKN2VRaUtxMFQ3U1lFaFJsMTVudXU5blhOOWQxM3V6MUZBS3FtSTg?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-21",
-   "source": "dnoticias.pt",
-   "title": "Greve no handling da SATA pode causar constrangimentos entre 26 e 29 de Novembro - dnoticias.pt",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWhxZTc3LUFzRTQ3VGtOQ0h0R0pncHRSRW5BTmxNT1NpOWVJenltY3FpZmJIMnJLbkozNXI1VWZQWXl3RUhpREMtNURWQmlmTXU5UWFuU1h4MGdoQUh2X2hqd2lfbjJFYU5iUlJDVUhVRXUyaUoxb3JMVW9kWmVKeDdaYk5OUDI2ZEpRNC1nUExmZTN1bzFyTnlPNll6Q05MQ1pGdVp0OUd6ZVVNOGZkUmljU0Z2RUNtRV8wZjFHaWJYdw?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-21",
-   "source": "Notícias ao Minuto",
-   "title": "SATA reactiva plano de contingência por greve no 'handling' - Notícias ao Minuto",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1VZT25vVXhUX1F5SW5GNm5adThXOWtoUkVnb0JOMU1wTWNERFBpZFJUVkx1QkQ1ejBRVWI5aEYydFJCeEVqdXZsWDVLNjRQWWxOTDRid3R3S3ZDaDJDbHUyektKLTZ0OTc1amZtQ2k5d3BCXzlmbmNrZ0p2TE9xZlBGOEJsWHJKRjVLYjNZb1V6c0d6bXBBYzFiXy1VVGFBSUF3eGRiYTBjTXM?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-21",
-   "source": "Jornal Económico",
-   "title": "Grupo SATA ativa plano de contingência face a greve no handling entre 26 e 29 de novembro - Jornal Económico",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ294c2YxTlNrRjVNNktWeHFaZEUzRXB2VDh5YzJicnc5MjBTamUwOTBRNWxmTlQ2MlB0UmRoR2JQWXVFSHdkQ05VMEdaMms0MDFpN095Z2YyMy02a2w4Q3BGMVFSUGhZVzNTeGpnd2lIZXdsM1dtR1VLMjJIckk3QUN4U08td0Jkbk1fT2NJbXpnVF9FLU12MVpxdFRJRXluYmF5RE9sYkJjNXE5RnZGNmotWEU1cnIxUWRTQ2ZKaVQ4d29jRXdac2ZoUQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-21",
-   "source": "SAPO",
-   "title": "Como a greve de handling está a afetar a SATA - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaHVwTHZDbG5JWWV5RFBzT28xNjQ3Xzc4b29kN1JCbExjX0JsZEVxSTV2ZldBSnpkQmlWX19meUNhUUJnZTE1NlZINVJ4RURNSUN3YnJMXzB6M0tDX3I3UlA1ZzZyX2VYVVNfbFZoVFFCSXROUVdLb1QxZmNzUmV6bk8tdTMyc2ttUWdJU2I2VXdGQ1B4MkhQYg?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-21",
-   "source": "Presstur",
-   "title": "SATA activa plano de contingência para greve no handling. Tripulantes suspendem paralisação - Presstur",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVS0wVHRJS29uUzhYVnF0SWFfSzNzYjJ3SDY4WVN4dXN4bVFqRlctNFQ2dEVUTlNyOE9sSl9IekNuc3dlNTlNeE1QdjdNU1BiLTRXUTNWUGljWnlrQVhYRUZDRnVYVmIxLWFJMVZxUkRUcjNmTFZybzJ2cWZXd2F0Wk9TelRiaGpRaWhNeVZXbzI1SUtienhydXhVYS11NVk?oc=5"
   }
  ]
 }
