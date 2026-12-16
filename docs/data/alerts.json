@@ -6,7 +6,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2027-01-23"
+   "travel_date": "2027-01-08"
   },
   {
    "airline": "FR",
@@ -14,7 +14,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-VLC",
-   "travel_date": "2027-01-15"
+   "travel_date": "2027-02-13"
   },
   {
    "airline": "FR",
@@ -22,7 +22,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-15"
+   "travel_date": "2027-01-16"
   },
   {
    "airline": "FR",
@@ -30,7 +30,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-MAD",
-   "travel_date": "2027-02-01"
+   "travel_date": "2027-02-20"
   },
   {
    "airline": "FR",
@@ -39,14 +39,6 @@
    "price": 14.99,
    "route": "OPO-BCN",
    "travel_date": "2027-02-13"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Milão Malpensa",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "OPO-MXP",
-   "travel_date": "2026-12-21"
   },
   {
    "airline": "FR",
@@ -66,11 +58,19 @@
   },
   {
    "airline": "FR",
+   "destination_name": "Bruxelas Charleroi",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "FAO-CRL",
+   "travel_date": "2027-01-23"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Cork",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-ORK",
-   "travel_date": "2027-02-14"
+   "travel_date": "2027-02-07"
   },
   {
    "airline": "FR",
@@ -81,5 +81,5 @@
    "travel_date": "2027-02-05"
   }
  ],
- "date": "2026-12-15"
+ "date": "2026-12-16"
 }
