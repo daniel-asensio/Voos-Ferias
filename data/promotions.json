@@ -4,7 +4,7 @@
   "airline_name": "Wizz Air",
   "booking_end": "2026-12-23",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-16T02:17:01+00:00",
+  "collected_at": "2026-12-16T17:11:10+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -273,6 +273,29 @@
   "title": "Lisboa → Bruxelas Charleroi a 16.99€ (−35% vs. habitual)",
   "travel_end": null,
   "travel_start": "2026-12-15",
+  "url": "https://www.ryanair.com/pt/pt"
+ },
+ {
+  "airline": "FR",
+  "airline_name": "Ryanair",
+  "booking_end": "2026-12-18",
+  "booking_start": "2026-12-16",
+  "collected_at": "2026-12-16T17:12:33+00:00",
+  "confidence": "média",
+  "description": "Tarifa de hoje bem abaixo da mediana de 26.69€ dos últimos 104 dias de recolha. Voo mais barato a 2027-02-13.",
+  "destinations": [
+   "Roma Fiumicino (FCO)"
+  ],
+  "discount_text": "−36% vs. habitual",
+  "id": "fr-queda-lis-fco-4cd05224",
+  "origin_airports": [
+   "LIS"
+  ],
+  "price_from": 16.99,
+  "source": "price_drop",
+  "title": "Lisboa → Roma Fiumicino a 16.99€ (−36% vs. habitual)",
+  "travel_end": null,
+  "travel_start": "2027-02-13",
   "url": "https://www.ryanair.com/pt/pt"
  }
 ]

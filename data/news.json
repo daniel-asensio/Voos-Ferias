@@ -6,6 +6,17 @@
    ],
    "airports": [],
    "category": "greve",
+   "published": "2026-12-16",
+   "source": "AbrilAbril",
+   "title": "Greve fará a Ryanair ficar em terra porque trabalhadores não vivem do ar - AbrilAbril",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUNjWUEyLXpYbTZSaXRhQ3NwaVd0WWJkZktHX1Zsb1B3MXNTZXc0bnhld3hOMlZSeHBZTUl2TWhGdk5IaEdTS2NWY09sdEtTR0RUNWExOUVPR1VtVTRBR2F2cXlzUzVtOHJaaXg5VllWRFB0cl9uSENXSVRsOERnUVRRLXB6Q05wOGpSeHJiRi1QUDgzcGh4UVd0TW5LMUQyTVpjT3dGWno?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
    "published": "2026-12-15",
    "source": "Esquerda.net",
    "title": "Greve na Ryanair a 27 e 28 de dezembro - Esquerda.net",
@@ -703,6 +714,17 @@
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSDR2aVBCNnRzTERQLWNaSnJNcjhzVUstZlAxV0k3Nk1XbGVKVl81WE5GOFNBbHRsRGpIZFFrd1VmSHpiNnlpWE5XV0w3eG9qYndVNms4NGUwVkNrTkJYZ0p1YkN1d0NucGpydVV6eTByRnhPVDJCNlM2c0lBRGNHSnJDM24wTGJDOGhyR3BlbmVmQVFpRW1YSUFkTGd0VHFoVy1WNVIyNEs3TVdPTmhVOERkRXFRcmN4LWVWN3ozcTRqNkxxN0MwY2p4QlNGMHN5cXRxQkMyR1ktaUlLYWdHZzMtRHZsckRCQ3NFV0ln?oc=5"
   },
   {
+   "airlines": [],
+   "airports": [
+    "LIS"
+   ],
+   "category": "geral",
+   "published": "2026-12-01",
+   "source": "UOL Notícias",
+   "title": "Acidente com avião de testes fecha aeroporto de Lisboa por quase 3 horas - UOL Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRXo2LW9oQ0N3b2tLdHQ4YWJMUTdvT3ZZYlpkU3g4NXJwTjRoc243ZXFDcExqREhXN1BSS2lQUzMyX1lQTE1NLUdqVzNFR1BVdlFJbDIxZ2Y2VGFnQlpNRFJGVU9DZkMtckVTXzB4QmpMRXFibnJBYVJFdlE4Umc4UHNycENHR29IRVBfVHEwS2lXNUlFa1NrUUxCZjRLbUN4TE9xUldSelIyRzBFS3RxcGVJVUFGbjVzOUVMMVd3aEVfSzBaTXlIVURzZzVLeko5SjlaNllLNlZETHJiUGZ6eFNtTnI?oc=5"
+  },
+  {
    "airlines": [
     "TP"
    ],
@@ -1306,28 +1328,6 @@
    "source": "The Portugal News",
    "title": "Ryanair anuncia três novas rotas do Porto para 2027 - The Portugal News",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGRva1Y4cWMxcnozbERWaF9NSnRwaFNadmZramlkRi1JN29rYmZYbU9xcU1XdkhQY2hwRGtKeGdlU21QSWFzN2FIZUQwcE9lcnhWSm1PbkItdjB4Qzcwc2hyakV4Nzk2NDF1RUxmNWRVbDVDMDhGaGg0eGV5QzlsYkpva3pOS05XeDFUXzRwQVZDdXU5VE80bFo2QkZnaGIya1NLWXEzN1NXTzdrMTBIVGQ5MkE?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "FAO"
-   ],
-   "category": "problema",
-   "published": "2026-11-23",
-   "source": "The Portugal News",
-   "title": "Sistema AIMA continua a causar atrasos no Aeroporto de Faro - The Portugal News",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSm1FTWFONUh5T2N0azBRWW1hZVMxamtYQnF3S0dhUlVXY043bUctVGc4OGE2MVY5TDdlN0hsRWY3eGxLWG85aE9uYWItbk4wWjk1Snl3QUVjSjU1VjQtRXBSUW1oV1JhUk44c0ZVSF8wSEJfWndJQVQ5VFJtUDFRT19iM3lVWXc2WklZeUVaSnlLelYxYzdtWks2XzBhWlBkLWZWclJTRm83ZEZxTFpwaEIyLXNEWUR2eTBCTnl3?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "FAO"
-   ],
-   "category": "problema",
-   "published": "2026-11-23",
-   "source": "The Portugal News",
-   "title": "Relatam-se situações de caos nas filas do aeroporto de Faro - The Portugal News",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDFUT3FWV3k0WkxDSXlvLW4zbl8zWEVzczlDX3FTWGdST3puV05VdmpSTzFjYTB1c2ZQM25QSXNCaC1Hd3pHTGtBQm5TMXVqWGlnaEFXSEowbVlpN0hFUDNSc05EbHktX0xKSmZHQnhQc2pBalU3a3RGMVllRTk5TlYxTHcwNUtiQnN2Wnota2xRZDRNaF95M0RMT0RSVEl0TmJzbzVwWk9jRjQzX3YxYnZGdUQtUGZWOGJiY2hIaw?oc=5"
   }
  ]
 }
