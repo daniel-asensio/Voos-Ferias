@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2026-12-24",
+  "booking_end": "2026-12-25",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-17T12:58:16+00:00",
+  "collected_at": "2026-12-18T12:39:51+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -25,22 +25,22 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-01",
+  "booking_end": "2026-12-20",
   "booking_start": "2026-09-05",
-  "collected_at": "2026-11-29T15:31:28+00:00",
+  "collected_at": "2026-12-18T12:41:39+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 90 dias de recolha. Voo mais barato a 2027-01-22.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 106 dias de recolha. Voo mais barato a 2027-02-19.",
   "destinations": [
    "Frankfurt Hahn (HHN)"
   ],
-  "discount_text": "−32% vs. habitual",
+  "discount_text": "−40% vs. habitual",
   "id": "fr-queda-fao-hhn-3c0791b1",
   "origin_airports": [
    "FAO"
   ],
-  "price_from": 16.99,
+  "price_from": 14.99,
   "source": "price_drop",
-  "title": "Faro → Frankfurt Hahn a 16.99€ (−32% vs. habitual)",
+  "title": "Faro → Frankfurt Hahn a 14.99€ (−40% vs. habitual)",
   "travel_end": null,
   "travel_start": "2026-11-20",
   "url": "https://www.ryanair.com/pt/pt"
@@ -117,29 +117,6 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-11-02",
-  "booking_start": "2026-10-01",
-  "collected_at": "2026-10-31T12:25:13+00:00",
-  "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 61 dias de recolha. Voo mais barato a 2026-12-20.",
-  "destinations": [
-   "Birmingham (BHX)"
-  ],
-  "discount_text": "−32% vs. habitual",
-  "id": "fr-queda-fao-bhx-cd25f897",
-  "origin_airports": [
-   "FAO"
-  ],
-  "price_from": 16.99,
-  "source": "price_drop",
-  "title": "Faro → Birmingham a 16.99€ (−32% vs. habitual)",
-  "travel_end": null,
-  "travel_start": "2026-12-04",
-  "url": "https://www.ryanair.com/pt/pt"
- },
- {
-  "airline": "FR",
-  "airline_name": "Ryanair",
   "booking_end": "2026-12-08",
   "booking_start": "2026-10-01",
   "collected_at": "2026-12-06T15:38:58+00:00",
@@ -163,22 +140,22 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-19",
+  "booking_end": "2026-12-20",
   "booking_start": "2026-10-22",
-  "collected_at": "2026-12-17T12:59:38+00:00",
+  "collected_at": "2026-12-18T12:41:39+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 105 dias de recolha. Voo mais barato a 2027-01-17.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 24.49€ dos últimos 106 dias de recolha. Voo mais barato a 2027-01-17.",
   "destinations": [
    "Eindhoven (EIN)"
   ],
-  "discount_text": "−32% vs. habitual",
+  "discount_text": "−35% vs. habitual",
   "id": "fr-queda-fao-ein-53fe3dab",
   "origin_airports": [
    "FAO"
   ],
-  "price_from": 16.99,
+  "price_from": 15.99,
   "source": "price_drop",
-  "title": "Faro → Eindhoven a 16.99€ (−32% vs. habitual)",
+  "title": "Faro → Eindhoven a 15.99€ (−35% vs. habitual)",
   "travel_end": null,
   "travel_start": "2026-12-04",
   "url": "https://www.ryanair.com/pt/pt"
@@ -209,22 +186,22 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-19",
+  "booking_end": "2026-12-20",
   "booking_start": "2026-11-02",
-  "collected_at": "2026-12-17T12:59:38+00:00",
+  "collected_at": "2026-12-18T12:41:39+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 105 dias de recolha. Voo mais barato a 2027-02-26.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 106 dias de recolha. Voo mais barato a 2027-02-26.",
   "destinations": [
    "Frankfurt Hahn (HHN)"
   ],
-  "discount_text": "−32% vs. habitual",
+  "discount_text": "−36% vs. habitual",
   "id": "fr-queda-opo-hhn-475c561c",
   "origin_airports": [
    "OPO"
   ],
-  "price_from": 16.99,
+  "price_from": 15.99,
   "source": "price_drop",
-  "title": "Porto → Frankfurt Hahn a 16.99€ (−32% vs. habitual)",
+  "title": "Porto → Frankfurt Hahn a 15.99€ (−36% vs. habitual)",
   "travel_end": null,
   "travel_start": "2027-01-22",
   "url": "https://www.ryanair.com/pt/pt"
@@ -255,11 +232,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-19",
+  "booking_end": "2026-12-20",
   "booking_start": "2026-12-16",
-  "collected_at": "2026-12-17T12:59:38+00:00",
+  "collected_at": "2026-12-18T12:41:39+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 26.39€ dos últimos 105 dias de recolha. Voo mais barato a 2027-02-13.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 26.19€ dos últimos 106 dias de recolha. Voo mais barato a 2027-02-13.",
   "destinations": [
    "Roma Fiumicino (FCO)"
   ],
@@ -278,11 +255,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-19",
+  "booking_end": "2026-12-20",
   "booking_start": "2026-12-17",
-  "collected_at": "2026-12-17T12:59:38+00:00",
+  "collected_at": "2026-12-18T12:41:39+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 105 dias de recolha. Voo mais barato a 2027-02-12.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 106 dias de recolha. Voo mais barato a 2027-02-12.",
   "destinations": [
    "Dublin (DUB)"
   ],
