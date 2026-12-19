@@ -2,6 +2,17 @@
  "items": [
   {
    "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-18",
+   "source": "RTP",
+   "title": "TAP cancela 36 voos no dia da greve dos pilotos e reagenda viagem de 27.000 passageiros - RTP",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZjBsdU5RTzZGUjVUM0NMTG80Z3UxNk04VFQ0aDZNRkJUVm91WmFJZGR6bE1RUHh4Z1BaWE53dmlob29PN01XSlJsMWN2eUt6c200R1BUYjd6eWxQbm1ZazFMdUZOYlV1azhVXzV1U2NLN0J1SVFnQXRpa3F3cGg1MkdVVndnTVdCaFYwVnN1VWZocWF2dTBzd3BXdzd0aG1Md3VneUFqaU9ZRy1sdDFKeWRyT2pQZzhMYkdhSi0xYTRGWlNaWXc0?oc=5"
+  },
+  {
+   "airlines": [
     "FR"
    ],
    "airports": [],
@@ -710,6 +721,61 @@
   },
   {
    "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "Jornal SOL",
+   "title": "Tripulantes de cabine da easyJet avançam para greve de cinco dias na passagem de ano - Jornal SOL",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNODkzRWVpUDlYTV9qWmJIM2xQVW5aaDluamVKUWZQVTNXOGk0cFE4TzBfaHloZFlnekZhMk1vYTdVU1ZrRDM1YkVlbGZ2YXU2OGk3bU5yOWU3cXZrMDdzMElzalJReU5YVmpfSE1icm5LZmtYWnRadDNMaE80bHppTnR3UEUzWGhsOU5wUlBfVG1VRTZwTlY3Wll3aktlZlE5VUNhQkRzcFBvOUpPUi1IVUZnWldjWjJiLWtwWWU4N0l2akItMlNwRi1NMWc1MDhwMGx4MGpDcGEycS1JSjlaUVVYWlZDbU9uY05r?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "Correio da Manhã Canadá",
+   "title": "Trabalhadores do ‘handling’ da Ryanair em greve nos dias 27 e 28 de dezembro - Correio da Manhã Canadá",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2JpN1hyalU1WjJZZmdNUU1weHBMemxjSlJWYUpBakFHT2V0OWpsdThaN0JncDVqSUI5Y2haeGhWLUpoRUp4eXVERXhyZUp4TUVDUmtvcW1rY1JhckxXNmdGVkdhYWdQb3RFU25qSk9xMWlnZWlkSjRESFhpaWNlb21KVlpfT0JJQkRORHBfbWRHWmVaRWhOMjc5WjZTcXN6Y1Bsb0tGVXltWVlCMVI2ejlB?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "Diário de Aveiro",
+   "title": "Recusa de aumentos salariais leva trabalhadores da Ryanair à greve - Diário de Aveiro",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFdfbDNCelA1Sk1HRFktbWlKNG1kWllIdUd6SVhpeVpubm9LVHhJWmk5UlJ3RXEtYzlLSE9rM2lHX2lzWTZYOHJwajE2UXFmU3dBa041OEp4Z0dJc2pTT1o2SUtZc2xfUktybXpkX1JoOHk5cnhZVV9oVEdRMkM5RjlteEZIbFc5NWJranhjLVp4RjY2MW80M1h0Rl9NT0ZYTWJodnVUa2pOZw?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "dnoticias.pt",
+   "title": "Trabalhadores do 'handling' da Ryanair em greve nos dias 27 e 28 de Dezembro - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXNlUU5ZUlp1anhIRThVd0ZEU1BrcHBxVkRWQTRvbjZTLXJyODNRTWVjTDl6NENPSnpEMUNQQTFFN3UtSnh4dGJhcnJVS1lxc2pQQUxYb05ZMElNYTdjR1B6T3k4VWxadTV6T1JzcDVzR2hQQy1iYVMyQVV2MWJESGhDWjFFTEJ2WEdrY1NvWjJaZFFpeHB3XzJOemNVemY5d05ZcVVHVjc0a01kUTV3Ynh0WjUtUncxZXQza0hfZw?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-12-11",
+   "source": "RTP",
+   "title": "22h Ryanair. Dados de meio milhão de passageiros expostos - RTP",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYXFhQkNwMVhCa2JPZThDSW03cTJpQ0ZOSzNERU5MNVBlWHFCTkN4YktLajBmdlZqSUMwU0VIc01Rd3NGRngyMFl1b1QxNEdXVFJhVEhETldDXzhkQXVOb283T2dFX2t5Zm5SRk1SQzc2N19jRmhvUEZMay1UTFIxaGFtT0o1YXBhRUYyR3lfWHFZZnh5enpFTTZmMzhtckt5ZUVWeWhRV1lEVkhHS3dZU1NZSzA?oc=5"
+  },
+  {
+   "airlines": [
     "FR"
    ],
    "airports": [],
@@ -718,6 +784,17 @@
    "source": "Jornal de Notícias",
    "title": "Trabalhadores do \"handling\" da Ryanair em greve nos dias 27 e 28 de dezembro - Jornal de Notícias",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd2RvYkgteTJLY2VRaGNpOGx5Z25zQnhTU3RpenZkeTREUk9DQ0JudmUyVEZpdVltdC1uQ0xVSlduNjBGVFo1eV91OGxsWkNZbXJzVWdIMG5WaE5oVDl2djltblVaaGUtMHVKX3lzRXdZX0ZnMGlra3EzbnJYZEZTNllqR3ZVRktuVTI2ck9UY2xOMWpTSllUOXdtU1lkVTc5Ny1GSk1yRzbSAZgBQVVfeXFMUGFSeHpYNC1PNURKOVhfUlhJRS1tckZCc0w5blpkVHhDaWZ5ejcyTXBXUE4yN3ZIazVxNXVucC1DVVNSdnd6TGdmbWRqY2NxREdWQUdmQlAydDIwQklOb0QyN2g2bkpWN0FfTTlqVTFxMEpZUmZOTnd2LUs3dUo4THpwbURsbVRNOGViMnkzRElNZV9ERkpqWVA?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-12-10",
+   "source": "RTP",
+   "title": "Debate quinzenal. Privatização da TAP e jogo online marcaram o debate - RTP",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQU9ob1QxRWFOdWRYcVJDeWcybExFbkNQc25WVF8zcW5ycTVOMEZDRmRIX0t4ZlZ1WHI1c1F2aWcwU0dKYzV0b2tCanlNZXdWcWlZUUFtaWZKd3VNYXFPNVdyM3l3dEVlS2thOWxBUTZTcGdRSlFnVFIxZHgwRnppYy04eE5hdnc2MlB3RzRIWDdmYWR4SktPMjV1aklxQ0l4eVpRUXRlVGFFMGNETzJSbGV2Z08?oc=5"
   },
   {
    "airlines": [
@@ -1221,6 +1298,17 @@
   },
   {
    "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-11-26",
+   "source": "New in Oeiras",
+   "title": "Black Friday da TAP tem voos desde os 30€ para a Europa e 360€ para o Brasil - New in Oeiras",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlJzOG4tejVUQlh6NXowdU5XNkoyV1BvWU5iZ0JQQ3BhTFkxQnlnSThab3puUG85SW12a3Q5eDFuZW9DVnhRWlRlajRaUjRvVjVMbTNSM19rUXkxTjZtZ1hKYnMxWUMxaFh3NDFhZV9jMWJGcndyRUhxS0FGdl81bW1NTmRiWFNFN3FDbURIXzN5aHRaWnl3djVZX1dOdGtwdG1OYXM5bXdNdTZKaHpmY1lWWEF0bGM?oc=5"
+  },
+  {
+   "airlines": [
     "S4"
    ],
    "airports": [],
@@ -1240,96 +1328,6 @@
    "source": "RTP Açores",
    "title": "Greve Handling SATA: CCIAH diz que sindicatos não podem ignorar a economia regional - RTP Açores",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHczWTA1TGdCWjcyN2JzZTE3dGlYbFhzSlkzYzFkYWtEdUotT2twVmVjWHZMWTJJTk9kdi12c0tIbnZqWllQSlM1ajB3c241cXkzOWdzUXhxSFVnSkpsVTJLT3pQWWFnMWdvVk9BMlhxNElKSU1rcUxQUWh2emdJZDNzUDF5TDlMa2VyUEVDNEhjLVpnVUttNlhFbGhKZWVEQy1Id2Y4eF91TEllM3VvQ2VJMTQ?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-11-25",
-   "source": "Melhores Destinos",
-   "title": "Black Friday da TAP! Promoção tem voos para vários destinos da Europa a partir de R$ 4.223 em até 10x sem juros - Melhores Destinos",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVFVejRySE80bGQyazUtcUgybVk2NDU0b3pmeDZ1WnUwX0o4MVpqSFYzMWVuR1B4aXFSTmhzYWI5UnZRc3Bra014c25aTERQVHhiazVCbmRRejk4QzBKUFlRcXRRNTNMR0lHZng2Sjc1NmdGb1lrXzVlREV6R2Y4MUY0MkV1NDBl?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "OPO"
-   ],
-   "category": "problema",
-   "published": "2026-11-25",
-   "source": "Partido Socialista dos Açores",
-   "title": "Mário Tomé denuncia atrasos na ampliação da pista do Aeroporto do Pico, falta de investimento no porto comercial e impasse na construção do novo Centro de Saúde das Lajes - Partido Socialista dos Açores",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOV0UwbEE2aUI2bzcxVUVKa3BDU3hXM0ItWi1MTy1oN21Zeno3WFB2eUt3cWpFdzd6bHhIQlBzaFZOX05EZW5XR3AzQWhFMG9fWUxTR0FBS1VJd1AySjhGMTZaSDdRN3J3RUl5X0hSY29Pa1FaYV9oQ3VESV9MNXJCczNKQkpXX2wyYko3ZmtiZ2N0TklzeXBoTlZIVGY3Vy1ISzdjUUdUbTRVWUJvOHJ1Y3VQcnFMbTVUNjNndlVyNTBSNENlV0RXMjI1aVhiN3g2SFZYejNsUFgtZkhET2lqQmE3bWdyZmI4TVlqbXprbTZPU0RGUm92bXg0N1dYd1hneDFkanJ1ZThxUWhyMXZlaWZaUC1MRXNIWU4wbFJCTEZZOGhBN04xWXVMZm5tUQ?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-11-25",
-   "source": "Panrotas",
-   "title": "Tap Air Portugal lança campanha de Black Friday em voos para Europa - Panrotas",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN0RUTU05NEVNRmstT3UyamNid3JIdHJSdDVZamlXd3hpbEY3RG12M2ZlV3poSDMta2RuNFZCbTZ1VXR0RVNnOEJqcmNnQ2Q0enFDTzFEM08wMEdNWGNnOFlYV0V1MFlmRHhUd1o0a2RzOHFiWXhfR3RzYy1IZTRFc3ljcjBqU0lMUHhneHJyZGpMb1liTDZyWUJBZUM4UXdCVzFYWGctU3JsU1Zna0gzSEg1cEo2dTRCNVFWN3BNQkx1aVRIdHM1YlZzeUw?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-11-25",
-   "source": "Melhores Destinos",
-   "title": "Black Friday da TAP! Promoção tem voos para vários destinos da Europa a partir de R$ 4.054 em até 10x sem juros - Melhores Destinos",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVFVejRySE80bGQyazUtcUgybVk2NDU0b3pmeDZ1WnUwX0o4MVpqSFYzMWVuR1B4aXFSTmhzYWI5UnZRc3Bra014c25aTERQVHhiazVCbmRRejk4QzBKUFlRcXRRNTNMR0lHZng2Sjc1NmdGb1lrXzVlREV6R2Y4MUY0MkV1NDBl?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "novidade",
-   "published": "2026-11-25",
-   "source": "Brasilturis",
-   "title": "TAP Air Portugal lança Colour Friday com passagens para a Europa a partir de R$ 1.720 - Brasilturis",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFVTenRRTXk4UENUQkpjV2ZCZ0lYYVVXZmVrQnhCaVJDS0xVZ0RZREtld1ZOSG1qWTZGWm1nYzJFUmJ4YWgzUDBkV2tOdFJ3S0ZrRUZqQUdhNGJfeDFFU2h2dm9fUWcxSkpSeDF5UlM3VlhSbDBZSzgyRmVZME5YbFAtUUNRbVBIZ0J1WlJMTHZqVVlaYkE?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-24",
-   "source": "Notícias ao Minuto",
-   "title": "Câmara do Comércio de Angra critica greve no 'handling' da SATA - Notícias ao Minuto",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU9rNlM1Tll2c0U2WktoVjRUejdfU1hEMVBHR2I5NWh5ZDdJYnV5eWN5VkZmSFVkTGZxdkhvSTNEY1dDa3lZeE9kRnUyTDVONEpHMFZyYmRJSnBzSmU4Y2FrRkVuc1pfLUZ4MnctaGlyU2pmbVZONnlWaWQwUzNlUFdIemdhbVNOWlN0ZG5uRDNPUm5EZkY0Sk9FX0YxazFMNTdzMkcxVUl1REE?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [
-    "OPO"
-   ],
-   "category": "novidade",
-   "published": "2026-11-24",
-   "source": "SAPO",
-   "title": "TAP Air Portugal com nova rota entre o Porto e Washington D.C. - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVBDMnh3TGVwbGVfdlIxM295TjBLX2VNbExsd2VZWWtXOVV3Yy01Z3VqSWxqR2FhSGstanVDem9FNmh5VHNYQmZZZjR1QVlnOGg0THhodEdOcTFLakgxbVdWdFo3XzJ5RTJ6azdpRU1QNzNZNDlvYkRwempnVVdDUDVXd1NaYjAweEIwWEsxRHN6Qi0xMkJYQ3g0b2h3MnlpU2hSaUZnQnZLT0w2OHhV?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "OPO"
-   ],
-   "category": "novidade",
-   "published": "2026-11-24",
-   "source": "tnews.pt",
-   "title": "Volotea inaugura nova rota entre o Porto e Clermont-Ferrand, em França - tnews.pt",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzFQMjRlbzk1VTZMQUZLaGc2TGl3MzlLZ3VVdG9ITGkxRE5JbFR6Z2ZpY1NTak1tVzJIYTYwLTJOdGhjTmJsS0cxR1l4ZThHNGVwdGoyX3c1a2ZHVGEtdG9idUNQdDg0MzVMSVVBcDNVZGJmSzE2VFIxa2tzMzZhNkljYkRMclM5RE1ZcjdDOUQ?oc=5"
   }
  ]
 }
