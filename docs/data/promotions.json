@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2026-12-26",
+  "booking_end": "2026-12-27",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-19T11:59:22+00:00",
+  "collected_at": "2026-12-20T12:09:00+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -89,29 +89,6 @@
   "title": "Lisboa → Edimburgo a 15.99€ (−30% vs. habitual)",
   "travel_end": null,
   "travel_start": "2026-11-17",
-  "url": "https://www.ryanair.com/pt/pt"
- },
- {
-  "airline": "FR",
-  "airline_name": "Ryanair",
-  "booking_end": "2026-11-04",
-  "booking_start": "2026-09-26",
-  "collected_at": "2026-11-02T15:47:15+00:00",
-  "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 63 dias de recolha. Voo mais barato a 2026-12-01.",
-  "destinations": [
-   "Nápoles (NAP)"
-  ],
-  "discount_text": "−32% vs. habitual",
-  "id": "fr-queda-lis-nap-f869fdf6",
-  "origin_airports": [
-   "LIS"
-  ],
-  "price_from": 14.99,
-  "source": "price_drop",
-  "title": "Lisboa → Nápoles a 14.99€ (−32% vs. habitual)",
-  "travel_end": null,
-  "travel_start": "2026-10-29",
   "url": "https://www.ryanair.com/pt/pt"
  },
  {
@@ -232,11 +209,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-21",
+  "booking_end": "2026-12-22",
   "booking_start": "2026-12-16",
-  "collected_at": "2026-12-19T12:00:55+00:00",
+  "collected_at": "2026-12-20T12:10:36+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 25.99€ dos últimos 107 dias de recolha. Voo mais barato a 2027-02-13.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 25.99€ dos últimos 108 dias de recolha. Voo mais barato a 2027-02-13.",
   "destinations": [
    "Roma Fiumicino (FCO)"
   ],
@@ -255,11 +232,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-21",
+  "booking_end": "2026-12-22",
   "booking_start": "2026-12-17",
-  "collected_at": "2026-12-19T12:00:55+00:00",
+  "collected_at": "2026-12-20T12:10:36+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 107 dias de recolha. Voo mais barato a 2027-02-12.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 108 dias de recolha. Voo mais barato a 2027-02-12.",
   "destinations": [
    "Dublin (DUB)"
   ],

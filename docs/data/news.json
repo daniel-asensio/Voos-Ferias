@@ -2,6 +2,41 @@
  "items": [
   {
    "airlines": [
+    "S4"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-12-19",
+   "source": "dnoticias.pt",
+   "title": "Prazo para propostas de privatização da SATA Handling prolongado até 29 de Janeiro - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkV2czZLVTBUQzBDLWZrMk1ncjdHdG05R3UwOTFoTTd3Sk5hc3lwSGVMU2M3bmNxWmNUc0tYX3RhV1BKWE9LVXExVTVLTmZTS0oyTDJuM0J2OVNjMmRicHNSdGg2MGR2bWZfVE44MWlmTjRBLTVBM1FzMXF5WmFtUThpMHJtb2MwcmVCWTFxMV9IcHozX2RLNEl4ZEdvNURvZ2JrMTJJai0ycXEtZkVqOUZkMFZjVnVibzMybVhJYmhseHhU?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "LIS",
+    "OPO",
+    "FAO"
+   ],
+   "category": "problema",
+   "published": "2026-12-19",
+   "source": "Jornal Económico",
+   "title": "Maioria dos passageiros afetados por atrasos e cancelamentos nos aeroportos de Lisboa, Porto e Faro não tiveram indemnização - Jornal Económico",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUjRONGFCVzZiV2pkdlNINHJyQUo4MXkzc196ZkUyZzRoYXpKdnZPUkt3MVo2Uy15RzJOcmU3Q3BoYVZWTGsxS3hmcUp4dXcxUDl6RERwbG8yLUhXUmhwUDNXUDA2eDB0T1ZSQ1dFTnhhUjRKcVZ1SUpNWGtMYlFSRTFFLUhoSHJDZVlucmJ1WHhfaTE4X05BSWVQdFZsMURLUzRieUtqbnNzSUhsRnRkdG9ZeEdtTnpvb25laURhd3VEN3JrZ0o2SlEzN3g2bXpneWEzNFh0ZjllZjJjWDlnUXliVmJJZ2VXWXRWUXhKeWllLThSLVVfR0EzYkNQal9WckhvM3dB?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "LIS"
+   ],
+   "category": "problema",
+   "published": "2026-12-19",
+   "source": "RTP",
+   "title": "Aeroporto de Lisboa regista o maior impacto com tempestade às 11h00. Há 360 voos cancelados em todo o país - RTP",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGk3bERkUjVPLVViUHV3X2RZbzNONFNkV29XVEQ3RDJSeXpxNHp2ZmxPOHZQeENwVnFnRnI5ckpWTE5tVWZ5eU9iLWJ4NTBYb0JTblhVYWgxeXFoZEk0MTFKWEZCUmZ5UU9ralVnODhPZU5VUm5WV3ozZlhUdGVYZk5WclpaRl84UWNlcWlIbWZsUnJZMXZCc21ETExhUlQyRXVfdmhvbGs0dVBYaWJmanpnY2NDd05IX3V0cDNGeWVnWWlSX0dkLXgzbHlSQXJLcjhHOG5yNWladWsyWEk5MFRBTVZlTUU?oc=5"
+  },
+  {
+   "airlines": [
     "TP"
    ],
    "airports": [],
@@ -10,6 +45,28 @@
    "source": "RTP",
    "title": "TAP cancela 36 voos no dia da greve dos pilotos e reagenda viagem de 27.000 passageiros - RTP",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZjBsdU5RTzZGUjVUM0NMTG80Z3UxNk04VFQ0aDZNRkJUVm91WmFJZGR6bE1RUHh4Z1BaWE53dmlob29PN01XSlJsMWN2eUt6c200R1BUYjd6eWxQbm1ZazFMdUZOYlV1azhVXzV1U2NLN0J1SVFnQXRpa3F3cGg1MkdVVndnTVdCaFYwVnN1VWZocWF2dTBzd3BXdzd0aG1Md3VneUFqaU9ZRy1sdDFKeWRyT2pQZzhMYkdhSi0xYTRGWlNaWXc0?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-18",
+   "source": "RTP",
+   "title": "1.200 voos e 120 mil passageiros podem ser afetados pela greve na TAP - RTP",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzdieGpyN3JwNXZzdWY2aHBiYVMzRVJDZklwdnhPODRmaENyOXdJTmFRVjhJTlhGSW92cTlBTXdMdjZrWjhVZ2RkY256X2llR0xTZ2RjWlZTMFYwMXlETEQ4R1dCb2YyT01DY0xoVWlWSjNDT1BFS2lQTGViYVJsQXFzdXdNdmk5Rmo3bFdfYUVGaDRnTVZnd3ZYVm0tVkpCdElGWW9lN0lCOExFVlVXWVFMMEg?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "OPO"
+   ],
+   "category": "novidade",
+   "published": "2026-12-18",
+   "source": "VEJA",
+   "title": "Conheça a nova rota que conecta o Centro-Oeste ao Porto de Santos - VEJA",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjdqbHRMeTF1eVZzdzhWZGZjM2lIdkVscW9pUjVRNnlaN1gyU2VwTG9YcXI4dk1pSUFXdG1ucFdMclhUall2eml4dUhfb0M3eTNob093MkFNeVRGTmtIVHp4cHU5V2JDVFVTdDE5Qmp0ckdGTDk1alQyMS1QdDMxR2lIWTAyWDhtTHF2ZGRoVkU5SldSYkFaWHVTcDYzYjhScFVz?oc=5"
   },
   {
    "airlines": [
@@ -269,6 +326,17 @@
     "FR"
    ],
    "airports": [],
+   "category": "geral",
+   "published": "2026-12-14",
+   "source": "JM Madeira",
+   "title": "Governo Regional exige serviços mínimos para assegurar totalidade dos voos da Ryanair na Madeira - JM Madeira",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVjd6dWtKeFdOQzBVdGk4ZU5NMlVfVVVWQ1pQNGg3azhvbE9PQ0VoWTRmXzFfR1hmQWQ5SnFob0cwRFNyMEJCbGlPUWYxWkNWRlBsNTBBekNjSlkwenZsbXJYdW1CUGYyQkhVUGtuX2NId0gyTlV2STdEbmpob0ZpWW9QRFJma2xYU3JoWFpVZ3lqSTNIYkJSU3l5RmN6S21tM0Q2T3Y4aklUWlF6MmtQdXVJYUsxNEIyNExFQkZ1UUdPRWthV2xTa2I2OF9hbjdkOEhzNWR0UXdxc0htUkNDYlo5ODZ3ZDd1bUh6X1BR?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
    "category": "greve",
    "published": "2026-12-13",
    "source": "Euronews",
@@ -309,6 +377,17 @@
    "source": "Jornal Económico",
    "title": "Greve dos trabalhadores da Portway cancela 82 voos em Lisboa e 12 no Porto - Jornal Económico",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaWJvVUZORmRXNkNnYVVwRjdfSlBjUG5RSFJZaDZwRkF4SG9aZ0NkR3BSZjR5YXIyTTFCZUlLRWtySnhuQldLZ0ViYXA3d3Q2UktING9faU5fb1J2RTJibktxNFh0azJKWF9aZGEyWFFRMmNhYVFyZEhraGhILWRmT041c1NXdm0wRTZ5UkhjSzlPVm1xam1IZkFMU0FnSjU1cTNrZXQtT1hCVkNTcXh0UHpGcEhlZmRNRjJVWkxpbnFIZUtFODZ3Nmd3VnlOTDhlTUFscWpOcmgzTmhOUFNUVEl3RmFlUHFjT2lBSlhySlBLSi1ha2pKdVMxdXZsd0N0WUU2RFpRVGQ?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-13",
+   "source": "A Verdade",
+   "title": "Tripulantes da easyJet convocam greve de cinco dias entre 30 de dezembro e 03 de janeiro - A Verdade",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzJmVDlHaE1laWMxaC1WeVJKQncweGlyMC1NOHZWcHdtZ1VCa0k1bkFmSDZWUTJzQWI0dDB0MXpGbnJzY25JaVZrSWxRS2FrcXFIb3drMDVPbWZLbnVHeGRKSUVQcDlybHd3OFFlZWw3aWtoMXQ2ZEdWV3E4bmVuZlJSY29xVFIzblZzVUZVMm9aTGNCR0ZBcmFuT25JOERNc0VwSW9jOVUxT05XM3lGakhCMzBpRzlYaWRHcU1R?oc=5"
   },
   {
    "airlines": [
@@ -776,6 +855,17 @@
   },
   {
    "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-11",
+   "source": "dnoticias.pt",
+   "title": "Tripulantes da easyJet convocam greve de cinco dias entre 30 de Dezembro e 3 de Janeiro - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWIyaVF0SDFPYXJsRXlZRHRydVBEV0tVa1BzQnBldlZwbnNmVWJFdWtSVFh3UUZrajJZaEdNdEJQWUkwd1BubmdhVGV0eDlwNndKSTN4b3dBcGVpTHJYM05lY0Q0ZmNSOGRVU1hZenM0QnVZdjlPcHo5SE1MYWZRWGUxclY1MEljd1FfbVpqbjRzTUlhR3pQNVdXT194dDNRTG5xOW82c0pZdE5TWGdyRmtwS1RLYVZhY0tneGJwVEhlUHJkQ2RJUmRfc1haWEpS?oc=5"
+  },
+  {
+   "airlines": [
     "FR"
    ],
    "airports": [],
@@ -1240,94 +1330,6 @@
    "source": "Executive Digest",
    "title": "Greve no handling da SATA começa hoje e pode afetar voos até domingo. Saiba quais os afetados e o que fazer - Executive Digest",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYzBzWEFkV3ZHenMtVUxZTmp2aTJVTHdjZFFMWlo1b0IwcXJkQ2dGUFlINkpjdW10WG10b0RYbFNVSlVsWGM3TVBtaGQ4WEVPUFB0cVlub1BPSDJpeld6YXpMcHBzMUJralpzX1k0dDdhbnRzVmFwY011aFFOejV3Vnc1ZEhCMkJYNG16S09qR0pCeUhkeGN2QS1hZ1c1SFRBOGF5SHIyeHd5Zk1VY3ZyRERydzY5NWhrRGlfdmE0MEx6X2RwX19FUEZ0ZlEzcEJQWnVxdVF3?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "Lusa",
-   "title": "Greve no 'handling' da SATA com adesão superior a 90% - sindicato - Lusa",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQak55cUptbHByVmZ2TTNrSV9vc2lOOXpyM2paZjNqcDBKS2FvbUc3ekFEekFBWmt2NlBTbDIzemQtWmpVWFRkSkRqd0lIMWhHbXotaWUtTXRYUGlTLXNFOXRidjhwOWdVbkg4c0VadFBaSC00dHRSQkVLUk9FeWpyT1Z4TTFnNU1vdm9TRU1uVUlETEpnTkpsM3VFMkhVRkp1QjZDaFBaWDdlaWtlWXRvMHJxd1pJY1Q1UV9BbW1QRQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "Notícias ao Minuto",
-   "title": "Greve no handling da SATA com adesão superior a 90% - Notícias ao Minuto",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOS1BTk5ZSlYyLXBiTUFLdWxBVTBfdF93RUxOZjh4YURDWUltckFLR2J0aTMtTkctWHFUTVViLXc1V1dCLVZGUTdQclNXeWxVdWRpLXAzSmhJMWI4Z1RBcG5JWlFwbXJOR3hYRWRidHpfU0wzSmdTWWxkVHM2cEhvUkZmaFhiUW9XZjJiTElBdjdrVGlNczA3ZnVPeURvbW00MFE?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "RTP Açores",
-   "title": "Greve Handling SATA: Adesão ronda os 100% no primeiro dia - RTP Açores",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUllxV082QkgwOURXUU9aUUZmR1ZnS2FLS2VEcjFCNjd4dVlDbVJzeHBRYTU2QjFGZXdmN3hLU1VnQzdIQWtNa1JpUHRhT3JfREhGSGZWaE14eUZJOVFSaXBHa2ltVU5ETHFuV25LaGhDYVpKMWV1M1lLYW9SWEJBRGhxVEc4NjZTVzBteg?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-11-26",
-   "source": "Rádio Itatiaia",
-   "title": "TAP anuncia promoção de Black Friday com passagens para destinos europeus - Rádio Itatiaia",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1R2RldmT2hzS0tPb1BLaDdKbFd2VGVfcDRlRUkyd245dEg4aVlxejgycmlTWHdRRnFmLXg0UFZKbENPXzBncWdpRnJFLWNnTzJwMlFZaldIbUFNVjlzRE9uQU01SHlRLWkzZUFUS3JDWS1tMU5LV29kcWpQODY5dzc5eWRUbE1yMVkwOVhHeVRVNzc2VjBfM2k2dnBpZ1V2bXQtSGVLdm04MFY4T05R?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "Correio da Manhã Canadá",
-   "title": "Greve no ‘handling’ da SATA com adesão superior a 90% – sindicato - Correio da Manhã Canadá",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR09Eb0Q0b0dOVE1TSHpwXzdjTmNDZE9MREJWSmhYX2RxQ3pzekhDVWpadmFqOVJObjh2OWZWQ0lyMERJNVhMUGViNU1oVWVtdkx1dDZyTGFHMkZLalhrb1U1VjVZTEwwOTNuTlZYMFhWd1ZGZlk0QWdHUWphVklIa0lVU3JYd0RrZ2hmVkdnMmxqRUs1SjRKc0YyeEdLQ0E?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "geral",
-   "published": "2026-11-26",
-   "source": "New in Oeiras",
-   "title": "Black Friday da TAP tem voos desde os 30€ para a Europa e 360€ para o Brasil - New in Oeiras",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlJzOG4tejVUQlh6NXowdU5XNkoyV1BvWU5iZ0JQQ3BhTFkxQnlnSThab3puUG85SW12a3Q5eDFuZW9DVnhRWlRlajRaUjRvVjVMbTNSM19rUXkxTjZtZ1hKYnMxWUMxaFh3NDFhZV9jMWJGcndyRUhxS0FGdl81bW1NTmRiWFNFN3FDbURIXzN5aHRaWnl3djVZX1dOdGtwdG1OYXM5bXdNdTZKaHpmY1lWWEF0bGM?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-25",
-   "source": "RTP Açores",
-   "title": "SATA Handling: Greve vai provocar atrasos e alterações nas ligações aéreas - RTP Açores",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtWSU5OWTBScXduRVByRlFZWEZ5OGlQV3UzQmRJZ0htQTcxRHNBNVYzcHJucnhwOWdKRWNkRDVGTUZZWDRsaFlkaldaZDRpaVh4SmxDamlSRWNfRTFVTE1nZVlJLTdYaF84MUcxcE5LcmdwQ0lvV1UwV0d6cHZnTWpOdkNNelhlVFVtQlZValVNUTVTZmJHSTdwaE5Md01YZE1iQQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-25",
-   "source": "RTP Açores",
-   "title": "Greve Handling SATA: CCIAH diz que sindicatos não podem ignorar a economia regional - RTP Açores",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHczWTA1TGdCWjcyN2JzZTE3dGlYbFhzSlkzYzFkYWtEdUotT2twVmVjWHZMWTJJTk9kdi12c0tIbnZqWllQSlM1ajB3c241cXkzOWdzUXhxSFVnSkpsVTJLT3pQWWFnMWdvVk9BMlhxNElKSU1rcUxQUWh2emdJZDNzUDF5TDlMa2VyUEVDNEhjLVpnVUttNlhFbGhKZWVEQy1Id2Y4eF91TEllM3VvQ2VJMTQ?oc=5"
   }
  ]
 }
