@@ -30,15 +30,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2027-01-23"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Valência",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-VLC",
-   "travel_date": "2027-02-13"
+   "travel_date": "2027-01-14"
   },
   {
    "airline": "FR",
@@ -46,7 +38,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-16"
+   "travel_date": "2027-01-01"
   },
   {
    "airline": "FR",
@@ -54,7 +46,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-NAP",
-   "travel_date": "2027-02-23"
+   "travel_date": "2027-02-02"
   },
   {
    "airline": "FR",
@@ -110,7 +102,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-LPL",
-   "travel_date": "2027-01-22"
+   "travel_date": "2027-02-26"
   },
   {
    "airline": "FR",
@@ -118,7 +110,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-EDI",
-   "travel_date": "2027-01-24"
+   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -126,15 +118,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-STN",
-   "travel_date": "2027-02-17"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Manchester",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-MAN",
-   "travel_date": "2027-02-15"
+   "travel_date": "2027-02-23"
   },
   {
    "airline": "FR",
@@ -166,7 +150,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-BRS",
-   "travel_date": "2027-02-12"
+   "travel_date": "2027-02-08"
   },
   {
    "airline": "FR",
@@ -183,15 +167,7 @@
    "price": 14.99,
    "route": "FAO-ORK",
    "travel_date": "2027-01-31"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Newcastle",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-NCL",
-   "travel_date": "2027-02-05"
   }
  ],
- "date": "2026-12-20"
+ "date": "2026-12-21"
 }
