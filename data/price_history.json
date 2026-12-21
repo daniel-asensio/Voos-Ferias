@@ -644,6 +644,12 @@
       "date": "2026-12-20",
       "price": 22.99,
       "travel_date": "2026-12-22"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 29.99,
+      "travel_date": "2026-12-22"
      }
     ]
    },
@@ -1303,6 +1309,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-02-04"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-02-04"
      }
@@ -1966,6 +1978,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-12"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-08"
      }
     ]
    },
@@ -2625,6 +2643,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-01-23"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-01-23"
      }
@@ -3613,6 +3637,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-13"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-13"
      }
     ]
    },
@@ -4273,6 +4303,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 19.99,
+      "travel_date": "2027-01-25"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 22.99,
       "travel_date": "2027-01-25"
      }
     ]
@@ -4935,6 +4971,12 @@
       "date": "2026-12-20",
       "price": 17.99,
       "travel_date": "2027-01-17"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 17.99,
+      "travel_date": "2027-01-15"
      }
     ]
    },
@@ -5596,6 +5638,12 @@
       "date": "2026-12-20",
       "price": 22.99,
       "travel_date": "2027-02-19"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 23.99,
+      "travel_date": "2027-01-31"
      }
     ]
    },
@@ -6255,6 +6303,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-02-26"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-02-26"
      }
@@ -6918,6 +6972,12 @@
       "date": "2026-12-20",
       "price": 17.99,
       "travel_date": "2027-02-12"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 16.99,
+      "travel_date": "2027-02-12"
      }
     ]
    },
@@ -7578,6 +7638,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 14.99,
+      "travel_date": "2027-02-15"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 15.99,
       "travel_date": "2027-02-15"
      }
     ]
@@ -8240,6 +8306,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-05"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 18.99,
+      "travel_date": "2027-02-05"
      }
     ]
    },
@@ -8899,6 +8971,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-01-31"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-01-31"
      }
@@ -9562,6 +9640,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-17"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-23"
      }
     ]
    },
@@ -10223,6 +10307,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-01-16"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-01-01"
      }
     ]
    },
@@ -10882,6 +10972,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-02-15"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-02-15"
      }
@@ -11545,6 +11641,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-01-23"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-01-23"
      }
     ]
    },
@@ -12193,6 +12295,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 35.99,
+      "travel_date": "2027-02-14"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 34.99,
       "travel_date": "2027-02-14"
      }
     ]
@@ -12855,6 +12963,12 @@
       "date": "2026-12-20",
       "price": 22.99,
       "travel_date": "2027-02-18"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 21.99,
+      "travel_date": "2027-02-18"
      }
     ]
    },
@@ -13516,6 +13630,12 @@
       "date": "2026-12-20",
       "price": 20.99,
       "travel_date": "2027-02-25"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 20.99,
+      "travel_date": "2027-02-11"
      }
     ]
    },
@@ -14177,6 +14297,12 @@
       "date": "2026-12-20",
       "price": 26.99,
       "travel_date": "2027-02-16"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 25.99,
+      "travel_date": "2027-02-16"
      }
     ]
    },
@@ -14836,6 +14962,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-02-13"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-02-13"
      }
@@ -15499,6 +15631,12 @@
       "date": "2026-12-20",
       "price": 19.99,
       "travel_date": "2027-02-22"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 19.99,
+      "travel_date": "2027-02-27"
      }
     ]
    },
@@ -16158,6 +16296,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-02-17"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-02-17"
      }
@@ -16821,6 +16965,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-23"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-02"
      }
     ]
    },
@@ -17481,6 +17631,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 15.99,
+      "travel_date": "2027-02-14"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 17.99,
       "travel_date": "2027-02-14"
      }
     ]
@@ -18143,6 +18299,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-01-23"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-01-14"
      }
     ]
    },
@@ -18804,6 +18966,12 @@
       "date": "2026-12-20",
       "price": 16.99,
       "travel_date": "2027-02-12"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 19.99,
+      "travel_date": "2027-02-04"
      }
     ]
    },
@@ -19465,6 +19633,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-13"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 16.19,
+      "travel_date": "2027-02-20"
      }
     ]
    },
@@ -20126,6 +20300,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-13"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-13"
      }
     ]
    },
@@ -20775,6 +20955,12 @@
       "date": "2026-12-20",
       "price": 38.39,
       "travel_date": "2026-12-23"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 32.82,
+      "travel_date": "2026-12-24"
      }
     ]
    },
@@ -21434,6 +21620,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 14.99,
+      "travel_date": "2027-01-20"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 14.99,
       "travel_date": "2027-01-20"
      }
@@ -22097,6 +22289,12 @@
       "date": "2026-12-20",
       "price": 19.99,
       "travel_date": "2027-01-31"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 19.99,
+      "travel_date": "2027-01-18"
      }
     ]
    },
@@ -22756,6 +22954,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 16.99,
+      "travel_date": "2027-02-19"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 16.99,
       "travel_date": "2027-02-19"
      }
@@ -23419,6 +23623,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-12"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-12"
      }
     ]
    },
@@ -24068,6 +24278,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-01-24"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-12"
      }
     ]
    },
@@ -24728,6 +24944,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 22.99,
+      "travel_date": "2027-01-26"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 25.99,
       "travel_date": "2027-01-26"
      }
     ]
@@ -25390,6 +25612,12 @@
       "date": "2026-12-20",
       "price": 24.96,
       "travel_date": "2026-12-31"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 29.4,
+      "travel_date": "2027-02-11"
      }
     ]
    },
@@ -26050,6 +26278,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 18.99,
+      "travel_date": "2027-02-26"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 17.99,
       "travel_date": "2027-02-26"
      }
     ]
@@ -26712,6 +26946,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-01-22"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-26"
      }
     ]
    },
@@ -27373,6 +27613,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-01"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-01"
      }
     ]
    },
@@ -28021,6 +28267,12 @@
       "currency": "EUR",
       "date": "2026-12-20",
       "price": 16.99,
+      "travel_date": "2027-02-12"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 15.99,
       "travel_date": "2027-02-12"
      }
     ]
@@ -28683,6 +28935,12 @@
       "date": "2026-12-20",
       "price": 19.99,
       "travel_date": "2027-02-11"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 21.59,
+      "travel_date": "2026-12-24"
      }
     ]
    },
@@ -29344,6 +29602,12 @@
       "date": "2026-12-20",
       "price": 14.99,
       "travel_date": "2027-02-08"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
+      "price": 14.99,
+      "travel_date": "2027-02-08"
      }
     ]
    },
@@ -30003,6 +30267,12 @@
      {
       "currency": "EUR",
       "date": "2026-12-20",
+      "price": 15.99,
+      "travel_date": "2027-02-14"
+     },
+     {
+      "currency": "EUR",
+      "date": "2026-12-21",
       "price": 15.99,
       "travel_date": "2027-02-14"
      }
