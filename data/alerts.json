@@ -18,19 +18,19 @@
   },
   {
    "airline": "FR",
-   "destination_name": "Marselha",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-MRS",
-   "travel_date": "2027-02-17"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Sevilha",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2027-01-14"
+   "travel_date": "2027-01-23"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Valência",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "LIS-VLC",
+   "travel_date": "2027-01-29"
   },
   {
    "airline": "FR",
@@ -38,7 +38,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-01"
+   "travel_date": "2027-01-15"
   },
   {
    "airline": "FR",
@@ -47,14 +47,6 @@
    "price": 14.99,
    "route": "LIS-NAP",
    "travel_date": "2027-02-02"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Roma Fiumicino",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-FCO",
-   "travel_date": "2027-02-13"
   },
   {
    "airline": "FR",
@@ -82,14 +74,6 @@
   },
   {
    "airline": "FR",
-   "destination_name": "Milão Bérgamo",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "OPO-BGY",
-   "travel_date": "2027-01-20"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Dublin",
    "previous_min": 14.99,
    "price": 14.99,
@@ -103,6 +87,14 @@
    "price": 14.99,
    "route": "OPO-LPL",
    "travel_date": "2027-02-26"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Manchester",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "OPO-MAN",
+   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -122,6 +114,14 @@
   },
   {
    "airline": "FR",
+   "destination_name": "Manchester",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "FAO-MAN",
+   "travel_date": "2027-02-11"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Dublin",
    "previous_min": 14.99,
    "price": 14.99,
@@ -135,14 +135,6 @@
    "price": 14.99,
    "route": "FAO-CRL",
    "travel_date": "2027-01-23"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Birmingham",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-BHX",
-   "travel_date": "2027-02-04"
   },
   {
    "airline": "FR",
@@ -166,8 +158,8 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-ORK",
-   "travel_date": "2027-01-31"
+   "travel_date": "2027-02-07"
   }
  ],
- "date": "2026-12-21"
+ "date": "2026-12-22"
 }
