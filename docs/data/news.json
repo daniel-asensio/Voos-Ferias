@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "airlines": [],
+   "airports": [
+    "OPO"
+   ],
+   "category": "greve",
+   "published": "2026-12-22",
+   "source": "CA Notícias",
+   "title": "Metro do Porto em greve total na passagem de ano - CA Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSVRGXzBiQ21hcTFGOC1kcDVROU5idTN6MGhucFNFVmlIdlFWckVaZkdDcVhaUldfcnNiTllabFpkbkMzaDM1ai15SXVPUjFKZGlsWnRuQXk2d25GcUdfSkVn?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [
+    "LIS"
+   ],
+   "category": "novidade",
+   "published": "2026-12-22",
+   "source": "RTP",
+   "title": "11.000 passageiros já fizeram reserva para nova rota da TAP Lisboa-Belo Horizonte - RTP",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnZpSEZHOUJ0UFdUdFNrbEdGU1N1M2g0MGw3eklIdENDZHhwRHRLVGlqTWxyWG1MLV9fUFpmTF94VWdmY2hzcEU0UU9zc0JGRmNtdmxWMktXejhna0xHZnlzZGNZdFhjQ3p1elU2MnNCQ0JIaDVrcUU2aExNRzh4UXJ0d3I5LTE1STVBR0FPajV6QTU1TVUyM2xFOVJiSDBkNFNXckFNclVuVlZtUE1RNi0wVV80R2xFSXlkS0dRTUVCY0E?oc=5"
+  },
+  {
+   "airlines": [
+    "FR",
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-21",
+   "source": "A Próxima Viagem",
+   "title": "Greves na Ryanair e na easyJet ameaçam centenas de voos em Portugal durante o fim de ano. - A Próxima Viagem",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHIxWFpmVkhjdmo5ZFZjSkZ2OFA2QUFxaV8xc05HTHRzaU5JNXZVcFd3VzJXOG1rdHZrczNOVTZtWWk2VGJvSUVCR18zVHBOTlRCek1QWm54LVRqTmMwSWhfVVVXejNWaWFMdVVEb1d1UlNETDJaX1lpQlVHaUhjdFhPenZ0bFJnaGE0Q2hhTUVCQQ?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-21",
+   "source": "Euronews.com",
+   "title": "Greves ameaçam viagens de Natal e Ano Novo: saiba com o que pode contar em Portugal - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdElpUlVTRUt5WmU4SDJVYzBuSGttaFBrX2tTanJ6UHVXSVBreU5wQy1NZ01JMXAtVkZSZWY2QnZDQWFyNGxsTV8xWlRDZTNQVlBfVFgwcVA5OW4wblNsOVpkNG1TTVhtM0hOVVhld2U2Sm5KNk1nZ0RjRFF6ZVRBU2VuVlVHWldhQlp4ZHZvV2RQR3JvN2JIazhHTWxVQ2xPRnY1VUpkQUR0UU4xNDBSaHBydkhYMy1n?oc=5"
+  },
+  {
    "airlines": [
     "S4"
    ],
@@ -331,6 +376,17 @@
    "source": "JM Madeira",
    "title": "Governo Regional exige serviços mínimos para assegurar totalidade dos voos da Ryanair na Madeira - JM Madeira",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVjd6dWtKeFdOQzBVdGk4ZU5NMlVfVVVWQ1pQNGg3azhvbE9PQ0VoWTRmXzFfR1hmQWQ5SnFob0cwRFNyMEJCbGlPUWYxWkNWRlBsNTBBekNjSlkwenZsbXJYdW1CUGYyQkhVUGtuX2NId0gyTlV2STdEbmpob0ZpWW9QRFJma2xYU3JoWFpVZ3lqSTNIYkJSU3l5RmN6S21tM0Q2T3Y4aklUWlF6MmtQdXVJYUsxNEIyNExFQkZ1UUdPRWthV2xTa2I2OF9hbjdkOEhzNWR0UXdxc0htUkNDYlo5ODZ3ZDd1bUh6X1BR?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-14",
+   "source": "Notícias ao Minuto",
+   "title": "Madeira quer que sejam assegurados os voos da easyJet durante a greve - Notícias ao Minuto",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNEc0Q2V0UWlqeE82eHh4andXYTJFMk1EVnc2ZTJYSHZYZnpha3p4S1cwVjFLZjFSdzEyenF3aGVJRDVFNkNVaHBkOW1zUUFBUnR4c1lReGpiRlpGZ09YcFNfYlZ6RDdJWUZwN2NLRW9jOFJ5Ti1jSHpLMnpOOG1EbnB0MllOY3Z4Q09mdFZkNFdoV2tJOXJTM1FseURGVnp3Y1ZZLU55VWJ2Vl9GWFZIOGdydVZNemo4Rm5JLWhERmM0NVNBX0RrNnhRWWhsVjNNR1E?oc=5"
   },
   {
    "airlines": [
@@ -869,6 +925,17 @@
     "FR"
    ],
    "airports": [],
+   "category": "geral",
+   "published": "2026-12-11",
+   "source": "RTP",
+   "title": "Meio milhão de passageiros da Ryanair afetados em violação de dados de empresa externa - RTP",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPejJoS1k2ZDNRV1BvVnU5NTVhNWdJVHF6ODZvY01rOEF0V0Y5cTZqd3h2TllGOW5CcVJrbDhNbXFweV9FeFM2cTJUbk56RjRrV2RJeVhkTkp3cFFOU055QkhtajNlMnJfeHFsanlncWNpV0txeG1VcG9jT1loX1RmWTluSmprbXZxekZYT3lXN3Iyb2lhZDdOcDJYSVluU3Buc2NVYkhhVzN6UUx4bW5RUnBSQ08yU1hiLXhZTkdpcEVFeHBkNWlDd1ZCZHY?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
    "category": "greve",
    "published": "2026-12-10",
    "source": "Jornal de Notícias",
@@ -1266,70 +1333,6 @@
    "source": "Diário do Povo Online",
    "title": "Porto inteligente da Nova Rota da Seda reduz tempo de transporte e amplia alcance logístico na América do Sul - Diário do Povo Online",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wbl80QVBvelpHaWtOLUNacHNwTE9rS3dtd2pHU01tZl9TamY0YkU2RWd4bjRfc1RGZXJvTVVEbUNkdjdnLWNNTXkzNlVackx5YW5HUXhMQXdGbktza0huSXphSy1COG9UMndnaEQtd1B4U3JW?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "geral",
-   "published": "2026-11-27",
-   "source": "Melhores Destinos",
-   "title": "Black Friday 2x1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.168 em até 10x sem juros - Melhores Destinos",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnBSb19DeVV5X3hrbDJkMGpyZ2t0LWQ4WmdkX0xwMmtSV215Mm9ZejJ4SkFWUEhTcmVQMi1TRFJma0ZlenFLOU5ib0M0VE12emNpeW1hNE5WZHYzbUxsUmpvYUduMDRZQkxLeHpub2lPOVFwWldNeXFYZTBpS2JTT3I3cHkyQzI5?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-11-27",
-   "source": "Pontos pra Voar",
-   "title": "Oferta relâmpago na Livelo: voos para Portugal com 30% OFF e 40% de Points Back - Pontos pra Voar",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHIyc2tqQU5DMUxSX0NHT2ZROFkyUUNGRDZZWFFpOTBTN3hZN2x2c1EyMlozMHZWanQwX0tqSkEzYkNoOU5lZFBxdlFsczFoZ05NVUFxX3VYMk5EcVdKVVJvM1F6UFJnZ1BXQzNXTG5paFQ4M2VlVjNJRTFHQXU3RUw3TXBDLU9lNUVSME9xRlE5VVZuRWNSZTFla0U0WGR4cDA2bzB3?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "Jornal de Notícias",
-   "title": "Greve na SATA Handling afeta aeroportos dos Açores - Jornal de Notícias",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXJyR0IzQ3FyZThkeDN6d0g5THRqdm1hVTJJT0ZjemhKdGZuX0pyQ3ZLZXlLWGN4WFA0Z2xrQmVzZnZ4Y25IOG4tOGt3UUtMUU50cUljTUtKbG5IS2FlaVROdjhjc0dBMXFWemtFT3JZa2JaZ2hYbmVtVWo5V0pPMlFBZFUtdFZmcFJXMTJIUGE5dHpGa1VVZWhaS3I5RzNT0gGIAUFVX3lxTE1EcWFvQVZPaXItLVFqLU82TmRWY3pYcXRlUXpjU00zR0hhQVAxNUtmaVdaYm5DQml2YlIzMHM1ekY0Y2ptdFZQSGUydy1RMUkwdlVyaThocHVob2NITVJ2VW9COUR2bnhnVjE3LXlfcDh4MFhkOHdEaUNjMjJiSU9lbWVzbUliMGw?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "RTP Açores",
-   "title": "Greve a tempo inteiro dos trabalhadores do handling da SATA provoca fortes constrangimentos - RTP Açores",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWxFMkhvWVpnZ2xZZWEwQ2ZVaVF4TDJCX2g1UFhSNXg4ZEg1bFhUZmVWRHBZWXBjUmpTdWFYdXRKTElFT1dqcVFKSkgtbDZLWUF1enpHU2ZsQ0ZseDVCaExHUU9fdGFIOVQ2bENDT19SVF9hQzJsWUZSRGVzcUlmaDl2WmpEU3R5MmZwN1Y4cFFaTjFXekRvY0xVUXlLYXBra1h3UUVaZWtiMVdwdnhGTWtiR2lqQUo0S3BYLQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "RTP Açores",
-   "title": "Handling SATA: 90% de adesão no primeiro dia da greve a tempo inteiro - RTP Açores",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlF3bE1JY1NtQ1dZMDFrQ0xaX1E3X0k2VWlwaGQ5ek1pcEE5dWE3NDRXTFpMZkp1Tjhhb0J4T1hwZ21OT0xZSTIxLWVJVlVFY082U2Y4Y0pQNTBlU3g4SW82MTVOd2dZVHlnY1NiVkxPVzZTM2pIbG1ab1YzTi14cllRcXRwQ043eVk3WUFGdi1uUWVwRVhtRHpRemo?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-26",
-   "source": "Executive Digest",
-   "title": "Greve no handling da SATA começa hoje e pode afetar voos até domingo. Saiba quais os afetados e o que fazer - Executive Digest",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYzBzWEFkV3ZHenMtVUxZTmp2aTJVTHdjZFFMWlo1b0IwcXJkQ2dGUFlINkpjdW10WG10b0RYbFNVSlVsWGM3TVBtaGQ4WEVPUFB0cVlub1BPSDJpeld6YXpMcHBzMUJralpzX1k0dDdhbnRzVmFwY011aFFOejV3Vnc1ZEhCMkJYNG16S09qR0pCeUhkeGN2QS1hZ1c1SFRBOGF5SHIyeHd5Zk1VY3ZyRERydzY5NWhrRGlfdmE0MEx6X2RwX19FUEZ0ZlEzcEJQWnVxdVF3?oc=5"
   }
  ]
 }
