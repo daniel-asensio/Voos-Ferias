@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "airlines": [
+    "FR",
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-23",
+   "source": "Jornal de Notícias",
+   "title": "Greves na easyJet e na Ryanair podem afetar 100 mil passageiros - Jornal de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFJsX0F4XzVPWVNpVlMzenIyWFYyazlGQXhzRDVYOGdybXJyTGFpR1BpUEpXUENLX0JfWW83ZWlyeVFSMlFNUEFISWpfN1FhUktrbWM4bXNib2lnUDlVYW9SeDdEMllxU2VPaFBTQ0ZpQzB2VTNVVFlOQndfNmFrRUhKcmJMLTV2QWFlU0tOWWdZUTF6RXdkSmdKTXRjdkZqSTd5TUFTRWk4dw?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-12-23",
+   "source": "Away - IOL",
+   "title": "Natal à vista, mas há um problema nos aeroportos portugueses: os números que estão a preocupar - Away - IOL",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTmxrUnIyNzJNTVhXQkdBVkJ5eEg4QXZNa0Vha01BOE13Z2xubTZLcnFtaUU2ekstVVU5cE9SYzhRYmw5dU9WY2paMGh6bTRKMWtMN0VqRGQ3TzJRMFZxZHdlQWU5cWZOVXQ0ZG9zSWVISnFObTVFTW5aY21IZ0Fsa21fX3V4d0V4U3lzS3J6d0E1bHdqSE1DZ2lMWWVyMVc2RmxoTW9OaUUwYVRpdlFSVHluRWw1bk1SemtCdlVfU0dra3Zxa3hrbnhiaUlVcmpLNTZsajVqNHJlLWxzQTVoazlGYzhGT1dGeXUzZ0otTWl0Q1FaQlRxaXMxS2lGN05BQ0h2RE5YNA?oc=5"
+  },
+  {
    "airlines": [],
    "airports": [
     "OPO"
@@ -25,6 +46,17 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnZpSEZHOUJ0UFdUdFNrbEdGU1N1M2g0MGw3eklIdENDZHhwRHRLVGlqTWxyWG1MLV9fUFpmTF94VWdmY2hzcEU0UU9zc0JGRmNtdmxWMktXejhna0xHZnlzZGNZdFhjQ3p1elU2MnNCQ0JIaDVrcUU2aExNRzh4UXJ0d3I5LTE1STVBR0FPajV6QTU1TVUyM2xFOVJiSDBkNFNXckFNclVuVlZtUE1RNi0wVV80R2xFSXlkS0dRTUVCY0E?oc=5"
   },
   {
+   "airlines": [],
+   "airports": [
+    "LIS"
+   ],
+   "category": "problema",
+   "published": "2026-12-22",
+   "source": "Correio da Manhã",
+   "title": "Crianças aos gritos e horas em filas: Caos continua no controlo de passaportes no aeroporto de Lisboa - Correio da Manhã",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSURuU0hoc3kwZjhaYUd0Rnk1MFh4ZksteHk3RUc4SGhXa2p2T0JJRE51dHByektaaXlCc2Fxc1lZN01CNmZqbm5QNF9IamVWb2RzbmhmcVgyRGFSa1ZCcXNJZWRDV1hrN0ZNZEVNSkQxS3ZnajdaeEZ1VnBCa2xoUnR5bmJFdWdFSk1sak5BcWZ3ZHc0dEtKbDJIX0N0WGRiN3NfRUozbGNqdlYxR01SdlR3TXNtTmZFcFoxSzRDdEJoTUtteE84LTlkMmFIUmN5TnF0a1Y5SjBUUdIB1AFBVV95cUxOOUUyZzlqd1RrMzNDSVZTaUdqVWtXUDJFQW15TXJWUXlNZFZNbFBBbW5TTXlpSEZVUGE0YUpuUEtNbmUzVkNxcnBXa2tadEhUb2tXcVFUT0ZPTURqaFBBWFZlaTFUalhmYUhWR05yQ3FzYWl1YVJ5WnNuT3ZnSENpem9rZG5uNk9KY1R1SFBSMG5pU1NwRlVteWtRZzF4OEFjWDRwdU80SDdUS3prbV9YNjB2RXNOSjN2MnlmcVlkSGdiYm83c28yM3Vxd3ZsSHlkLUN1eg?oc=5"
+  },
+  {
    "airlines": [
     "FR",
     "U2"
@@ -43,6 +75,15 @@
    "published": "2026-12-21",
    "source": "Euronews.com",
    "title": "Greves ameaçam viagens de Natal e Ano Novo: saiba com o que pode contar em Portugal - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdElpUlVTRUt5WmU4SDJVYzBuSGttaFBrX2tTanJ6UHVXSVBreU5wQy1NZ01JMXAtVkZSZWY2QnZDQWFyNGxsTV8xWlRDZTNQVlBfVFgwcVA5OW4wblNsOVpkNG1TTVhtM0hOVVhld2U2Sm5KNk1nZ0RjRFF6ZVRBU2VuVlVHWldhQlp4ZHZvV2RQR3JvN2JIazhHTWxVQ2xPRnY1VUpkQUR0UU4xNDBSaHBydkhYMy1n?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-21",
+   "source": "Euronews",
+   "title": "Greves ameaçam viagens de Natal e Ano Novo: saiba com o que pode contar em Portugal - Euronews",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdElpUlVTRUt5WmU4SDJVYzBuSGttaFBrX2tTanJ6UHVXSVBreU5wQy1NZ01JMXAtVkZSZWY2QnZDQWFyNGxsTV8xWlRDZTNQVlBfVFgwcVA5OW4wblNsOVpkNG1TTVhtM0hOVVhld2U2Sm5KNk1nZ0RjRFF6ZVRBU2VuVlVHWldhQlp4ZHZvV2RQR3JvN2JIazhHTWxVQ2xPRnY1VUpkQUR0UU4xNDBSaHBydkhYMy1n?oc=5"
   },
   {
@@ -1289,50 +1330,6 @@
    "source": "Correio da Manhã Canadá",
    "title": "Sindicato diz que greve dos trabalhadores do ‘handling’ da SATA tem adesão de 90% - Correio da Manhã Canadá",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOEVWSW1RY3RqNk83MVVwaEgwNlZZSWtRS2dtUkJUSmlpejBhN0VTZG1wMFF1ckN3QUJuUS1fbjJiLU9VMUNGcW1JUndvMlhSQVU5YWo4WE44VElMSmpGeTFXbzVGMUsyM0ZEVWxUTElrb2dWZDVKcUt4V1BjbnNkNk56V3VWRi00dEcteVZQNS00SWdZdmpHeDBPZElkNHJrOE5qMUJwUFB5NGRpWnRtWndyLXFmdTg?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "SAPO",
-   "title": "Greve dos trabalhadores do handling da SATA mantém adesão de 90% no segundo dia - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3RqYmY1OFBRZlp0bHQ5WVlJVkdrYWRRNW8xZ3BKeXIyc0xSNFhRQmhMcURsWFpld09jeDV2LUhRZ0pXZXRCWklmS0RTTy1ZTWZCUDVxd0R6YU9YSUx1S3pBTzNMNVR0ZG1DM3l6ZlB3UHg3TGhYUS01WHFySVctaGJoZ3c3bVU5YXJRUEtoT0N1bEFCeWVGWjFlM3AySnZuUjVNUi1FVGZNam54ZmxmTXBRQWE5eVY5NWNuWjllUDJvVGxN?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "Correio da Manhã",
-   "title": "Greve dos trabalhadores do 'handling' da SATA cm adesão de 90% - Correio da Manhã",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEtLQXdtLXpjVTEwTWxUa3JuYzdWNXBBbUVhaE5JZlQ3cXdQdGM3WDRfRzA3Y2FKZVJmNmpFckU4OGFVZEs5Y2tHQU5VMUFLa3lnN2NaZkNITDFwSXNzTThXRVZSVFJLd1plX0hkRDdBN2p0cnFudTZVcEoybWV2YXpxRVlOYjdFVmpUZUVBNXpIaVNtdm9ZSkZiMTV3XzFkZVZZ0gGeAUFVX3lxTE1OTU5OX1lFM3hfMTdCa243enpNLUUtdUhTdmF0dDJmem4tVlduN0U5T3hUVXA1bWxXOUFYRWUxR1E1WHFoRXBLZnEycTBpTFJraEk0emNiYllUUGJKS0diX04xUF9nX0xSZlpCY0VQeG5sRkdHUFp0MGZHaXJFS2drRnNuVVAtOTA1TjFVWXhISlBBRmlHNjZNWThEWHhR?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-27",
-   "source": "Açoriano Oriental",
-   "title": "Greve no 'handling' da SATA com adesão superior a 90% - Açoriano Oriental",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGxZZ3ZBUklneGxPU0tIdmVGbzhkR3NlS1VHWTBQa0VIS2JlS1p2ajJwQUNjeU9rUnk0aVdPMkJhV0RPUWZuREg1bEdaM3VtLUltaWoyUGNRcnZwdEl0LW9xRjZfSTJMXzVsOHlqRlZubVZIUVNlS1loSjgyV2xQRUQzWGpBanlYVk1IOGw2UW0wWGo5T013WlJSQmZXRzNhcGRz0gGjAUFVX3lxTE1obFlndkFSSWd4bE9TS0h2ZUZvOGRHc2VLVUdZMFBrRUhLYmVLWnZqMnBBQ2N5T2tSeTRpV08yQmFXRE9RZm5ESDVsR1ozdW0tSW1pajJQY1FydnB0SXQtb3FGNl9JMkxfNWw4eWpGVm5tVkhRU2VLWWhKODJXbFBFRDNYakFqeVhWTUg4bDZRbTBYajlPTXdaUlJCZldHM2FwZHM?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "OPO"
-   ],
-   "category": "novidade",
-   "published": "2026-11-27",
-   "source": "Diário do Povo Online",
-   "title": "Porto inteligente da Nova Rota da Seda reduz tempo de transporte e amplia alcance logístico na América do Sul - Diário do Povo Online",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wbl80QVBvelpHaWtOLUNacHNwTE9rS3dtd2pHU01tZl9TamY0YkU2RWd4bjRfc1RGZXJvTVVEbUNkdjdnLWNNTXkzNlVackx5YW5HUXhMQXdGbktza0huSXphSy1COG9UMndnaEQtd1B4U3JW?oc=5"
   }
  ]
 }

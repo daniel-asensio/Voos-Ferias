@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2026-12-29",
+  "booking_end": "2026-12-30",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-22T13:56:41+00:00",
+  "collected_at": "2026-12-23T13:43:42+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -186,22 +186,22 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-24",
+  "booking_end": "2026-12-25",
   "booking_start": "2026-12-16",
-  "collected_at": "2026-12-22T13:58:12+00:00",
+  "collected_at": "2026-12-23T13:45:14+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 25.99€ dos últimos 110 dias de recolha. Voo mais barato a 2027-02-13.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 25.99€ dos últimos 111 dias de recolha. Voo mais barato a 2027-02-13.",
   "destinations": [
    "Roma Fiumicino (FCO)"
   ],
-  "discount_text": "−35% vs. habitual",
+  "discount_text": "−31% vs. habitual",
   "id": "fr-queda-lis-fco-4cd05224",
   "origin_airports": [
    "LIS"
   ],
-  "price_from": 16.99,
+  "price_from": 17.99,
   "source": "price_drop",
-  "title": "Lisboa → Roma Fiumicino a 16.99€ (−35% vs. habitual)",
+  "title": "Lisboa → Roma Fiumicino a 17.99€ (−31% vs. habitual)",
   "travel_end": null,
   "travel_start": "2027-02-13",
   "url": "https://www.ryanair.com/pt/pt"
@@ -209,11 +209,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-24",
+  "booking_end": "2026-12-25",
   "booking_start": "2026-12-17",
-  "collected_at": "2026-12-22T13:58:12+00:00",
+  "collected_at": "2026-12-23T13:45:14+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 110 dias de recolha. Voo mais barato a 2027-02-12.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 21.99€ dos últimos 111 dias de recolha. Voo mais barato a 2027-02-12.",
   "destinations": [
    "Dublin (DUB)"
   ],
