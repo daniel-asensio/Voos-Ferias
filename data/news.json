@@ -2,6 +2,37 @@
  "items": [
   {
    "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-24",
+   "source": "ECO",
+   "title": "Ryanair e EasyJet obrigadas a fazer 204 voos na greve. Sindicato considera despacho “vergonhoso” - ECO",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHd1WXhZdWc5QnQybGpVV0VSVjlnSkl5cEZ1VGJtank5cXM5LTE4ZVJLZUFwOXVINjloWXJVNU8yZXRQUEkzV2lCa284UV9zaHBvUmprMEhsam1tUzhnSDBNUW1ucFRGaHpzckdrTmxHNHpzTVpmVHFiZHVhMmxwb3N1Mk1nSWd2RVpoSFJPdlZIYXBqaUtzd3dsenYxM0pzcnlnV1NYY3Y2MEZOVGFrX1lJdnNmYmtTaTUyUUxvM3hTYTg?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-24",
+   "source": "Diário de Notícias",
+   "title": "Quadra festiva em Portugal marcada por onda de greves nos transportes e nos serviços públicos - Diário de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0ItNXl0NU4wRVlMSFZHSjlJUzlhb0Q5a2twT0lRX3FpSlRUWGRkYjFMZFgwYWZFaUdVUjN3NkN6Ul9sS2ZtbFhtMTVQTFV3SVVZc0g0Y25uLXQxeTBKTHc4bElIMnZkUmJNUFZ1MzdqOFF5MkVfZllVWlZETkRnaFpSd0hISDkwMFdILVEzNTNfM3FLcXlEdGtaRERUSURLUGpvcUM3OTdlY1hJYUE0Qk5zbC1ZZ0RKcUl3?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-24",
+   "source": "Notícias ao Minuto",
+   "title": "Sitava critica serviços mínimos definidos para greve da Ryanair - Notícias ao Minuto",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeGRUYXhIVDFDRWJEWmVaUURySEhRTXdBLVZnd2xEbkJqNmc0S2VoRG5DUWZMX1BXYmhrSjhpcDVOd180RUNaSkVONlRLdWlZTTNhQUNPaGVwdm5CeEJFa1d6RDlSQ3J2N1poTlBvNkZ3Ty1pUXA5RzU5VlB1ZV9UYko4MmRqaXZSN2dKWmx1WTg0R3UtU3NscHNobXJRcGh1cGZpTmJkeTc5a0dwNDRHNkRzRS0xSHBWeU9sSUpR?oc=5"
+  },
+  {
+   "airlines": [
     "FR",
     "U2"
    ],
@@ -20,6 +51,52 @@
    "source": "Away - IOL",
    "title": "Natal à vista, mas há um problema nos aeroportos portugueses: os números que estão a preocupar - Away - IOL",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTmxrUnIyNzJNTVhXQkdBVkJ5eEg4QXZNa0Vha01BOE13Z2xubTZLcnFtaUU2ekstVVU5cE9SYzhRYmw5dU9WY2paMGh6bTRKMWtMN0VqRGQ3TzJRMFZxZHdlQWU5cWZOVXQ0ZG9zSWVISnFObTVFTW5aY21IZ0Fsa21fX3V4d0V4U3lzS3J6d0E1bHdqSE1DZ2lMWWVyMVc2RmxoTW9OaUUwYVRpdlFSVHluRWw1bk1SemtCdlVfU0dra3Zxa3hrbnhiaUlVcmpLNTZsajVqNHJlLWxzQTVoazlGYzhGT1dGeXUzZ0otTWl0Q1FaQlRxaXMxS2lGN05BQ0h2RE5YNA?oc=5"
+  },
+  {
+   "airlines": [
+    "FR",
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-23",
+   "source": "Now Canal",
+   "title": "Trabalhadores da Ryanair e easyJet convocam greve em Portugal - Now Canal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0pkTVZDT3Q0LUsxSEFyU3MzUngtZVExZklYZUgtQlZCUTYxTExUejBIN2VfcTY4YUx6UHlHLVgyMmZ5SnZuaFVBOXN2RnRoVG5CUXFUNDVFS0Z3d2pwMDMyX09feDRVdlVnRTJuSTViOHQ0dWFQNzJXbzIxRzNnVGxmRnMzaWZ4aG1sNS1mMzZJc2EyLVJyd0ZYM29DOG9rV0VZUw?oc=5"
+  },
+  {
+   "airlines": [
+    "FR",
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-23",
+   "source": "A Bola",
+   "title": "Greves na Ryanair e na easyJet ameaçam cerca de 100 mil passageiros entre o Natal e o Ano Novo - A Bola",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdnFiYTh2U2RkZ20tcGFtdWVfUWkzdHpnMGY4anR2dmU0WTdpNjYzOWNpYjZVOWtzeXh0MHZmUkRhUU5QQ2tRdGwtX1AyQ3BVcl90YUF6bGJQN0s4RGxzN09CT25sVFozMTZ1bDFLTkZPV2otdFlpQUk1U0h0M28wWTlueFNKNGNZRWZQMTlwYVMyUXhEQUtCRS1YV2c0TGdKZUQ5WmVrNTNkVl9PUkZYQUo4dXRJb0dLR0RYeTNtZ1duT0l3U1NmdHY2TGc1V2xWT2xmdWNYbDRmeTU0?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-23",
+   "source": "contacto.lu",
+   "title": "Greve da easyJet não trava voos entre Luxemburgo e Portugal na passagem de ano - contacto.lu",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUFCRUp5RUl3NmVxcm81TTFDcDlXajFEWHRrZXJVUk44R204dHRnNndSQk5fc19uSkJNQy1zU2p5UXBveEVKUzFsczY5dlY1dklLNVBNb1dNelpoZS1LYllCeEY3V0pBR0E5OGpJNWxIRGlxaFNiYUlKNll2bzZIREMzY3cyRHlnam5kZFBDZUpPMkx5ZENtZXQ2bTRONUlNOHowdW82MmxoeDl3X29DX0dsNzBzLV96OFJid0NmTF9VLVl1VVJj?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "LIS"
+   ],
+   "category": "geral",
+   "published": "2026-12-23",
+   "source": "24Horas.pt",
+   "title": "DESESPERO E FILAS INTERMINÁVEIS NO AEROPORTO DE LISBOA (VÍDEO) - 24Horas.pt",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmI3cHZuVWdHZEZ5WkRRODhaamlTajVGVTlraXFYN0R2MDdyMGZCeHJRZjU1WjJHdG4yX1JWVDhyakxJWmZ1OEFVdkwyblBqUWd0bTVkczNhckF0NzFuY3E0b1Z4OFRQZUNwS3IxTG5zLV9uMzZtMzJaU2lUTjF0TEhYT2VSQUNVdDAyMTlvYzE?oc=5"
   },
   {
    "airlines": [],
@@ -55,6 +132,18 @@
    "source": "Correio da Manhã",
    "title": "Crianças aos gritos e horas em filas: Caos continua no controlo de passaportes no aeroporto de Lisboa - Correio da Manhã",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSURuU0hoc3kwZjhaYUd0Rnk1MFh4ZksteHk3RUc4SGhXa2p2T0JJRE51dHByektaaXlCc2Fxc1lZN01CNmZqbm5QNF9IamVWb2RzbmhmcVgyRGFSa1ZCcXNJZWRDV1hrN0ZNZEVNSkQxS3ZnajdaeEZ1VnBCa2xoUnR5bmJFdWdFSk1sak5BcWZ3ZHc0dEtKbDJIX0N0WGRiN3NfRUozbGNqdlYxR01SdlR3TXNtTmZFcFoxSzRDdEJoTUtteE84LTlkMmFIUmN5TnF0a1Y5SjBUUdIB1AFBVV95cUxOOUUyZzlqd1RrMzNDSVZTaUdqVWtXUDJFQW15TXJWUXlNZFZNbFBBbW5TTXlpSEZVUGE0YUpuUEtNbmUzVkNxcnBXa2tadEhUb2tXcVFUT0ZPTURqaFBBWFZlaTFUalhmYUhWR05yQ3FzYWl1YVJ5WnNuT3ZnSENpem9rZG5uNk9KY1R1SFBSMG5pU1NwRlVteWtRZzF4OEFjWDRwdU80SDdUS3prbV9YNjB2RXNOSjN2MnlmcVlkSGdiYm83c28yM3Vxd3ZsSHlkLUN1eg?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "LIS",
+    "OPO"
+   ],
+   "category": "geral",
+   "published": "2026-12-22",
+   "source": "Time Out Lisboa",
+   "title": "Há alterações ao horário do metro do Porto nos dias 24 e 25 de Dezembro - Time Out Lisboa",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUzJ0QkhvMVRLVkJyT0tzbnhiSkRyYW5CQnBOcFBJN3RsMWtWbTI3NzlQUUE0bmsyZ3JTSnVTOEdsaG9TNy13VDhxb1ZvVkJrR1U1V0FnV0hVeEZvWlJIZzNJOEpSUlFMa2p5ekZ5d0FDa0hxdmhKZkJJXzRoUTJ1LWpqLW94M2Y2dUwyTDAycFpnNEVOZnF1MGxOZXVZbXhqUHgxbmRxOGNZd3VKSXhvbjJJbXlyR280Z3Q4?oc=5"
   },
   {
    "airlines": [
@@ -567,6 +656,17 @@
   },
   {
    "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-12",
+   "source": "CNN Portugal",
+   "title": "EasyJet e Ryanair convocam greves em Portugal que podem afetar o tráfego aéreo no Natal - CNN Portugal - CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONlJpbDJvcFBEXzFNbUsxU0RZUllsckNfRExYd1g3QTltQ2FRcWx4UkEySWFoQzZhS0JZZEVFUU9xT1dyQ0luX0RObmpBYnhzNlB3THNwbFRJcWFIR1F6NWdXLUx5UHZOWk96bVVuM3hpU2JYbEJuR3RMYTVnUV9oZEdxcFFuVlEzNS1hVXV3MjRWOC1wV05QdUpaR1c1ZDNOTllITTBuSDE4NVVlaGJWanNnN2tod0JIc0paQzhLQXg3VEFCWmJWYjFsVVJRM3FSNndvSkdHTGhiTjlpYVdHTnRaYWRHSG95WjRoYTk1T1BfRlk2VFlNRTZJTUU?oc=5"
+  },
+  {
+   "airlines": [
     "U2"
    ],
    "airports": [],
@@ -978,6 +1078,17 @@
    ],
    "airports": [],
    "category": "greve",
+   "published": "2026-12-11",
+   "source": "Notícias ao Minuto",
+   "title": "Ryanair. Trabalhadores da assistência em terra fazem greve a 27 e 28 - Notícias ao Minuto",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3R4ck54UW5QekZGamFaRnNKSk5FcmtZTjFLTkJ4eXZwaXRHdXRiRG9ONTA1MGI5ZWd5VERMMXlfcWNvTFNpR0RLVVBUR3gxc21QaFJTdXNJNFZzM2gzN3NMRGtoakVucFJqaWhIb0pPZHlsZXdWdlBkYzVMR09DZHF6d09pYWhITkpZYWRrWkh3MVJkdFRKaTZwVFh0dDE4ZEVRcG1uZlhodEltVWJlcV9ac3hMOGxYQnU0NnlEelNXdw?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
    "published": "2026-12-10",
    "source": "Jornal de Notícias",
    "title": "Trabalhadores do \"handling\" da Ryanair em greve nos dias 27 e 28 de dezembro - Jornal de Notícias",
@@ -1220,116 +1331,6 @@
    "source": "NewsAvia",
    "title": "Trabalhadores do ‘handling’ da SATA admitem mais protestos após greve de quatro dias - NewsAvia",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNuVC14N3FhbndJYmsxaHlSV2VONjJsNV9JRlduWnR4YURseG5VNUVKd2ZmXzBEaTRBeUtueC16NGpEdnZlT3F3Z1hjR2Y4R3A1U0IyZDN3eEZnTEdCWmFNV2JCSk9DeDBJRHkzeWozRlkzVDlGY2tqR3ZrRUhlWW4zLTdzN3hrOXVpbnVSbWVZN0Z2d2RvOTF6RDNvTG5DM3VubFMyZw?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-29",
-   "source": "24 Notícias",
-   "title": "Greve nos aeroportos dos Açores entre 26 e 29 de novembro pode afetar voos da TAP - 24 Notícias",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS1U3WmphdDZSN3hIYTNqWVJ0a05SdndnQWFvYU80V2NUand5T2hnbWhWUTRGSEJkRVNKMGRIZ0o5c21SalFoNTFoNXVITWZRM2gwN2FBRHZyVWplQ0JqdGZYNGJQYzVqUU5ub0Y5c05EcmFPTGtwdHBPZl96cW9iWjVCaDA1VmYzaGxLUlpXYzc4a1pFX2VyS0F3RmltQlh1Y0hROE1VMnU4ckNXaDBqUG4wTWJ6Z0pGVW9uVFVVVXpDbm9FTFE?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-29",
-   "source": "Notícias ao Minuto",
-   "title": "Trabalhadores do 'handling' da SATA admitem mais protestos após greve - Notícias ao Minuto",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnU0U2oyTW5uZEd0QnRycVBnY0g5T2JwZWt1dDRCaERtSWp3TGdMeXFiSjRvR3U2ZnlZVkxPUGoySmNiV0JIRlRFVkpuSjhlbVd1TVFjNzhfQ1ZxZktBRURwaVhDOEJUeDJaRU9nLVhWQ3VQT2xSSFUydmxLSXVmRWV1XzJwcVFESDR6Q2VGc3B0aXRLVXJhV1lVNEdKNHRXWHBBQ2RfWXpTaW9TaGI1MGRKOGdKVEExekMxaFozcEhnSDF0aXhSX2dn?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "Dinheiro Vivo",
-   "title": "Greve dos trabalhadores do handling da SATA mantém adesão de 90% no segundo dia - Dinheiro Vivo",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjJLZy1vQ1RSeEFic2V2a1FrYXZqSDFaTVJiOUVYRlBNWEtfUlBNTGdoaVVYWDkxVkN3MVVEMFMxY20zbmR5ck5NelRtaTFYVC0taDc4OTFNaVp2WXJEbjNiZHZDRDB6bzF0QUMtZEdBdmRyTUpMQmRKOGJxbjZJeFAwcFp1ZWlqYlY2ZHFlLXhMVnoyVEZ2aXI5c1ZtcW40dnJCOGpzOWR0SFpEMEk5cQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "LUSA",
-   "title": "Greve dos trabalhadores do ‘handling’ da SATA cm adesão de 90% - sindicato - LUSA",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHRfd0dNN3NaWHBBeHVpSXNtb1BUYkJXSi1Zbm83ZTkwOERTdzYzZTdEQ01STUQ2VXhFV3lkQ3ozM0c5Yy1EazZFQjhlX21yeXNjRnl5OHlDWTFtcXVEWWJUd3UyNm96VzBjSGl6S3IwYjhFeE1RRG9QcThoVFdzYVVUbXBjSGxWYnRsZkI2YUpDcDdiMUVjT3R1aTNaU3Q1czkwVXNhM2k4RTRxNmQtag?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "pressnet.pt",
-   "title": "Greve no «handling» da SATA regista adesão de cerca de 90% no segundo dia - pressnet.pt",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjk5eGFmeVlGek1Pd25GVGlHSXB2dDFodGVTM1pHVWc4YWQya2I4TzZzMDU5YjA3cEJvWnpNQldob3VBTHNGU0ppMndqellaem5zYUFyeVhpUURtUEdXY3A3WmdVdF9tTl9xbWxKSjctcTFFaE5kTm1wX0xVdXBMUmpvWU9rVG40cC1zcW14cmlaekJCNy1KaFJwcm9JRVA3eVFLcQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "Expresso",
-   "title": "Açores: greve dos trabalhadores do ‘handling’ da SATA com adesão de 90% - Expresso",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlFZb0hLUzBobHIzVTl1OElaSjk5a1NhV29UVC1pSjVZZG9Ecl81N3h4bHNZeEpsdFJrVXQ3cVM2MFVQLXc0SmZIYThpRFBaVUlzQUs4Z29JaVZUcHJjWGIwSXBXUHI4dTdOV3ZVeVdkZzZ4T1puZGlXRUFVaGwzRXVTMFJTOHRkXzBtblBMdzNtN0t4QmNNQXZXU2Z3a0hGZGZVSWFhRnFFMWJEUDJRVllCYUFoSUE?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "SAPO",
-   "title": "Greve dos trabalhadores do 'handling' da SATA cm adesão de 90% - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0RUb0VFSGRsTEFFN0VhampNbHZuREY2TllSS2JEeElEdHZSWHJPeG9PYjkxNXpFMkEwdHFLT2FmZFVKTTZCRXVqSHdnYkpnTF81QnlqSmdqYTJSaU80elo1SlFPalE0ckE2Mk1TeG16NXFjTmZwZmxZZWNpR3BDcjNZYl9fc09WNWJUZHpUT3VBUUlyS3NfTGdiX3B5YW9HMU4yeTNRc19TVjQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "Lusa",
-   "title": "Sindicato diz que greve dos trabalhadores do ‘handling’ da SATA tem adesão de 90% - Lusa",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVFhXNEZadHpiOHcxMjgyX1hYUG4xaDI2Zi1sOTMxUlNSdXd3Ul93cjJ0TXBUem83c3BkYW4xajM3czhva1dzZllLMGc0by1RVmlqSWRQSUVaeFpDeUFBWE1HSlVMOXVSRlZvRTViV25iSDJIYVdfQ1duSHg0VW1uSUVVR0J6VmNoNmttOUE3Z0FoSnJvZVMtcFBmUFlwQ29Fa295R3R6TjdEWmN0U2RpSFp2Tk84S2VnbEZWU1U1YzdRbXFwVkhZYXdrcjJLUFgzTGtpenNaVQ?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "dnoticias.pt",
-   "title": "Greve dos trabalhadores do 'handling' da SATA cm adesão de 90% - dnoticias.pt",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTjM0dkw0NURKTWhKVGtsaW9HaE5veW5JREFqM2tLQmoyQVh6bmFKa0QtRDFJaUl2aDJTQ0MycDUwQ2dWUHM4RERwNHFKMkpZa2FjSnl5WUR4UldnOTVHRHRieHhmS3NLU2szM0tvX2Q4QzJISktqaU1CcGx6OEVZbGhibmFJSjNFdGNfSkNGdjJuSDFybWpUemctWW1TSk1WeG1lZnVB?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-11-28",
-   "source": "Correio da Manhã Canadá",
-   "title": "Sindicato diz que greve dos trabalhadores do ‘handling’ da SATA tem adesão de 90% - Correio da Manhã Canadá",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOEVWSW1RY3RqNk83MVVwaEgwNlZZSWtRS2dtUkJUSmlpejBhN0VTZG1wMFF1ckN3QUJuUS1fbjJiLU9VMUNGcW1JUndvMlhSQVU5YWo4WE44VElMSmpGeTFXbzVGMUsyM0ZEVWxUTElrb2dWZDVKcUt4V1BjbnNkNk56V3VWRi00dEcteVZQNS00SWdZdmpHeDBPZElkNHJrOE5qMUJwUFB5NGRpWnRtWndyLXFmdTg?oc=5"
   }
  ]
 }

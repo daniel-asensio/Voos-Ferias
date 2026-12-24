@@ -18,19 +18,11 @@
   },
   {
    "airline": "FR",
-   "destination_name": "Valência",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-VLC",
-   "travel_date": "2027-02-13"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Málaga",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-16"
+   "travel_date": "2027-01-01"
   },
   {
    "airline": "FR",
@@ -46,7 +38,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-MAD",
-   "travel_date": "2027-02-01"
+   "travel_date": "2027-02-13"
   },
   {
    "airline": "FR",
@@ -63,14 +55,6 @@
    "price": 14.99,
    "route": "OPO-STN",
    "travel_date": "2027-02-08"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Dublin",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "OPO-DUB",
-   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -102,7 +86,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-STN",
-   "travel_date": "2027-02-23"
+   "travel_date": "2027-02-17"
   },
   {
    "airline": "FR",
@@ -158,7 +142,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-ORK",
-   "travel_date": "2027-02-07"
+   "travel_date": "2027-01-31"
   },
   {
    "airline": "FR",
@@ -169,5 +153,5 @@
    "travel_date": "2027-02-12"
   }
  ],
- "date": "2026-12-23"
+ "date": "2026-12-24"
 }
