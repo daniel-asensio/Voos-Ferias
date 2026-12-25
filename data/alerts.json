@@ -14,7 +14,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2027-01-08"
+   "travel_date": "2027-01-14"
   },
   {
    "airline": "FR",
@@ -22,7 +22,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-01"
+   "travel_date": "2027-01-15"
   },
   {
    "airline": "FR",
@@ -38,7 +38,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-MAD",
-   "travel_date": "2027-02-13"
+   "travel_date": "2027-02-01"
   },
   {
    "airline": "FR",
@@ -58,19 +58,19 @@
   },
   {
    "airline": "FR",
+   "destination_name": "Milão Bérgamo",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "OPO-BGY",
+   "travel_date": "2027-01-27"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Liverpool",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-LPL",
    "travel_date": "2027-01-22"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Manchester",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "OPO-MAN",
-   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -86,7 +86,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-STN",
-   "travel_date": "2027-02-17"
+   "travel_date": "2027-02-23"
   },
   {
    "airline": "FR",
@@ -126,7 +126,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-BRS",
-   "travel_date": "2027-02-08"
+   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -143,15 +143,7 @@
    "price": 14.99,
    "route": "FAO-ORK",
    "travel_date": "2027-01-31"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Londres Luton",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-LTN",
-   "travel_date": "2027-02-12"
   }
  ],
- "date": "2026-12-24"
+ "date": "2026-12-25"
 }
