@@ -2,14 +2,6 @@
  "alerts": [
   {
    "airline": "FR",
-   "destination_name": "Milão Bérgamo",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-BGY",
-   "travel_date": "2027-01-23"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Sevilha",
    "previous_min": 14.99,
    "price": 14.99,
@@ -18,11 +10,19 @@
   },
   {
    "airline": "FR",
+   "destination_name": "Valência",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "LIS-VLC",
+   "travel_date": "2027-02-13"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Málaga",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-15"
+   "travel_date": "2027-01-16"
   },
   {
    "airline": "FR",
@@ -66,6 +66,14 @@
   },
   {
    "airline": "FR",
+   "destination_name": "Bruxelas Charleroi",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "OPO-CRL",
+   "travel_date": "2027-02-01"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Liverpool",
    "previous_min": 14.99,
    "price": 14.99,
@@ -106,14 +114,6 @@
   },
   {
    "airline": "FR",
-   "destination_name": "Bruxelas Charleroi",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-CRL",
-   "travel_date": "2027-01-23"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Birmingham",
    "previous_min": 14.99,
    "price": 14.99,
@@ -126,7 +126,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-BRS",
-   "travel_date": "2027-02-12"
+   "travel_date": "2027-01-22"
   },
   {
    "airline": "FR",
@@ -145,5 +145,5 @@
    "travel_date": "2027-01-31"
   }
  ],
- "date": "2026-12-25"
+ "date": "2026-12-26"
 }
