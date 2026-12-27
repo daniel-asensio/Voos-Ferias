@@ -6,7 +6,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2027-01-14"
+   "travel_date": "2027-01-08"
   },
   {
    "airline": "FR",
@@ -22,7 +22,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-16"
+   "travel_date": "2027-01-01"
   },
   {
    "airline": "FR",
@@ -55,14 +55,6 @@
    "price": 14.99,
    "route": "OPO-STN",
    "travel_date": "2027-02-08"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Milão Bérgamo",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "OPO-BGY",
-   "travel_date": "2027-01-27"
   },
   {
    "airline": "FR",
@@ -126,7 +118,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-BRS",
-   "travel_date": "2027-01-22"
+   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -134,7 +126,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-LPL",
-   "travel_date": "2027-02-26"
+   "travel_date": "2027-02-07"
   },
   {
    "airline": "FR",
@@ -145,5 +137,5 @@
    "travel_date": "2027-01-31"
   }
  ],
- "date": "2026-12-26"
+ "date": "2026-12-27"
 }
