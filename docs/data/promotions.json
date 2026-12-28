@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2027-01-03",
+  "booking_end": "2027-01-04",
   "booking_start": "2026-09-01",
-  "collected_at": "2026-12-27T13:10:51+00:00",
+  "collected_at": "2026-12-28T16:32:31+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
@@ -140,11 +140,11 @@
  {
   "airline": "FR",
   "airline_name": "Ryanair",
-  "booking_end": "2026-12-28",
+  "booking_end": "2026-12-30",
   "booking_start": "2026-11-02",
-  "collected_at": "2026-12-26T12:59:26+00:00",
+  "collected_at": "2026-12-28T16:33:52+00:00",
   "confidence": "média",
-  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 114 dias de recolha. Voo mais barato a 2027-01-22.",
+  "description": "Tarifa de hoje bem abaixo da mediana de 24.99€ dos últimos 116 dias de recolha. Voo mais barato a 2027-01-22.",
   "destinations": [
    "Frankfurt Hahn (HHN)"
   ],
