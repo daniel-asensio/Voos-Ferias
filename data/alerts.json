@@ -2,11 +2,19 @@
  "alerts": [
   {
    "airline": "FR",
+   "destination_name": "Toulouse",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "LIS-TLS",
+   "travel_date": "2027-02-26"
+  },
+  {
+   "airline": "FR",
    "destination_name": "Sevilha",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
-   "travel_date": "2027-01-23"
+   "travel_date": "2027-01-08"
   },
   {
    "airline": "FR",
@@ -22,7 +30,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-AGP",
-   "travel_date": "2027-01-23"
+   "travel_date": "2027-01-01"
   },
   {
    "airline": "FR",
@@ -38,7 +46,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-MAD",
-   "travel_date": "2027-02-11"
+   "travel_date": "2027-02-01"
   },
   {
    "airline": "FR",
@@ -47,14 +55,6 @@
    "price": 14.99,
    "route": "OPO-BCN",
    "travel_date": "2027-02-13"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Londres Stansted",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "OPO-STN",
-   "travel_date": "2027-02-08"
   },
   {
    "airline": "FR",
@@ -90,22 +90,6 @@
   },
   {
    "airline": "FR",
-   "destination_name": "Birmingham",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-BHX",
-   "travel_date": "2027-02-04"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Bristol",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "FAO-BRS",
-   "travel_date": "2027-02-12"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Liverpool",
    "previous_min": 14.99,
    "price": 14.99,
@@ -118,16 +102,8 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-ORK",
-   "travel_date": "2027-01-31"
-  },
-  {
-   "airline": "FR",
-   "destination_name": "Dublin",
-   "previous_min": 17.99,
-   "price": 17.99,
-   "route": "LIS-DUB",
-   "travel_date": "2027-01-23"
+   "travel_date": "2027-02-14"
   }
  ],
- "date": "2026-12-28"
+ "date": "2026-12-29"
 }
