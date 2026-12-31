@@ -6,6 +6,255 @@
    ],
    "airports": [],
    "category": "greve",
+   "published": "2026-12-31",
+   "source": "RTP Madeira",
+   "title": "Greve na easyJet cancela centenas de voos - RTP Madeira",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44YTBjSTY3c1RZT0J1UGtvN3FkZnZRRTdtYk1DZmh4V243N1N6czN1Q3F3UVVSSDlSU0RTek04S19nc29OQzN0aGhTd3NDNjN2UVNxa0RzSXdhQ2lzNXRCRWRmU0tzc0gyZEUzaml3ckhmMHpRM2FsekpiXzNoazg?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-31",
+   "source": "CNN Portugal",
+   "title": "Vai andar de transportes públicos? Atenção: há greves a condicionar comboios e metros - CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRTliSjlXUDRGdmZDV1ZsMFdyalYyanhCVnAtNi1GMDVyQ1BqX2NUN0FPa3BQaElObjMxR3RCUEpuaHVSeVRUUmJIaVdxemN5OFNuOC11djdVclpOenhTbkRhcU02M3V5VGRidlhCOTZqclY4ekZ2V3N5SnlJMVh3dkhBMU1pREFadXJXLXp6OG9NeGwzT0xjbGJaWkYzU2R1ekNyR3JlQWtxWDVwMXhlS202V0FLTjJ0Ym9wNnNqMUJrR0lDT1BVOG93aVNzUEJ4ZWllMzZETHNLMW81ck53MkMxcmNrOGdoWjByV2VmMWVUbmVxUEUyNXVjWFdzN2d4QzA0VzI4c1hyT0d0VXVLWQ?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "OPO"
+   ],
+   "category": "greve",
+   "published": "2026-12-31",
+   "source": "dnoticias.pt",
+   "title": "Greve na Metro do Porto é de 100% com precários a garantir serviços, afirma Sindicato - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZlNTM09sOUdtR3ZIQm5JdXUwWWNNVXVFMXdnTkk4SnNNY0p1QlZBcG02VjFVR1pMREFXcDF3Wk9vczZnSWxNSU9wVkJnNkRpbmo2OFdTdUNrWHBkdlJPdm9DWE9GS1lseHUzbFA4UFJJc3pZVDczN1U1RXViYkJlQnJ0aVBwZjJTWnZadWJfNEo1eHRpbUxwc2lmZEE1UmRpcEZaMUdhLW41NTI4RzROVDBMcjcyU2t4d0hMLVdqblJJdW5nMkE?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "RTP",
+   "title": "Greve de cinco dias na easyJet leva ao cancelamento de 280 voos - RTP",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWdyd0JOTm1WV1ZQeF90V1NSTk5PWDdNMmxwbFpFb2lLbjJRU092aFVoa1YwSkJfeUFhWkszTkljRFctVS1KdTI0VEdIM3REelJxRnlqbTVuRl9oVkNQNUViTjh0WEwzWXRNdnROelVLWEREYVZPMDNCd0s4bzB4dkVmdDlMcEdNenpwUEZzNnN6anlwUXFnVmNad0taa3FsUWI0VklwR1NZQQ?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Observador",
+   "title": "Greve dos tripulantes da easyJet arranca com 60% dos voos cancelados, afirma sindicato - Observador",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFBnZWpfN05hNnhkaUV4WUF0MlZQUVdha2hYdGFjQ2xQRzM3eW1XLWNfWFE3TlZQNm1OakozQkFWYXJwU215MXdhRVdEWXUzM0RlTjFib3ktUTYtVWlaSDZ5UjZNcHlERnpyd3Qzc1k4LWExT18yak0xYldZZDhhN1Zibi03cjFJSGZuZ1lKbmxrSUxuUURvUnJzX3ZGN3VkbDhJYS1WZ0ZpQWxSdEVtYjF4T01pYUFWUXc?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Euronews.com",
+   "title": "Portugal: tripulantes da Easyjet em greve até 3 de janeiro. Já foram cancelados 280 voos - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUtGajVESGxVNm5PdXlhbmQtN1Y4akdkUlpzRkRoM0JnV0NaTThWczVtRkNPMzNzcUs3ZWZLNUl1Q3Q4Y21ldm1IMzZjdmFnT0UyTWFKcHY0NWx0LWMxWFNpWTBYbWlQZXVXLXU1X0hobnNQQzV4QU5JLVBlMGhsR0FJQWIyUHFMSl9PbjZyY19ndkxpTHJRbVFOU0U1UVJkX1VWSTNrZTM5cHB1TGhNVnE3WTNVRHNQVEw4OFBn?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Dinheiro Vivo",
+   "title": "Tripulantes de cabine da easyJet iniciam hoje greve de cinco dias - Dinheiro Vivo",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEh3TDZ4WG5ONy1pZ2dGaHNaSF9DQm9DQXRyODVzbVpFaWVtOVpZRnE2ZzYwR19wcVB1OVY5WDgyRnJ3RjdOM21ENTJCRmFnSkJRSXhBZ3BONUlTcE9WZ2doQ1F3enctUEdyYlQ5QkI0eTFwd1Z0dk9UYnRsMnpObGQ3N0s3bTM4cVB4Q21vT3NZbG5tZWdOY2txT21IY09zM2c?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "SIC Notícias",
+   "title": "Tripulantes de cabine da easyJet iniciam greve de cinco dias - SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWgzUC1VLTlGZ2Z4cktfb1M3NmFjSkVQOWV0ZHdmTlZ0S0FCRDZXSkloci01TW1pRDNjd24tNml0WU5VbWFNQlNrVWVaOXh5OXNrQ01SMHJFam93cGUtc1FOdGwyZ0tRVVdVR0RtYTJTZ1pDRVNJemwtZDZielVXOE5vUEFLS3hfYjg2akNYMmVpMGIxNGhJTnE4dHZ5U3VTNFBqbi14cTBUZHVKaGZiQjAwbjc?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "dnoticias.pt",
+   "title": "Quais são os direitos dos passageiros durante a greve da easyJet? - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDZGV0VXQk55SURpeEFpTU5ubUY5UWFlUWJlTk1WSGJsYngxb1lOVjN4YnFmMUd6a0FBRmFfT04wSlJFUzFWVk9fU2V0UVVXWDg3SUJIU0lPRGVQQUF1MzNuVjlDQ1NtNlQ1VUZ2TkppRjg2S2VPMGNPQkZvSzhoVVFYLWd6cmJySUc1bG51NnlBM0JnZGFkcFp2QlBaWnlNNmIzdUthV0Y1dVhL?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Esquerda.net",
+   "title": "Greve na easyJet começou com 60% dos voos cancelados - Esquerda.net",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHU2TE1UU3otSXlRTE9SdGhOLTFMU0EtQUQwZXpkRzFiUmhkT29RVzlRbGJ3TXhNZjMzTUF5dU80cVVFWGxPMVFRaE53SFdXcGhqenVuOUhaMzdvblczN0QwdGFBSlRlRzFKd1RRcHYyZnVXd3pPYlZUYmdwTnczekVJNTkzclVRa2ZWelhxeFhuX1E?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "LUSA",
+   "title": "Greve dos tripulantes da easyJet arranca com 60% dos voos cancelados - Sindicato - LUSA",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWtTc1pIdWoyNTVRZ0doal9sSlUwS1ZfSXhOXzhLUWdqVVZhQmlRQ1FsaWJIVG5McnVVYjh3XzhEN0R5S1JQQkZTRF9ta3QyRlRrVjFMeXdtcFBFcmJLMUpJOWgtc0ZBMHhOOWVISktEVEpVWFdCXzAwUkxfaFctTC1sTE9icE5PY3BYb3hOQmpPaE5MVHFVNk5KSWJ3TEJlQWp1QVVaMUdnT3Y3R2w5Qjd0dkc?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Jornal Económico",
+   "title": "Tripulantes de cabine da easyJet estão em greve até 3 de janeiro. O que está em causa? - Jornal Económico",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWHR1OEgxV3cwOW1vU0FBZjZ1TUxYeG1MbHNZY0MxVWZSaTRGN0ZKM1FPSm1xVmdxbUZPV05yeWVkNjRSUUJURnhUV3AtWTZTY1R2N2pMY2pJQy1SalJabUEzYkxhaF8xWjRRLUVyV2NoMERFQ1pkaUxhejNaMUdyR3k0cWFpNFE4MFhkY1llbXM4bnFTOGU1TTBrQlJEbk1wWWhsb1ZXRFFRSENmRjF0S3VmcVI3bVppWDBlY1cyaFJUSXZ3?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "24 Notícias",
+   "title": "Greve na easyJet condiciona viagens na passagem de ano. Companhia cancela 280 voos - 24 Notícias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY29RVllxNmVlTWdRamhGRGhRYldLYndEZ3VjWVJteFdYRnFlbXdLZVRZRDdVM2RuSUNNaHhrTE4zejVPMGU3SDBVVF9uczFwaGVldEsxQXNWQlktOFVVQmVndnlNMl9lVkN1aXk1ajQ5NVU0MUYxMUpjM1hjdURCWGVCLWJ5RzFXSVF3ak1vVzJvaDg1RXVYc2htNEVFbWRQRWVDR3pxZWVjZnhDR3lqWG9xT0poTUhnaksxVFJtMVMtcURhdzQ4?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Renascença",
+   "title": "Greve na easyJet. Sindicato aponta adesão perto dos 100% - Renascença",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGR0RW5xSHd2ZE16WjVIZWYtV2I3RWtUSy1QY05mZG94V3FmdmRqNTNYNjNlVENIOFJDZE9LRm45XzRVQ3NSc0pZdk1mZFRNOF95ZVpzdWh0VFBQQ2Fhd3ZiQ093U0FCbVJzVmhUeHdGLXRiczFDMzBEQlhuYkF2UENVR2RnTTRrNFM2YTJBbnZlTWhVQnY3OElqdjN5d3Z1RVHSAacBQVVfeXFMTThqTjVpUUI2bi13Wk1ZeFpUVTJtMDVwZmhqS0lGbVBYQVItUnlzV2dxOTNEQ2ZSM3lMTmhDS29JZUFzaThadDE4V3JCeEROLXpqVTlNaGE0ZkU2QkpsN3FlakxWaU9zaFZJMjB6ZEZjTGplS21odVZTMC1rd1ZXcU1hWlhzVFduVlhqWXNQUWVkQTFWa25EUnRIVC1ReDFxelZqbnpDNTg?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Novum Canal",
+   "title": "Tripulantes da easyJet iniciam cinco dias de greve em Portugal - Novum Canal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlk4Y1lSVVlDVFBDT3gzZWE3OURaakFBcW9EdEhpOG92UnFGUURZRVN2eEdITzdLeWxYMVM2MEpkbXRsdHlYaGNKWjB6MV9yb1lycmZVbEE0S09sdlQyal9YUG45Vk43YkhubzNqaTNMQ2w3WXFmX016SlR6YmUxM1FPamcyeC1nUDY4aGJIa0ptQS0zWmg1Vg?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "LUSA",
+   "title": "Tripulantes de cabine da easyJet iniciam hoje greve de cinco dias - LUSA",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0tGdDkxbXVoeXlFVjc3RTRBSDJqemY1dWl5c1ZZQnJSUzNieVdOV1lybEdkT0RDSnhWVjVJd054Wk5HMXZaVkZjSEV5QjlweHdKeDVhMHlXMXYyMk8zelNVM0RKVmZGNWN0NEdTVDBpVkVGSVp3OXdpZHVCWG04cS0xdGNmZlQ3MFJZT0ltNUhoR3ZNQk9Scm1IaFVxdnNvblZrcFJpQTNCeGo0YVA0UHcwOWpfSHFUNFNrbmtnWQ?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Jornal do Algarve",
+   "title": "Tripulantes de cabine da easyJet iniciam hoje greve de cinco dias - Jornal do Algarve",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjV5TEdXbVBzOFRDZkx3NkNEMnV2Y2E1ZkNuWmNBd3M0aDQ0MklCWXlVaV9xMXNNZ3NpTWllQXhNSk55bmctYkRucE9xLUlJamF0ajQzWjgzUGZJQWQ5UUJ1aEZ0WnhJTzd3R09nTXp6OVZLMEtfNDFnbzFLeXZLNWYyMFg3NFh1MnhfUmlQT3N1ekhlOEdVZg?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "sapo.pt",
+   "title": "Tripulantes de cabine da easyJet iniciam hoje greve de cinco dias - sapo.pt",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWxWYjVNS1NqRGVzVHJBZ2x5WXItS2dzUEM1UVZCTEVTLWtQa0JORll4dGpJTTd4RmJDcmRVVUt0WjNtU0Vkd2tqeG5nTDVwZVpuamhBRUV6eHpTRDJldXExOXVqQVZtS041MUNoUnc2bWh2cms0RTVKSk9sTjl1enBTUmpwZlhoSF92V3hzbmotV1MyUmRnNUg0b1BwZ1lONkFoWk9FbHptSmNzZ3kzTGU1bw?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "LUSA",
+   "title": "Greve dos tripulantes da easyJet arranca com 60% dos voos cancelados - LUSA",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWUJveWpyc2t6Skt3djBvVElJVk9RUU00eDZTZ29Kc1ZOMmgtU0VTUHo4SlAxUl82eUpIcmI4NFdGazRGSmYweGJzQUtaTEQ5dmo0eXZlWjNTU2lCZTRaeW9TT1Rzb0hPd3VSSlVDdk9wV1lBOVc0dExORnJzTHo5WTQtOE1DVlNUUGprMDB3ajdKS1VCTloxUEdWSUlYa0hNR2MwUEVkb091enRQWjgtZU83YkFkdw?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Executive Digest",
+   "title": "Explicador. Greve da easyJet arranca hoje e ameaça viagens de Ano Novo: saiba que voos estão garantidos e como pedir até 600 euros de indemnização - Executive Digest",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMUJpYnhVSzJYRG90LXJXU1p5VzJEZktFNklkWVc0ZDBiNHRWejd3RjdwOFJjanpDaUlOLW9BRHNTUGNueXpHMGN0VDNtOUYzSTB3RHJDRE5Hd0dhM3JnYzhfTlUyNU5RaVM0NTZUNDBXeEczZjVSbVlCTXdfOWJLTzhDbW1IYmRBV1ktUklOemhXQ21iSDBhR0RTRWFNM0FNNHU5ajJoclpsNUgzdGpmdGRRTE9DV0xtUF9pamtQdTJBbUNUNnZjdk5JY2NLdEtQcmNYVDV3MWdiT3NrdE1TSE82MTQzOHpaOHZwOHoyM3Z3Zk1RNEtSUWFScVMyMl8xaU1RSFNqaEc?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "Now Canal",
+   "title": "Sindicato Nacional do Pessoal de Voo da Aviação Civil espera adesão total à greve tripulantes de cabine da easyJet - Now Canal",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZElsd0NPRDYxSFRrQ09sWi1ucXB1VXg0d0poVk03NXZNQ0E0TFNvRE9sQVM1LVJzQ0ZlVmR1M3FpakRZOVplNWFYeUZhNF91T3hCNVFPVDRIU21lTWRObTZiZWs1ZHdhSjA4d2VHN0lQalI4ZHZpYTJuR2t2ZDQ2TVZ3bzA4bDhBVDVuNGZ2d2QtOENYb2tPSWRIdGJSRnFNRUJKNERtenJta3R4NGdDVVFLcDBNYUdKczBvNE9PQ0ZNVVA5ejB0Y09ybmkwY3RSZndFT1lQZDVBUkJUVDU2aWdsU2pMSllYbnZV?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "promocao",
+   "published": "2026-12-30",
+   "source": "The Portugal News",
+   "title": "A TAP lança voos a partir de 30 € numa promoção em Portugal - The Portugal News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWNrZkNKTl94VTM1NDRXYlMxWGNSOS1hS21LaDgxUFRNTHN6RWc1ZUI2aG1ROWtvOHVybnFTckplRXhScTR4RFF1NS1ndGVkUVVIV1Y0WU9hcElSdTFJXzZtMEtnd2pneURWQndIZHhaRVdydHFYV2E1VEFtazd4b1FKQzVFYWZlSmJ4MlBWcl9nWEtzWUNZZUtpVEdWMUhFa3VHY1A4RmkwalhNVHBFTC10Yw?oc=5"
+  },
+  {
+   "airlines": [
+    "TP"
+   ],
+   "airports": [],
+   "category": "novidade",
+   "published": "2026-12-30",
+   "source": "The Portugal News",
+   "title": "TAP lança voos a partir de 30€ em venda em Portugal - The Portugal News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWhCbkVXTVRJdXY0Yi1mbEFBR0xxNzVydTNnRXh6d0tWMTdjdHFGUVFST1ZRWU9sU3N5VTdJbTdtb19sYUdWeVAtQnNLd0l0N0ZyY3ZNb3BzRENCSE80Mk8zNTJDUmFwbUJ6U1YzQWRpQ28xUGRyeDZzZUtWNW1xRVYxZUc1SEtiNVhzbmJ2X1FGUHl1OUFIQmZ0QnUwekNQYmFmRmh2bw?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
    "published": "2026-12-29",
    "source": "Executive Digest",
    "title": "Vai viajar na passagem de ano? Greve da easyJet afeta três aeroportos portugueses e pode dar direito a indemnização - Executive Digest",
@@ -105,6 +354,68 @@
    "source": "Distrito Online",
    "title": "TAP Air Portugal lança descontos em voos do Brasil até 10 de janeiro - Distrito Online",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94QUJ0azREOF9EVjNqLTdCUTZweTZod2ZPZnlJeXhLdktWUVk1YURjWFA2RVdmcml5dUw5aDNhUFRBTFc4cVdyNGNLNVhtZHQ4RF82WThzUm1ZVzlUWm5pN0E3QVJLR21LeHAzNmtiQjRXS0ZiR1pUX0VVeVlpRWc?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-29",
+   "source": "RTP",
+   "title": "easyJet cancela 280 voos e prevê operar 61% dos voos programados durante a greve - RTP",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOU0tZ0F2d2prVUJjQXRiNDgtLTBXV2dJNDEtWkx5NFdmNTdWcGozZnhsTWpNbmJ0aUNTTm1IWGVmNFNveER2a0Z2RWR0MEpjc3ByVVd0REJiRGt3REM0N0tNd2JUWEhoTTI2dTVXOEx1UHAyVm4yRDMzeUxBa29LdVdGaVdxX0hoVUJkQzh5WTJOOFctZk5iRUtjOWRMdXhtOWtCTmtmLUExcU9zZE9WQTJHR0VndG5TSmNneDFPaU9ZOUk?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-29",
+   "source": "TVI",
+   "title": "Tripulantes da easyJet em greve até 3 de janeiro. 280 voos já foram cancelados - TVI",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWZSNldRYk1OYVAycFlCMnhQaHJVMGtZY0piaGJ6M2cyWGVUdHBOTWc4Qzl6OVJjU0lFWklCWlY4TUlXRU5MSzBTUTVHRVllVHVrUUd1VUFLay1vdFh1VkpNWUpUQjNxWWNtSXI1dE9hY0VTV0ExazFtd085MXc4ZV9pNzF1TDEwTE9EeFBLLU1DUlZxd09xYUg5YVhXOGNXb2NCS01COVRCUzhTWTZFc0ZuVnJIZlRfeXhJdnZNODUtTXYtZ08wdzJGTnNUOVFEZUE?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-29",
+   "source": "24 Notícias",
+   "title": "easyJet cancela 280 voos e prevê operar 61% da programação durante a greve - 24 Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcGRMY2pxc3FVTjlFQURVbTRGNGFsV2RxeDQzUkJFY1Ezc1RKVERwUS1rMUhTNGt3Z3ZwSHpRZlNMSGZvUEJNLWRkem05cGlhZXNYUzdxY0NScnZ5V2owaWdSeDF0Z1ZQaFotRDY3cHZGekpkY3J2OEVrTHd4NmhqLTZMcTdmMTE5ck5sLU1BZ1BVcnFqSDdyeE0yRU5PQjBESDlGWkxnMWVIT1RCS1dfbzh1NUs4MDFI?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-29",
+   "source": "Forbes África Lusofona",
+   "title": "EasyJet cancela 30 voos de e para Cabo Verde devido à greve de tripulantes em Portugal - Forbes África Lusofona",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUkpIMzQ0RDZwc2FmWk1ySndBeFdta2EzVlVSa295VF92U3JaaWJPdjkwNHVGY19KYXdsWGNDZUs1R1ZQbUdEWGo0QmVTWEdvb1ZVcGRTZGFuSWpqOFdOZ3VGSEZsVlBNZmJWd1ZEUlplbUJqQXJVdmVfdmNKNks1OTNaNjRVbGtXOUpudHZtQVladVRWZ0VVSWR4bHkwbEJsTHpKSHJSbGVidThrZk91a0s3eFNWZkdTZk02Rg?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-29",
+   "source": "NewsAvia",
+   "title": "EasyJet prevê operar 61% da programação durante a greve em Portugal - 280 voos cancelados - NewsAvia",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTM2ZTF6WXhWUDNidzF1cktJWmRJWnMzckFUSzNDZVhmbmo5dVVqd2E4RVN4MmRiNkhZUS1jWEw2V1hzTTgtOUh4bWZfZVB3NW4wOS1vT0cyOE1fQzNOZTNIelhUNWN1QzEwTS0xMDdMbmFpaExWakxHcmFyM1I1a1FrdVBuMVNadTRha185ay1YX083TGlQY0FndHVJbXFweTI5a19hNFdmSlVQ?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-29",
+   "source": "SIC Notícias",
+   "title": "easyJet cancela 280 voos e prevê operar 61% dos voos programados durante a greve - SIC Notícias",
+   "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQN0R4TDA4SG1tcktSMlR5VkJuWG5OYjZpVTV5QmhQVG1DV05XUDBkX0U2dXd4U1l1LUdxd1hLdDdGYnlFZnNYbW5YcjNuWlBoT0NKMUd5ZXFQVjlLUTdmNk1BcnpKeDRodlZvLTBOY2lvYzA0Sks4dVgxcmlhdE9hUU5BdllMdzFwaG9sRWRsWS1aMjltT05JNDd1QjJwM0dHb0FObldWVVd6OUZuT3VxT2JfX1NQMWxram5saGhVY2FqRVNweFNmZjJMMV9jXzBUUkxBVl9wa1NuYkI5THdMMDE3ZVpBT1FERDkyWGNpQTJxMHNWYmdwREhhTlFjQjJTc3VZdVFlZVEwWEdYWXZRbUtjUTVSNmVPYU12ZGlaXy1Nb0JoTjdXS0NLUk1wb1JmLXdud1lyZWNpalBaSGJwU3VSdGRLY0U3XzJOeENJYlV3RS1NWTNQT0gwREZKTlpSb00tMGhZZUJEeW9YUXd6ZUlNZ0tPLVJtNHJQR25sSzh1Rm1RcXBpLU5LZk44aTZlSF9QVGpzTDNqUHNpTkZHeFFnMW1yWmZOMmVaVA?oc=5"
   },
   {
    "airlines": [
@@ -812,6 +1123,28 @@
   },
   {
    "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-27",
+   "source": "CNN Portugal",
+   "title": "Greve no 'handling' da Ryanair com adesão acima dos 90% cumpre apenas serviços mínimos - CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQekRlVDRKQmRLN1ZiNmV4cHg1b1hCVFdDVGRnbVVFazdiTnJNc3V6UkZmMjVGanFUM1VFNkFzdG1EWDg2V1VLQ05Sb3ZqNnYtVGZGV0VmbnljYkdubk9GUGRrYWYxMmdPVzVNQWpIazdzbzhDWXRLbHcwS1pGdFhaVFNNdUFUZWVMN1daa0doQkpYY0RqVGV4NlFyZVdlTG9ndmJVb2kyV1ZvVW1zYmhVaGRkTEktWkc5QlA5UHlTNTExQjhZNFktQWdBQy1Qd1lhTDZNZVZodzRZc2RKS0dWTWxFSVpOa3U4Zkd0dFZ1N0ZUa3lEbmlnTThoOUk4dWp6ZzFVMlF5YjhBM0hZc2tMRjJjbDFkZ3dOQTFpRWItLUp4Ykw1eWprWVcyWFl0QWZOYTZqNWZVNVNEakptUlprdFdhdUVqODMyN0VzMnZsOGU5blN2QXNyUW4xNHpub3Z2aXV0dzZiZWc?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-27",
+   "source": "Diário de Viseu",
+   "title": "Greve no 'handling' da Ryanair com adesão acima dos 90% cumpre apenas serviços mínimos - Diário de Viseu",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYUp6b1lmMHJWS3FOZkJzWHNXdGZoNWJ0R2hOVnZQWmpoSkRZbGdZTk5Qa0ZGd3pJXzkzZHNrLTd6S1NGZUZDUGVzdmxBcHhkN3pMS2VTWnh5cGJKeG1EZXRtcFhmdnRCelg4MkNvMEhPNnBRQ0Z1TTJkbjJiOGVBYnM4VVloUzRJM25tSXRvOHR6bl9xNzNoRmZRclowSWgydW1IaDVteGZiSE1DRVJtVC1ZamdSY0dWUjF6Zi1aRQ?oc=5"
+  },
+  {
+   "airlines": [
     "FR",
     "U2"
    ],
@@ -876,6 +1209,17 @@
    "source": "NiT New in Town",
    "title": "Ryanair lança megapromoção para as férias de 2027. Há voos desde 39,99€ - NiT New in Town",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2w2emFJZ2I0NzRNR1JveVVyQkZZd1pRMm9RS0JzQVNTRjVyUUlzRGRoYW5NZ1l3UDlrclFJLWlNYUZCRU9rb1ZDWEJicVBCUDB6T05ZZ2hvVjdtQXYyRldtTE01NHVsdlJUQTA1NUtDWC1UZE1Pc0pHZDdXSkdjaUNYcmlJejZhRzBNeDc4RXJxdTFaZTM1V01RNDdnMU9jbm8tMHlMTlJJa0VEcUE?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "geral",
+   "published": "2026-12-26",
+   "source": "dnoticias.pt",
+   "title": "Sitava acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnZCRnhwbEc4YWk5aDJST0hUdmVTV3k1VE9jY29fTjNrMkprNk8xSnZIcEdxc0FleG1kcExCeG9EV3JFV0pXWE9vb0tkQm5YX3MwQ1dhdlRFb3VnRFdnbzI1aUJQeXMyTm5xQTlMM2RuM3c4VHRVdXNYc3Q3OWxjaHJER0xXNUFOYUVrWEp3SGdPbWd3cE5hTm81cy1kMTZDbEJKVmZDUkRieXZzYWtKWkgzZ2pRLTVTclpEVzZsdUdZOW5LQkFTSlByVnFsUQ?oc=5"
   },
   {
    "airlines": [
@@ -986,361 +1330,6 @@
    "source": "O Vilaverdense",
    "title": "Trabalhadores do handling da Ryanair iniciam greve e anunciam paralisação total a 27 e 28 de dezembro - O Vilaverdense",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFdldnFiOU1xRzMtUmdtdjF1Rk1qSW5iQ1BuMUJuUHJaRW5ZWVpTYUozYUtVR2paOGtqS1ZMT21vbnNiSFY0c2NPNEJyQ0E0UlQ0WFNzeHlxakhXMWt4YTh2bmkxTWFWZFl3SjJHVDBBREFkMnkwNVpCNkxfY0JhYTFVWGVxNVd4NllNU04xV1FjLXMwdjNhRi1sa3kxZVNZWVZGS2x6RGk5M1NmZUJ1Zm82Ql9iRi1JT3hfMndoOUFUalY5TUE?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "LUSA",
-   "title": "Trabalhadores do handling da Ryanair fazem greve até final do ano - LUSA",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGNheGlTMzY1QUdTRDhEbllrS2I1OU1PMEZuQUEwX2FTZXhxS1hHdnM0ZjhMb1BhbUJ3TFJzQV9nSl9kMmhDZVM4MEtDZ3hpZEdUMmdTVzdjblc1X19IOEx0VFJ5NXFzYko4Z3JaUDRRRDZDdU9RbnpyVlJESkpVSVh4bm9YaUFkSEhHd01QOFd1U2pZakd0RmxjeW5ISFBMV1FwTGVLN0NtZ0IyWDJhRm5WZw?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "Correio da Manhã",
-   "title": "Trabalhadores do handling da Ryanair começam hoje greve até final do ano - Correio da Manhã",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZktDWlJyMHBXVUpILUFEaXE3ZGkwQW9fNnBHQ1R6b1R4UF95Yzg4SUVyYnVGWWxYSmNJMk84NG5lcXBtRk5MTnBXQ0hiRzU4X1JPeXdaWllyR3RNWVAtMTFLYzBBbGhsdzBCZkNXSkpzTzB2NWhfNXJ0cUNPSm1SY2pVa0NWRjZZaE94SHFWcktqbl83MVZlX3JoX2lyWkM3TFZ6R3VtazVZbFVvemJyZDBTLTjSAa8BQVVfeXFMTUgxWjc4b0prbGdFbWZuX1gxTEpnZTYtY1JyYWtvQ3Y5YlRhUkVGd3hwelFSdVE3Zm9SM01SSFQ0WkI4V0ZBYjBXV0JUaS1ZVVpydjg5aHVnZnk2UVloWHE5MDIwTU5xbm9EazZSaXRaQlZ2MzllMFJPcnR5SWZYOWVNZTl4WDNCSS1fNE5JUjNfUDBiYzUtRmdMZWpGNUYxeThobEx1empodjQyVUNBVQ?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-24",
-   "source": "ECO",
-   "title": "Ryanair e EasyJet obrigadas a fazer 204 voos na greve. Sindicato considera despacho “vergonhoso” - ECO",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHd1WXhZdWc5QnQybGpVV0VSVjlnSkl5cEZ1VGJtank5cXM5LTE4ZVJLZUFwOXVINjloWXJVNU8yZXRQUEkzV2lCa284UV9zaHBvUmprMEhsam1tUzhnSDBNUW1ucFRGaHpzckdrTmxHNHpzTVpmVHFiZHVhMmxwb3N1Mk1nSWd2RVpoSFJPdlZIYXBqaUtzd3dsenYxM0pzcnlnV1NYY3Y2MEZOVGFrX1lJdnNmYmtTaTUyUUxvM3hTYTg?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-24",
-   "source": "Diário de Notícias",
-   "title": "Quadra festiva em Portugal marcada por onda de greves nos transportes e nos serviços públicos - Diário de Notícias",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0ItNXl0NU4wRVlMSFZHSjlJUzlhb0Q5a2twT0lRX3FpSlRUWGRkYjFMZFgwYWZFaUdVUjN3NkN6Ul9sS2ZtbFhtMTVQTFV3SVVZc0g0Y25uLXQxeTBKTHc4bElIMnZkUmJNUFZ1MzdqOFF5MkVfZllVWlZETkRnaFpSd0hISDkwMFdILVEzNTNfM3FLcXlEdGtaRERUSURLUGpvcUM3OTdlY1hJYUE0Qk5zbC1ZZ0RKcUl3?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-24",
-   "source": "Notícias ao Minuto",
-   "title": "Sitava critica serviços mínimos definidos para greve da Ryanair - Notícias ao Minuto",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeGRUYXhIVDFDRWJEWmVaUURySEhRTXdBLVZnd2xEbkJqNmc0S2VoRG5DUWZMX1BXYmhrSjhpcDVOd180RUNaSkVONlRLdWlZTTNhQUNPaGVwdm5CeEJFa1d6RDlSQ3J2N1poTlBvNkZ3Ty1pUXA5RzU5VlB1ZV9UYko4MmRqaXZSN2dKWmx1WTg0R3UtU3NscHNobXJRcGh1cGZpTmJkeTc5a0dwNDRHNkRzRS0xSHBWeU9sSUpR?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-24",
-   "source": "Jornal de Negócios",
-   "title": "Sitava critica serviços mínimos definidos pelo Governo para greve da Ryanair - Jornal de Negócios",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeFdfZnM2dlJGb2VxTnN3N1JnYXNUTVpLcHhTUHIweVJwZTllaDJuTnB5Ty1FTUZpa3lTTkFlc2wxV283M3hndktpZkduQ1Mtb2FQUXk1SU50ZWNnYjdIRVdYb2NFM1h5akdhbjMyOVhES2NmREI5SGM0MlRVbS0wX29HWHdfYnNTZkF4dks2cmlNSTZXeWVLVzRBWlVUelVSTDA3QTVYbVpmZk1MdUY2dWlxbVFTSDVxNU5uWnhwcGVyOVnSAb4BQVVfeXFMUFNONUplSWJ3WkJOUURCMmc1WjgwUE00cHNYZXR0NU41Um9RSnhleEJFaXh4ZkpXUXJKajhyTUt0REw1QkY3RXhrNGU2VWpOQkNXMWdXMTE1OGZnZW5WNDNPSHZyYm1yLWJvTzNuNFVIUlYxWDdNaVVDYm9vLXNPZVJPUS1jTWk2OFo3cnFqU1dhWVIwSXpVazZhZWJ5ZG1YUmxldVlvT0hKaGZYNWZvTnlBNWpPRXJWOHBlamNtdw?oc=5"
-  },
-  {
-   "airlines": [
-    "FR",
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-24",
-   "source": "pressnet.pt",
-   "title": "Governo decreta serviços mínimos de 204 voos nas greves da Ryanair e da easyJet - pressnet.pt",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQS1rWVI3Z3prc3JnRnk4M1R1ODI4LXVoQzhjMTJlVVVGdXdhb19oUnVvdllYY2xEOEo0Ymw3cDc5aTc0X21IV3dSMG5velRBZ2JjdHNkQW1WZUZFT1k3VU1wS252ZWpWVTNxUEFiX0ZiWGpQY1hoSmlZZlR2TThCSV91aFlGelFnbi04OGE1MTg2SXhmUHkteHVGTHhYX3l1Z1BGX1dBaWg0X3UtT0JxcQ?oc=5"
-  },
-  {
-   "airlines": [
-    "FR",
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-23",
-   "source": "Jornal de Notícias",
-   "title": "Greves na easyJet e na Ryanair podem afetar 100 mil passageiros - Jornal de Notícias",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFJsX0F4XzVPWVNpVlMzenIyWFYyazlGQXhzRDVYOGdybXJyTGFpR1BpUEpXUENLX0JfWW83ZWlyeVFSMlFNUEFISWpfN1FhUktrbWM4bXNib2lnUDlVYW9SeDdEMllxU2VPaFBTQ0ZpQzB2VTNVVFlOQndfNmFrRUhKcmJMLTV2QWFlU0tOWWdZUTF6RXdkSmdKTXRjdkZqSTd5TUFTRWk4dw?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [],
-   "category": "geral",
-   "published": "2026-12-23",
-   "source": "Away - IOL",
-   "title": "Natal à vista, mas há um problema nos aeroportos portugueses: os números que estão a preocupar - Away - IOL",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTmxrUnIyNzJNTVhXQkdBVkJ5eEg4QXZNa0Vha01BOE13Z2xubTZLcnFtaUU2ekstVVU5cE9SYzhRYmw5dU9WY2paMGh6bTRKMWtMN0VqRGQ3TzJRMFZxZHdlQWU5cWZOVXQ0ZG9zSWVISnFObTVFTW5aY21IZ0Fsa21fX3V4d0V4U3lzS3J6d0E1bHdqSE1DZ2lMWWVyMVc2RmxoTW9OaUUwYVRpdlFSVHluRWw1bk1SemtCdlVfU0dra3Zxa3hrbnhiaUlVcmpLNTZsajVqNHJlLWxzQTVoazlGYzhGT1dGeXUzZ0otTWl0Q1FaQlRxaXMxS2lGN05BQ0h2RE5YNA?oc=5"
-  },
-  {
-   "airlines": [
-    "FR",
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-23",
-   "source": "Now Canal",
-   "title": "Trabalhadores da Ryanair e easyJet convocam greve em Portugal - Now Canal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0pkTVZDT3Q0LUsxSEFyU3MzUngtZVExZklYZUgtQlZCUTYxTExUejBIN2VfcTY4YUx6UHlHLVgyMmZ5SnZuaFVBOXN2RnRoVG5CUXFUNDVFS0Z3d2pwMDMyX09feDRVdlVnRTJuSTViOHQ0dWFQNzJXbzIxRzNnVGxmRnMzaWZ4aG1sNS1mMzZJc2EyLVJyd0ZYM29DOG9rV0VZUw?oc=5"
-  },
-  {
-   "airlines": [
-    "FR",
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-23",
-   "source": "A Bola",
-   "title": "Greves na Ryanair e na easyJet ameaçam cerca de 100 mil passageiros entre o Natal e o Ano Novo - A Bola",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdnFiYTh2U2RkZ20tcGFtdWVfUWkzdHpnMGY4anR2dmU0WTdpNjYzOWNpYjZVOWtzeXh0MHZmUkRhUU5QQ2tRdGwtX1AyQ3BVcl90YUF6bGJQN0s4RGxzN09CT25sVFozMTZ1bDFLTkZPV2otdFlpQUk1U0h0M28wWTlueFNKNGNZRWZQMTlwYVMyUXhEQUtCRS1YV2c0TGdKZUQ5WmVrNTNkVl9PUkZYQUo4dXRJb0dLR0RYeTNtZ1duT0l3U1NmdHY2TGc1V2xWT2xmdWNYbDRmeTU0?oc=5"
-  },
-  {
-   "airlines": [
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-23",
-   "source": "contacto.lu",
-   "title": "Greve da easyJet não trava voos entre Luxemburgo e Portugal na passagem de ano - contacto.lu",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUFCRUp5RUl3NmVxcm81TTFDcDlXajFEWHRrZXJVUk44R204dHRnNndSQk5fc19uSkJNQy1zU2p5UXBveEVKUzFsczY5dlY1dklLNVBNb1dNelpoZS1LYllCeEY3V0pBR0E5OGpJNWxIRGlxaFNiYUlKNll2bzZIREMzY3cyRHlnam5kZFBDZUpPMkx5ZENtZXQ2bTRONUlNOHowdW82MmxoeDl3X29DX0dsNzBzLV96OFJid0NmTF9VLVl1VVJj?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS"
-   ],
-   "category": "geral",
-   "published": "2026-12-23",
-   "source": "24Horas.pt",
-   "title": "DESESPERO E FILAS INTERMINÁVEIS NO AEROPORTO DE LISBOA (VÍDEO) - 24Horas.pt",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmI3cHZuVWdHZEZ5WkRRODhaamlTajVGVTlraXFYN0R2MDdyMGZCeHJRZjU1WjJHdG4yX1JWVDhyakxJWmZ1OEFVdkwyblBqUWd0bTVkczNhckF0NzFuY3E0b1Z4OFRQZUNwS3IxTG5zLV9uMzZtMzJaU2lUTjF0TEhYT2VSQUNVdDAyMTlvYzE?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "OPO"
-   ],
-   "category": "greve",
-   "published": "2026-12-22",
-   "source": "CA Notícias",
-   "title": "Metro do Porto em greve total na passagem de ano - CA Notícias",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSVRGXzBiQ21hcTFGOC1kcDVROU5idTN6MGhucFNFVmlIdlFWckVaZkdDcVhaUldfcnNiTllabFpkbkMzaDM1ai15SXVPUjFKZGlsWnRuQXk2d25GcUdfSkVn?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [
-    "LIS"
-   ],
-   "category": "novidade",
-   "published": "2026-12-22",
-   "source": "RTP",
-   "title": "11.000 passageiros já fizeram reserva para nova rota da TAP Lisboa-Belo Horizonte - RTP",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnZpSEZHOUJ0UFdUdFNrbEdGU1N1M2g0MGw3eklIdENDZHhwRHRLVGlqTWxyWG1MLV9fUFpmTF94VWdmY2hzcEU0UU9zc0JGRmNtdmxWMktXejhna0xHZnlzZGNZdFhjQ3p1elU2MnNCQ0JIaDVrcUU2aExNRzh4UXJ0d3I5LTE1STVBR0FPajV6QTU1TVUyM2xFOVJiSDBkNFNXckFNclVuVlZtUE1RNi0wVV80R2xFSXlkS0dRTUVCY0E?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS"
-   ],
-   "category": "problema",
-   "published": "2026-12-22",
-   "source": "Correio da Manhã",
-   "title": "Crianças aos gritos e horas em filas: Caos continua no controlo de passaportes no aeroporto de Lisboa - Correio da Manhã",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSURuU0hoc3kwZjhaYUd0Rnk1MFh4ZksteHk3RUc4SGhXa2p2T0JJRE51dHByektaaXlCc2Fxc1lZN01CNmZqbm5QNF9IamVWb2RzbmhmcVgyRGFSa1ZCcXNJZWRDV1hrN0ZNZEVNSkQxS3ZnajdaeEZ1VnBCa2xoUnR5bmJFdWdFSk1sak5BcWZ3ZHc0dEtKbDJIX0N0WGRiN3NfRUozbGNqdlYxR01SdlR3TXNtTmZFcFoxSzRDdEJoTUtteE84LTlkMmFIUmN5TnF0a1Y5SjBUUdIB1AFBVV95cUxOOUUyZzlqd1RrMzNDSVZTaUdqVWtXUDJFQW15TXJWUXlNZFZNbFBBbW5TTXlpSEZVUGE0YUpuUEtNbmUzVkNxcnBXa2tadEhUb2tXcVFUT0ZPTURqaFBBWFZlaTFUalhmYUhWR05yQ3FzYWl1YVJ5WnNuT3ZnSENpem9rZG5uNk9KY1R1SFBSMG5pU1NwRlVteWtRZzF4OEFjWDRwdU80SDdUS3prbV9YNjB2RXNOSjN2MnlmcVlkSGdiYm83c28yM3Vxd3ZsSHlkLUN1eg?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS",
-    "OPO"
-   ],
-   "category": "geral",
-   "published": "2026-12-22",
-   "source": "Time Out Lisboa",
-   "title": "Há alterações ao horário do metro do Porto nos dias 24 e 25 de Dezembro - Time Out Lisboa",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUzJ0QkhvMVRLVkJyT0tzbnhiSkRyYW5CQnBOcFBJN3RsMWtWbTI3NzlQUUE0bmsyZ3JTSnVTOEdsaG9TNy13VDhxb1ZvVkJrR1U1V0FnV0hVeEZvWlJIZzNJOEpSUlFMa2p5ekZ5d0FDa0hxdmhKZkJJXzRoUTJ1LWpqLW94M2Y2dUwyTDAycFpnNEVOZnF1MGxOZXVZbXhqUHgxbmRxOGNZd3VKSXhvbjJJbXlyR280Z3Q4?oc=5"
-  },
-  {
-   "airlines": [
-    "FR",
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-21",
-   "source": "A Próxima Viagem",
-   "title": "Greves na Ryanair e na easyJet ameaçam centenas de voos em Portugal durante o fim de ano. - A Próxima Viagem",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHIxWFpmVkhjdmo5ZFZjSkZ2OFA2QUFxaV8xc05HTHRzaU5JNXZVcFd3VzJXOG1rdHZrczNOVTZtWWk2VGJvSUVCR18zVHBOTlRCek1QWm54LVRqTmMwSWhfVVVXejNWaWFMdVVEb1d1UlNETDJaX1lpQlVHaUhjdFhPenZ0bFJnaGE0Q2hhTUVCQQ?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-21",
-   "source": "Euronews.com",
-   "title": "Greves ameaçam viagens de Natal e Ano Novo: saiba com o que pode contar em Portugal - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdElpUlVTRUt5WmU4SDJVYzBuSGttaFBrX2tTanJ6UHVXSVBreU5wQy1NZ01JMXAtVkZSZWY2QnZDQWFyNGxsTV8xWlRDZTNQVlBfVFgwcVA5OW4wblNsOVpkNG1TTVhtM0hOVVhld2U2Sm5KNk1nZ0RjRFF6ZVRBU2VuVlVHWldhQlp4ZHZvV2RQR3JvN2JIazhHTWxVQ2xPRnY1VUpkQUR0UU4xNDBSaHBydkhYMy1n?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-21",
-   "source": "Euronews",
-   "title": "Greves ameaçam viagens de Natal e Ano Novo: saiba com o que pode contar em Portugal - Euronews",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdElpUlVTRUt5WmU4SDJVYzBuSGttaFBrX2tTanJ6UHVXSVBreU5wQy1NZ01JMXAtVkZSZWY2QnZDQWFyNGxsTV8xWlRDZTNQVlBfVFgwcVA5OW4wblNsOVpkNG1TTVhtM0hOVVhld2U2Sm5KNk1nZ0RjRFF6ZVRBU2VuVlVHWldhQlp4ZHZvV2RQR3JvN2JIazhHTWxVQ2xPRnY1VUpkQUR0UU4xNDBSaHBydkhYMy1n?oc=5"
-  },
-  {
-   "airlines": [
-    "S4"
-   ],
-   "airports": [],
-   "category": "geral",
-   "published": "2026-12-19",
-   "source": "dnoticias.pt",
-   "title": "Prazo para propostas de privatização da SATA Handling prolongado até 29 de Janeiro - dnoticias.pt",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkV2czZLVTBUQzBDLWZrMk1ncjdHdG05R3UwOTFoTTd3Sk5hc3lwSGVMU2M3bmNxWmNUc0tYX3RhV1BKWE9LVXExVTVLTmZTS0oyTDJuM0J2OVNjMmRicHNSdGg2MGR2bWZfVE44MWlmTjRBLTVBM1FzMXF5WmFtUThpMHJtb2MwcmVCWTFxMV9IcHozX2RLNEl4ZEdvNURvZ2JrMTJJai0ycXEtZkVqOUZkMFZjVnVibzMybVhJYmhseHhU?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS",
-    "OPO",
-    "FAO"
-   ],
-   "category": "problema",
-   "published": "2026-12-19",
-   "source": "Jornal Económico",
-   "title": "Maioria dos passageiros afetados por atrasos e cancelamentos nos aeroportos de Lisboa, Porto e Faro não tiveram indemnização - Jornal Económico",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUjRONGFCVzZiV2pkdlNINHJyQUo4MXkzc196ZkUyZzRoYXpKdnZPUkt3MVo2Uy15RzJOcmU3Q3BoYVZWTGsxS3hmcUp4dXcxUDl6RERwbG8yLUhXUmhwUDNXUDA2eDB0T1ZSQ1dFTnhhUjRKcVZ1SUpNWGtMYlFSRTFFLUhoSHJDZVlucmJ1WHhfaTE4X05BSWVQdFZsMURLUzRieUtqbnNzSUhsRnRkdG9ZeEdtTnpvb25laURhd3VEN3JrZ0o2SlEzN3g2bXpneWEzNFh0ZjllZjJjWDlnUXliVmJJZ2VXWXRWUXhKeWllLThSLVVfR0EzYkNQal9WckhvM3dB?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS"
-   ],
-   "category": "problema",
-   "published": "2026-12-19",
-   "source": "RTP",
-   "title": "Aeroporto de Lisboa regista o maior impacto com tempestade às 11h00. Há 360 voos cancelados em todo o país - RTP",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGk3bERkUjVPLVViUHV3X2RZbzNONFNkV29XVEQ3RDJSeXpxNHp2ZmxPOHZQeENwVnFnRnI5ckpWTE5tVWZ5eU9iLWJ4NTBYb0JTblhVYWgxeXFoZEk0MTFKWEZCUmZ5UU9ralVnODhPZU5VUm5WV3ozZlhUdGVYZk5WclpaRl84UWNlcWlIbWZsUnJZMXZCc21ETExhUlQyRXVfdmhvbGs0dVBYaWJmanpnY2NDd05IX3V0cDNGeWVnWWlSX0dkLXgzbHlSQXJLcjhHOG5yNWladWsyWEk5MFRBTVZlTUU?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-18",
-   "source": "RTP",
-   "title": "TAP cancela 36 voos no dia da greve dos pilotos e reagenda viagem de 27.000 passageiros - RTP",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZjBsdU5RTzZGUjVUM0NMTG80Z3UxNk04VFQ0aDZNRkJUVm91WmFJZGR6bE1RUHh4Z1BaWE53dmlob29PN01XSlJsMWN2eUt6c200R1BUYjd6eWxQbm1ZazFMdUZOYlV1azhVXzV1U2NLN0J1SVFnQXRpa3F3cGg1MkdVVndnTVdCaFYwVnN1VWZocWF2dTBzd3BXdzd0aG1Md3VneUFqaU9ZRy1sdDFKeWRyT2pQZzhMYkdhSi0xYTRGWlNaWXc0?oc=5"
-  },
-  {
-   "airlines": [
-    "TP"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-18",
-   "source": "RTP",
-   "title": "1.200 voos e 120 mil passageiros podem ser afetados pela greve na TAP - RTP",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzdieGpyN3JwNXZzdWY2aHBiYVMzRVJDZklwdnhPODRmaENyOXdJTmFRVjhJTlhGSW92cTlBTXdMdjZrWjhVZ2RkY256X2llR0xTZ2RjWlZTMFYwMXlETEQ4R1dCb2YyT01DY0xoVWlWSjNDT1BFS2lQTGViYVJsQXFzdXdNdmk5Rmo3bFdfYUVGaDRnTVZnd3ZYVm0tVkpCdElGWW9lN0lCOExFVlVXWVFMMEg?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "OPO"
-   ],
-   "category": "novidade",
-   "published": "2026-12-18",
-   "source": "VEJA",
-   "title": "Conheça a nova rota que conecta o Centro-Oeste ao Porto de Santos - VEJA",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjdqbHRMeTF1eVZzdzhWZGZjM2lIdkVscW9pUjVRNnlaN1gyU2VwTG9YcXI4dk1pSUFXdG1ucFdMclhUall2eml4dUhfb0M3eTNob093MkFNeVRGTmtIVHp4cHU5V2JDVFVTdDE5Qmp0ckdGTDk1alQyMS1QdDMxR2lIWTAyWDhtTHF2ZGRoVkU5SldSYkFaWHVTcDYzYjhScFVz?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-17",
-   "source": "RTP",
-   "title": "Ryanair arrisca-se a pagar compensação de 33 milhões de euros aos 120.000 passageiros afetados por greve - RTP",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU2dTbDlaZjJnTUQzY19zOGNTdHcyUldJN21HYzJSOXRadkN3NDVpNGg3NWc2WEU0QTNCZmZhR0x2SWJVN3hRa0NTVld1ZDAwbkpHdC1HWW1yT0FqQTBrNmpwNFNMa2FRUVExdTBDZmFDNzRiQjN5clZid0dvNUU2MXk3SExkU0JaMmhGZVpCQV9sNW5yR19zc1pSemRHdlMtVTFYWlJnWFduYU50N05sSzBDM2tEWnpfNkJ1RmRwV2llNENkdVFfaUd6S1J5UHdOOVpoZG9KY2VEUmd1STFDUmJEemQ?oc=5"
-  },
-  {
-   "airlines": [],
-   "airports": [
-    "LIS"
-   ],
-   "category": "problema",
-   "published": "2026-12-17",
-   "source": "JM Madeira",
-   "title": "Voo para Lisboa cancelado devido a avaria - JM Madeira",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEh5eHhubzRVelFFOU5KLU5aZ1R5bFBHZWQwVFJGZ3pGa2w2LVlBRFpWOV8yYmY5WXZiQ1dod0tKSGYxWW1PRVdNTDRFN0JiaTNKLU9zSTM1eHp6dE9XalgyX3JvcjhJQVJwVHRLNG1FNHZPVDNQeTFyY1RTVGM3M0JkMXNvanhqb0R0QWl3Qk45OS1ORzFEZVlkM1I4ZUwwNUVrSg?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-17",
-   "source": "Human Resources Portugal",
-   "title": "EasyJet e Ryanair anunciam greves durante a época natalícia - Human Resources Portugal",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbk43X1M0d28zLUVXcDNzZXp4dGtZRDNsd2VKNVg1Ny1vRGlQQmMxcGo2cWZQTUtfRUt2d1B2anRPQUdkRDNwRVdaMHpDejZCeDNLZVpqVmNxVDQybjI0MkdPblBUM2FQQkhSU2hSZjhwRTRDbnFTUERhQjQ1dFRVQmdueEY2c2dtcjZQTEFJOHc?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-16",
-   "source": "AbrilAbril",
-   "title": "Greve fará a Ryanair ficar em terra porque trabalhadores não vivem do ar - AbrilAbril",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUNjWUEyLXpYbTZSaXRhQ3NwaVd0WWJkZktHX1Zsb1B3MXNTZXc0bnhld3hOMlZSeHBZTUl2TWhGdk5IaEdTS2NWY09sdEtTR0RUNWExOUVPR1VtVTRBR2F2cXlzUzVtOHJaaXg5VllWRFB0cl9uSENXSVRsOERnUVRRLXB6Q05wOGpSeHJiRi1QUDgzcGh4UVd0TW5LMUQyTVpjT3dGWno?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-15",
-   "source": "Esquerda.net",
-   "title": "Greve na Ryanair a 27 e 28 de dezembro - Esquerda.net",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GcmwycU91dm91RGJLclRYV1RpS2NCVnFURTIyaGlGOEk5NmlkaU1JRzNFSnE3MWMySElNWGUxeTNGWHJPcVFTbmZORHhhb01VenljRFB1dFdyWUVOOXRxT3JHQ1pod3l0YjVLaFI1UFpzV0NoZXh5S252dW9od00?oc=5"
-  },
-  {
-   "airlines": [
-    "FR",
-    "U2"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-15",
-   "source": "RFM",
-   "title": "Vais viajar no Natal ou na Passagem de Ano? Atenção às datas das greves na Ryanair e na easyJet - RFM",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlJCZU1TU3Fsb2tCNy1nOEVMeVpWZVJVVXNTclVFZjdaNXRGZTl1TDVBUk95N1owR0VodEhDNVE2Q1Y2dEltSWVaVHZldjdHVjhienhxQ3ZXRUlST3JVa2hBTEFudEdDOFJZaUY2YzNWQ09DU1FKdjU0eURkSDktZ19EUzZIQU4zOEVaamFlXzJKN1VIdW04ZkZfWkoyRWZ4UzB6UkRYb0xXV1dFWjljR1RFcDExa3lnWDlKYmRYMXhDblNx0gHKAUFVX3lxTE1HbVZ2WWxqT1hEcGtKLURtLTc0Qjl2VExlMUk5NXpBUmMyWm1pZmp4dUVuMDV4NWxTaFpOb3dpVWhZTnBpTkNVTVBsTlh3eGVSUTAyMHV3bkZwVTU1UWJ1UGFScmQ2Y2RBSGFvZTBOMkRiOU9lVFlQVEV6MkpIQlRkd2RlQnlzZ0s1Q1g0M21wVlFDRlcwWUVCY1Iza2hIWWdXOTQ5MEhXZzRLNlRRWWx5czBVNDJqeFNKeW9GNXVjLVFUVWZycUFJWkE?oc=5"
   }
  ]
 }
