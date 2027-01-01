@@ -18,19 +18,11 @@
   },
   {
    "airline": "FR",
-   "destination_name": "Málaga",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-AGP",
-   "travel_date": "2027-01-23"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Madrid",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-MAD",
-   "travel_date": "2027-02-11"
+   "travel_date": "2027-02-13"
   },
   {
    "airline": "FR",
@@ -54,7 +46,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "FAO-BRS",
-   "travel_date": "2027-02-26"
+   "travel_date": "2027-02-12"
   },
   {
    "airline": "FR",
@@ -65,5 +57,5 @@
    "travel_date": "2027-02-14"
   }
  ],
- "date": "2026-12-31"
+ "date": "2027-01-01"
 }
