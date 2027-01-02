@@ -6,6 +6,63 @@
    ],
    "airports": [],
    "category": "greve",
+   "published": "2027-01-02",
+   "source": "Gazeta do Povo",
+   "title": "Greve da easyJet em Portugal chega ao 4º dia e Irã prorroga fechamento do espaço aéreo - Gazeta do Povo",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUzVlX3ZBREluYzVOT05ua2dUcnBWOWtiQnBHWFZxRzdHQzJtUUV1YkRqRlRLdEJaMDh1elpfTjZ5S2hmTHBNcjJGNnhJd1p2ZTJTVmJvUXJQS3hYRDZ4TXdhMmxVUXdsdFFoSFBSZENQOHB3WmFTV3lkUkNJaW1ZSjc5MjN2VkRyVkR6ZFE1S2UxY09fX3l2NVJiekRlcWx3ei1SVXVFQkhyODYxU21uTkZRc0xqTUp2el9SMmc2OW1pNlE?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [
+    "FAO"
+   ],
+   "category": "novidade",
+   "published": "2027-01-02",
+   "source": "Sul Informação",
+   "title": "Ryanair liga Faro a mais duas cidades polacas entre 180 novas rotas - Sul Informação",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDdrRE1BUk52RVF6VklwZFk1aEJvSXh1YmZDMzl2TXV6TGVkcTQzamtfLUhaaDZjb3RPQWVucXg1SlhYT1VZZGZkLTF1ejFuWEg1d1YtN0haTTJ3TjlkQ2pucFFNa2pNZko1MHFrejh5ME9VOWRqZ3VCVV8wQUV2UmNZRGdxWWtvbEhrQlRWVS0xY19LS0xGTmVseXZPMFZJVHN4ODdtSGY?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "novidade",
+   "published": "2027-01-02",
+   "source": "Notícias ao Minuto",
+   "title": "Ryanair revela 180 novas rotas para 2027. Há 11 a partir de Portugal - Notícias ao Minuto",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEZ4SzJmUnI1VWdacHZ2dlVCVTI4UWFwMDhZTm1xT0dfU0hXbTRhSlFPUHJNQUh0ekQtdGhwTkhid00yNjJwMXl1eUIyeDByNnpqUkZtNU8tQUZ5Uk1tNC1yNDR0Uk15NFJ1V2JWQ2NaN2tHZjJvWklNRFFUU1JNSnY1NERScG1maFN3QlZhT1BicjVsemdIYXN6SmlVMGM1Y2VaNURKelJra1o5MW95dnI5bmpLbXk5?oc=5"
+  },
+  {
+   "airlines": [
+    "FR"
+   ],
+   "airports": [],
+   "category": "novidade",
+   "published": "2027-01-02",
+   "source": "CA Notícias",
+   "title": "Ryanair anuncia 11 novas rotas de Portugal para o verão de 2027 - CA Notícias",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rWUVzT3VrRW9EZS1MTTRQeGp2UmhyXzRaUGdTbW5uNy0tdld3OFhqTDJvcjNzcGVycGZOWXJwU1Y4Z3JqVnNfdjAxMEpOTW93dlN4TEtKOHBSVEl2U3BLZE5CSVhwRkFUVnNmRll5Q1RYcGs?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [
+    "OPO"
+   ],
+   "category": "greve",
+   "published": "2027-01-01",
+   "source": "dnoticias.pt",
+   "title": "Greve de 100% dos trabalhadores da Metro do Porto pelo 2.º dia consecutivo - dnoticias.pt",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmJfQmVhRzRXcTZsYWEwSVVKYkt2NmZRS2VfRVU2LXJZQS15MWx4SG9EYTBESDFaSWVpbmVJa3RmZThpeHh4RnpqUmVfdDFnUS1nbVRZSVhBaml1czNZcUZFMXl5S0JOejdiemRNZHFnMEljZ2xRYzE1SUNvSU1kMnBfZXN3bkh0QXJBMGNBa2liSmdJMkZnVUR1U3J6Q09xWHB5emxpbTlmbGdSQ25GZUp6YXQ?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
    "published": "2026-12-31",
    "source": "RTP Madeira",
    "title": "Greve na easyJet cancela centenas de voos - RTP Madeira",
@@ -283,6 +340,26 @@
    "source": "E-Global",
    "title": "Portugal: Greve na easyJet obriga ao cancelamento de 280 voos durante a passagem de ano - E-Global",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdnhIZF9JOWNPQUttMkdhczdyUGgyOGJ2aXVkSWxMTlIzZUlEcU03ZWF3dlVHOV8xcFBwc3gySTdVS2VlRGRtazhxVjVheW9JNzZJSzZVdk5FTlJ2cjFNVERpZzAzQW9LcE9DWjd4dVdUOGJyc252TGEyR3FGQ0xVaVpHWHdHc0REc1Zlc3VpX1pUcUZEbFUtbzBmR3dIekdVQm55cUdRSHhnTnNrWTRyVzVsT0xYX2VFVGxGRHZIdkNDblkyOHJxMFF0SXhDQ01V0gHWAUFVX3lxTE5MR1htVk9nVzRSZ0hjdTQ3clBINElaM005anFVM1A4cmJqMm53MVZ5TVBJaGpWclhEZmRORmc4ZnZzWU01ZWJyYklqWHhaTnQ1ZGljMklZQTJBTEVGVzE4LVZYS3QzT3laMTJlZUxBYXhPWTBLVmhqYS1TdFhyYWtLNGdlQWdoS0pNb3VvRjlSa3dtZ0FjZHA5bjBrTXI2TnE4VTF4dUhrNGZnbmRXSXM2NVVxQzdpX0xyQjVuMjJ2YWNuRlVjWGh5UEdRZHg5eklUUDNMLVE?oc=5"
+  },
+  {
+   "airlines": [
+    "U2"
+   ],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "TSF",
+   "title": "De viagem para Madeira, França ou Suíça? Atenção à greve dos tripulantes de cabine da easyJet - TSF",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmhmc2VGX2xMZmRQaV9uRzVyUGdmdEx3TlBRNzNyLUU1VGZqUE5Qb3UxUm5Idk93NWZiZW5OaGlMZk1Jc2NRbmVJSXc5dm1fc3lJc055by1Yd08xQWRzSU1ZQmZhMVFvY05mS1NOcU5KT0ZVaElpd1JKaDdkNVNsTXhFbElrWFFtcU5GdFdJRHdoV05KVjlkTUJFS2VtdXNJeXVkRmpqckROMmljOU9rRUN5MURMdDNkTXFBUTFYVnJpMVBDZVJGeGlYQ3dwNlpo0gHAAUFVX3lxTFBvVnB5UGtaWVhZRzFxTGlaTHRjZVBGSmtsbkhlQXNUbkhSaUxtb21Id3ZYR2txRFVZVVoxam9KSnotbWNSSWVObnJIVWpER2tVVk5adHMwd2laLWNrVlQtSUpGMlA1bWVmVEhGQWlxQnJIOWdaUW9ucFVKa3Vtc3NOaHprbzRycE53VlU3SkJhZVlJVTJfT1p1NmlrTm14dWNLa0RPWmZ6QTFxU2tBVlpjNU9YYVFPc1d3MkVCZGx5Rg?oc=5"
+  },
+  {
+   "airlines": [],
+   "airports": [],
+   "category": "greve",
+   "published": "2026-12-30",
+   "source": "BOM DIA - Portugal no Mundo",
+   "title": "Tripulantes de cabine da Easyjet em greve até dia 3 - BOM DIA - Portugal no Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YZDk2cjhJWjhpVHJnSmFxS1d5SGdxeUl5bFpfd1FEN3NfWDFRdC1xTTREY09xczZpOEJmTUlOOFVnZ05SdW9hM0g3ZVotVEp5azhmWjlaU3MxQV81U2o1ZjFYSm5VZUJFTEt5bjJFclRmRTRQV3UwaFhR?oc=5"
   },
   {
    "airlines": [
@@ -1255,83 +1332,6 @@
    "source": "Expresso",
    "title": "Greve no Metro de Lisboa na passagem de ano: sindicatos não confirmam cancelamento caso voltem a ser decretados serviços mínimos - Expresso",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQeThpa2J6MXA2eERfbFJteEhmRW5TOHFKcDN4Z3lKaVFZbmNWQm4wc1U3R2x3LWM2eXpjclRWam1KSnNaLW5YMXdkd1c1MTFnZE04MmdYYWlTb2VmLVZ6WE1ZeDFCSExZLWNlRHpxV2dVNm9PNklvbUF3Q043Vmo2djJ0dFR0WFo3bHYxU3FDRTJKZFhmb1kzNHhiWHZjQzI0N2FpTlJJYm5jaVhRRU5FckQxbzBYd3NkcXF6SmRYeEdpdUtmN3I1c3Y5MnAtWHVfd1ZUcFhMVUxuZ0FLOG5IWHo1ZWVGZVNpWFdlOG1EcmR4QzJlM0MwM0d2Qzg2anBwbGhOSk1tcTZSVXlpS3hNRVhtTkNIdkU?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "promocao",
-   "published": "2026-12-26",
-   "source": "NiT New in Town",
-   "title": "Ryanair lança megapromoção para as férias de 2027. Há voos desde 39,99€ - NiT New in Town",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2w2emFJZ2I0NzRNR1JveVVyQkZZd1pRMm9RS0JzQVNTRjVyUUlzRGRoYW5NZ1l3UDlrclFJLWlNYUZCRU9rb1ZDWEJicVBCUDB6T05ZZ2hvVjdtQXYyRldtTE01NHVsdlJUQTA1NUtDWC1UZE1Pc0pHZDdXSkdjaUNYcmlJejZhRzBNeDc4RXJxdTFaZTM1V01RNDdnMU9jbm8tMHlMTlJJa0VEcUE?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "geral",
-   "published": "2026-12-26",
-   "source": "dnoticias.pt",
-   "title": "Sitava acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos - dnoticias.pt",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnZCRnhwbEc4YWk5aDJST0hUdmVTV3k1VE9jY29fTjNrMkprNk8xSnZIcEdxc0FleG1kcExCeG9EV3JFV0pXWE9vb0tkQm5YX3MwQ1dhdlRFb3VnRFdnbzI1aUJQeXMyTm5xQTlMM2RuM3c4VHRVdXNYc3Q3OWxjaHJER0xXNUFOYUVrWEp3SGdPbWd3cE5hTm81cy1kMTZDbEJKVmZDUkRieXZzYWtKWkgzZ2pRLTVTclpEVzZsdUdZOW5LQkFTSlByVnFsUQ?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "SIC Notícias",
-   "title": "Trabalhadores do handling da Ryanair começam hoje greve até final do ano - SIC Notícias",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVUFOWTRCd3ZCcmgyWFhFZEpqWUZBLTlaWkc0ZDh2SHhFVFVPMm8ySFl2MnVpcmhRTDlYZmxER2F2NjZRVHVXZmxheENoeFhwdldxZW9rLVg0X01QeGs0bF9MdjJIbVJKQWV4X2ozVVg1cHFGSjhUYzdFakxzMDNpeTA1blNSbXFhTzdIQ2lrSjRKWkM0czJhUUVIZTFNeG1JWmI3Z2tjRXBPSVppaTBJa0tWdk8?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "Lusa",
-   "title": "Trabalhadores do handling da Ryanair começam hoje greve até final do ano - Lusa",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjJFR1hXdi1BYkRhWldoc1JlTk9ObThhTXlEc2ZsRGU2Q3l0NEQ4UHJfR3p3Nkl1U1A1VTAwdE13Nm9nV2Y2TUtHdUFObHMzUEtCYWNZRUluTzN2U2Y5UDRNODBTMzBBRGduRU1lQkpVTWRXdlJFenJycjR4VEs0QmZlNEZ2MmJmcFF2czNBS2p6dHV6U3dWLVc0Nm13SGdkS1pMN19Zanp1RzQzaENac3hVbXd0SktZZDRV?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "SAPO",
-   "title": "Trabalhadores do handling da Ryanair fazem greve até final do ano - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGNheGlTMzY1QUdTRDhEbllrS2I1OU1PMEZuQUEwX2FTZXhxS1hHdnM0ZjhMb1BhbUJ3TFJzQV9nSl9kMmhDZVM4MEtDZ3hpZEdUMmdTVzdjblc1X19IOEx0VFJ5NXFzYko4Z3JaUDRRRDZDdU9RbnpyVlJESkpVSVh4bm9YaUFkSEhHd01QOFd1U2pZakd0RmxjeW5ISFBMV1FwTGVLN0NtZ0IyWDJhRm5WZw?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "SAPO",
-   "title": "Trabalhadores do handling da Ryanair começam esta sexta-feira greve até final do ano - SAPO",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV1kxeXgxNG1vdloyMjNxeDhkT041ZnhILW9zTmsybWo1SDZhTjZPUTdTNHNTa0tjZkJLUWZ1Nzd6QU9DSVY2ZmU4ZXpPTEo3U1BxVXlhb3NTNi1KNUdVRTdramYzZ0dVRHdlaU9MWGNqT3FQbFJ6VWhIS2RITGJoMnItUXNLWlQycFJqUDluQy16NWtjeUktM0J3RVR0UV9oeWtRSWlaci1RSkFRWGtQbkFQazFKcmF6djc1MWMtNDhLd3VLUFZtNzVKOVU?oc=5"
-  },
-  {
-   "airlines": [
-    "FR"
-   ],
-   "airports": [],
-   "category": "greve",
-   "published": "2026-12-25",
-   "source": "Renascença",
-   "title": "Trabalhadores do handling da Ryanair em greve até ao Ano Novo - Renascença",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVm5fdURIYUFwQV9pcXZKTXJ2OWdacnE1R1AwTkVxUDdMZEZwNC1pXzNtNEx5Y3BySVhVWmZuS3V5RkxvR0RaSmxLb2NuWFZrZ0s4MTlDQmV1b1JPS0FHRFgzX3AyS0ZVeWxwTUszbTBmYjg0TTNEVDBWTkFkQmU1SHljaEFzNnNEQlJUSkhLdWV2RXZFNU9EQmM1NVBIanhISXQ4V0o5MW1mY25PdF9iU2hRTm8zQdIBtgFBVV95cUxNVm5fdURIYUFwQV9pcXZKTXJ2OWdacnE1R1AwTkVxUDdMZEZwNC1pXzNtNEx5Y3BySVhVWmZuS3V5RkxvR0RaSmxLb2NuWFZrZ0s4MTlDQmV1b1JPS0FHRFgzX3AyS0ZVeWxwTUszbTBmYjg0TTNEVDBWTkFkQmU1SHljaEFzNnNEQlJUSkhLdWV2RXZFNU9EQmM1NVBIanhISXQ4V0o5MW1mY25PdF9iU2hRTm8zQQ?oc=5"
   }
  ]
 }

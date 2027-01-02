@@ -2,18 +2,18 @@
  "alerts": [
   {
    "airline": "FR",
-   "destination_name": "Toulouse",
-   "previous_min": 14.99,
-   "price": 14.99,
-   "route": "LIS-TLS",
-   "travel_date": "2027-02-26"
-  },
-  {
-   "airline": "FR",
    "destination_name": "Sevilha",
    "previous_min": 14.99,
    "price": 14.99,
    "route": "LIS-SVQ",
+   "travel_date": "2027-01-14"
+  },
+  {
+   "airline": "FR",
+   "destination_name": "Málaga",
+   "previous_min": 14.99,
+   "price": 14.99,
+   "route": "LIS-AGP",
    "travel_date": "2027-01-16"
   },
   {
@@ -22,7 +22,7 @@
    "previous_min": 14.99,
    "price": 14.99,
    "route": "OPO-MAD",
-   "travel_date": "2027-02-13"
+   "travel_date": "2027-02-01"
   },
   {
    "airline": "FR",
@@ -57,5 +57,5 @@
    "travel_date": "2027-02-14"
   }
  ],
- "date": "2027-01-01"
+ "date": "2027-01-02"
 }

@@ -2,9 +2,9 @@
  {
   "airline": "W6",
   "airline_name": "Wizz Air",
-  "booking_end": "2027-01-08",
+  "booking_end": "2027-01-09",
   "booking_start": "2026-09-01",
-  "collected_at": "2027-01-01T14:54:51+00:00",
+  "collected_at": "2027-01-02T13:38:35+00:00",
   "confidence": "baixa",
   "description": "Campanha detetada automaticamente na página de ofertas. Confirmar condições no site.",
   "destinations": [],
